@@ -1,0 +1,64 @@
+{
+  "$schema": "https://raw.githubusercontent.com/electron-userland/electron-builder/master/packages/app-builder-lib/scheme.json",
+  "appId": "com.cruciblefish.swarm",
+  "productName": "CrucibleFishSwarm",
+  "copyright": "Copyright (c) CrucibleFishSwarm",
+  "asar": true,
+  "compression": "normal",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "main.cjs",
+    "preload.cjs",
+    "setup.html",
+    "assets/icon.png",
+    "assets/icon.ico",
+    "package.json"
+  ],
+  "extraResources": [
+    {
+      "from": "staged/app-server",
+      "to": "app-server",
+      "filter": ["**/*", "!node_modules/**/*", "!package-lock.json"]
+    },
+    {
+      "from": "staged/app-server/node_modules",
+      "to": "app-server/node_modules",
+      "filter": ["**/*", "!**/*.map"]
+    },
+    {
+      "from": "build-python/dist/crucible-engine",
+      "to": "python-engine",
+      "filter": ["**/*"]
+    }
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      },
+      {
+        "target": "portable",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "assets/icon.ico"
+  },
+  "nsis": {
+    "oneClick": true,
+    "perMachine": false,
+    "allowToChangeInstallationDirectory": false,
+    "deleteAppDataOnUninstall": false,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "runAfterFinish": true,
+    "shortcutName": "CrucibleFishSwarm",
+    "artifactName": "CrucibleFishSwarm-Setup-${version}.exe"
+  },
+  "portable": {
+    "artifactName": "CrucibleFishSwarm-Portable-${version}.exe",
+    "splashImage": null
+  }
+}

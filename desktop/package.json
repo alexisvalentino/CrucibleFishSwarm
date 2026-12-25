@@ -1,0 +1,21 @@
+{
+  "name": "cruciblefish-swarm-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portable Windows desktop packaging for CrucibleFishSwarm",
+  "author": "Alexis Valentino",
+  "license": "MIT",
+  "scripts": {
+    "build:icon": "python build_icon.py",
+    "build:python": "python build_python_engine.py",
+    "build:stage": "node stage_build.mjs",
+    "build:exe": "electron-builder --config electron-builder.json --win",
+    "build": "npm run build:icon && npm run build:python && npm run build:stage && npm run build:exe",
+    "dev": "electron ."
+  },
+  "main": "main.cjs",
+  "devDependencies": {
+    "electron": "^35.2.0",
+    "electron-builder": "^26.0.12"
+  }
+}

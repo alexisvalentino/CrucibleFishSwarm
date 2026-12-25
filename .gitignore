@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+dist/
+
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Ephemeral simulation runs & temporary logs
+runs/
+crucible-runs/
+*.log
+
+# Python artifacts
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json

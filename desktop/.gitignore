@@ -1,0 +1,6 @@
+node_modules/
+build-python/
+build-server/
+staged/
+release/
+*.log

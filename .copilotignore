@@ -1,0 +1,16 @@
+# Secret & local environment exclusions (VibeCoder Kit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# Local ephemeral simulation runs & dependencies
+runs/
+crucible-runs/
+node_modules/
+dist/
+__pycache__/

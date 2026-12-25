@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline';"
+    />
+    <title>CrucibleFishSwarm — Desktop Setup</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0d0e10;
+        --card: #15171c;
+        --card-2: #1c1f26;
+        --border: #272b34;
+        --text: #eceef2;
+        --muted: #9aa3b2;
+        --accent: #10b981;
+        --accent-hover: #059669;
+        --danger: #f87171;
+        --warn: #fbbf24;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        min-height: 100%;
+        background: var(--bg);
+        color: var(--text);
+        font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        font-size: 14px;
+        line-height: 1.5;
+      }
+
+      .container {
+        max-width: 540px;
+        margin: 0 auto;
+        padding: 26px 24px 28px;
+      }
+
+      .header {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 20px;
+      }
+
+      .logo {
+        width: 48px;
+        height: 48px;
+        border-radius: 12px;
+        background: #14171d;
+        border: 1px solid var(--border);
+        padding: 4px;
+        image-rendering: pixelated;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 19px;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+      }
+
+      .subtitle {
+        margin: 2px 0 0;
+        font-size: 12.5px;
+        color: var(--muted);
+      }
+
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 18px;
+        margin-bottom: 14px;
+      }
+
+      label {
+        display: block;
+        font-size: 12.5px;
+        font-weight: 500;
+        color: #d6dbe4;
+        margin-bottom: 6px;
+      }
+
+      .input-row {
+        display: flex;
+        gap: 8px;
+      }
+
+      input[type='password'],
+      input[type='text'] {
+        width: 100%;
+        background: #0d0f13;
+        border: 1px solid var(--border);
+        color: var(--text);
+        border-radius: 8px;
+        padding: 9px 11px;
+        font-size: 13.5px;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        outline: none;
+        transition: border-color 0.15s;
+      }
+
+      input:focus {
+        border-color: var(--accent);
+      }
+
+      .hint {
+        margin-top: 7px;
+        font-size: 12px;
+        color: var(--muted);
+      }
+
+      .hint a {
+        color: #34d399;
+        text-decoration: none;
+      }
+
+      .hint a:hover {
+        text-decoration: underline;
+      }
+
+      .badge-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        margin-bottom: 10px;
+      }
+
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 11.5px;
+        padding: 3px 9px;
+        border-radius: 999px;
+        border: 1px solid var(--border);
+        background: var(--card-2);
+        color: var(--muted);
+      }
+
+      .pill.ok {
+        border-color: rgba(16, 185, 129, 0.4);
+        background: rgba(16, 185, 129, 0.12);
+        color: #6ee7b7;
+      }
+
+      .radio-group {
+        display: grid;
+        gap: 8px;
+        margin-top: 8px;
+      }
+
+      .radio-card {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 10px 12px;
+        border-radius: 9px;
+        border: 1px solid var(--border);
+        background: #101217;
+        cursor: pointer;
+      }
+
+      .radio-card input {
+        margin-top: 3px;
+        accent-color: var(--accent);
+      }
+
+      .radio-title {
+        font-size: 13px;
+        font-weight: 500;
+        color: var(--text);
+      }
+
+      .radio-desc {
+        font-size: 11.5px;
+        color: var(--muted);
+      }
+
+      details {
+        margin-top: 2px;
+      }
+
+      summary {
+        cursor: pointer;
+        font-size: 12.5px;
+        font-weight: 500;
+        color: #c8d0dc;
+        user-select: none;
+      }
+
+      .grid-models {
+        display: grid;
+        gap: 10px;
+        margin-top: 12px;
+      }
+
+      .path-box {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 11.5px;
+        color: #b8c0ce;
+        background: #0d0f13;
+        border: 1px solid var(--border);
+        border-radius: 7px;
+        padding: 7px 10px;
+        word-break: break-all;
+      }
+
+      .quick-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 10px;
+      }
+
+      button {
+        font-family: inherit;
+        font-size: 13px;
+        font-weight: 500;
+        border-radius: 8px;
+        padding: 9px 14px;
+        border: 1px solid var(--border);
+        background: var(--card-2);
+        color: var(--text);
+        cursor: pointer;
+        transition: background 0.15s, border-color 0.15s, opacity 0.15s;
+      }
+
+      button:hover:not(:disabled) {
+        background: #252933;
+        border-color: #3a404f;
+      }
+
+      button:focus-visible,
+      input:focus-visible,
+      summary:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+      }
+
+      button:disabled {
+        opacity: 0.55;
+        cursor: not-allowed;
+      }
+
+      button.primary {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: #062118;
+        font-weight: 600;
+      }
+
+      button.primary:hover:not(:disabled) {
+        background: var(--accent-hover);
+        border-color: var(--accent-hover);
+      }
+
+      button.ghost {
+        background: transparent;
+      }
+
+      button.small {
+        padding: 6px 10px;
+        font-size: 12px;
+      }
+
+      .status {
+        min-height: 20px;
+        font-size: 12.5px;
+        margin-top: 10px;
+        white-space: pre-wrap;
+      }
+
+      .status.ok {
+        color: #6ee7b7;
+      }
+
+      .status.err {
+        color: var(--danger);
+      }
+
+      .status.info {
+        color: var(--muted);
+      }
+
+      .actions {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        margin-top: 16px;
+      }
+
+      .actions-right {
+        display: flex;
+        gap: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <img class="logo" src="./assets/icon.png" alt="CrucibleFish" />
+        <div>
+          <h1>CrucibleFishSwarm Desktop</h1>
+          <p class="subtitle">Runs 100% locally on your PC — no cloud hosting required.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="badge-row">
+          <label for="apiKey" style="margin: 0">Gemini API Key</label>
+          <span id="keyStatusPill" class="pill">Checking...</span>
+        </div>
+
+        <div class="input-row">
+          <input
+            id="apiKey"
+            type="password"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="Paste your GEMINI_API_KEY (AIza...)"
+          />
+          <button id="toggleVisBtn" type="button" class="small" title="Show or hide key">Show</button>
+          <button id="testBtn" type="button" class="small">Test Key</button>
+        </div>
+
+        <p class="hint">
+          Your key stays strictly on this computer and is never sent to any third-party server.
+          Get one from <a href="https://aistudio.google.com/apikey" target="_blank" rel="noreferrer">Google AI Studio</a>.
+        </p>
+
+        <div class="radio-group">
+          <label class="radio-card">
+            <input type="radio" name="storageMode" value="env" checked />
+            <div>
+              <div class="radio-title">Plain <code>.env</code> file in AppData (Recommended)</div>
+              <div class="radio-desc">Saves directly to your editable <code>.env</code> file — works just like localhost.</div>
+            </div>
+          </label>
+          <label class="radio-card" id="safeStorageOption">
+            <input type="radio" name="storageMode" value="safeStorage" />
+            <div>
+              <div class="radio-title">Windows Credential Protection (Encrypted)</div>
+              <div class="radio-desc">Encrypts the API key with Windows DPAPI instead of storing it in plaintext <code>.env</code>.</div>
+            </div>
+          </label>
+        </div>
+
+        <div id="statusMsg" class="status info" role="status" aria-live="polite"></div>
+      </div>
+
+      <div class="card">
+        <details>
+          <summary>Advanced: Models &amp; Local AppData Paths</summary>
+          <div class="grid-models">
+            <div>
+              <label for="modelOrchestrator">Orchestrator Model</label>
+              <input id="modelOrchestrator" type="text" placeholder="gemini-4-neon" />
+            </div>
+            <div>
+              <label for="modelSpecialist">Specialist Model</label>
+              <input id="modelSpecialist" type="text" placeholder="gemini-4-neon" />
+            </div>
+            <div>
+              <label for="modelFast">Fast / Utility Model</label>
+              <input id="modelFast" type="text" placeholder="gemini-4-helium" />
+            </div>
+            <div>
+              <label>Desktop <code>.env</code> Location</label>
+              <div id="envPathBox" class="path-box">...</div>
+            </div>
+            <div>
+              <label>Simulation Runs &amp; Chat History Folder</label>
+              <div id="runsPathBox" class="path-box">...</div>
+            </div>
+          </div>
+        </details>
+
+        <div class="quick-links">
+          <button id="openEnvBtn" type="button" class="small ghost">Open .env File</button>
+          <button id="openDataBtn" type="button" class="small ghost">Open AppData Folder</button>
+          <button id="openRunsBtn" type="button" class="small ghost">Open Runs Folder</button>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="secondaryBtn" type="button" class="ghost">Continue in Offline Mode</button>
+        <div class="actions-right">
+          <button id="saveBtn" type="button" class="primary">Save &amp; Launch Studio</button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const params = new URLSearchParams(window.location.search)
+      const mode = params.get('mode') || 'first-run'
+
+      const apiKeyInput = document.getElementById('apiKey')
+      const toggleVisBtn = document.getElementById('toggleVisBtn')
+      const testBtn = document.getElementById('testBtn')
+      const saveBtn = document.getElementById('saveBtn')
+      const secondaryBtn = document.getElementById('secondaryBtn')
+      const statusMsg = document.getElementById('statusMsg')
+      const keyStatusPill = document.getElementById('keyStatusPill')
+      const envPathBox = document.getElementById('envPathBox')
+      const runsPathBox = document.getElementById('runsPathBox')
+      const modelOrchestrator = document.getElementById('modelOrchestrator')
+      const modelSpecialist = document.getElementById('modelSpecialist')
+      const modelFast = document.getElementById('modelFast')
+      const safeStorageOption = document.getElementById('safeStorageOption')
+
+      let currentSettings = null
+
+      function setStatus(text, kind = 'info') {
+        statusMsg.textContent = text || ''
+        statusMsg.className = `status ${kind}`
+      }
+
+      function getSelectedStorageMode() {
+        const checked = document.querySelector('input[name="storageMode"]:checked')
+        return checked ? checked.value : 'env'
+      }
+
+      function setBusy(busy, label) {
+        saveBtn.disabled = busy
+        testBtn.disabled = busy
+        secondaryBtn.disabled = busy
+        if (label) saveBtn.textContent = label
+      }
+
+      async function load() {
+        currentSettings = await window.crucibleDesktop.getSettings()
+        envPathBox.textContent = currentSettings.envFilePath
+        runsPathBox.textContent = currentSettings.runsRoot
+        modelOrchestrator.value = currentSettings.models.orchestrator || 'gemini-4-neon'
+        modelSpecialist.value = currentSettings.models.specialist || 'gemini-4-neon'
+        modelFast.value = currentSettings.models.fast || 'gemini-4-helium'
+
+        if (!currentSettings.encryptionAvailable) {
+          safeStorageOption.style.display = 'none'
+        }
+
+        const radio = document.querySelector(`input[name="storageMode"][value="${currentSettings.storageMode}"]`)
+        if (radio) radio.checked = true
+
+        if (currentSettings.hasApiKey) {
+          keyStatusPill.textContent = `Configured (${currentSettings.maskedApiKey})`
+          keyStatusPill.className = 'pill ok'
+          apiKeyInput.placeholder = `Saved: ${currentSettings.maskedApiKey} — paste new key to replace`
+        } else {
+          keyStatusPill.textContent = 'Not set yet'
+          keyStatusPill.className = 'pill'
+        }
+
+        if (mode === 'settings') {
+          saveBtn.textContent = 'Save & Restart Engine'
+          secondaryBtn.textContent = 'Cancel'
+        }
+      }
+
+      apiKeyInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' && !saveBtn.disabled) {
+          saveBtn.click()
+        }
+      })
+
+      toggleVisBtn.addEventListener('click', () => {
+        const isPassword = apiKeyInput.type === 'password'
+        apiKeyInput.type = isPassword ? 'text' : 'password'
+        toggleVisBtn.textContent = isPassword ? 'Hide' : 'Show'
+      })
+
+      testBtn.addEventListener('click', async () => {
+        setStatus('Testing Gemini API key...', 'info')
+        testBtn.disabled = true
+        try {
+          const res = await window.crucibleDesktop.testApiKey(apiKeyInput.value.trim())
+          if (res.ok) {
+            setStatus(res.message || 'API key is valid!', 'ok')
+          } else {
+            setStatus(res.error || 'Could not validate API key.', 'err')
+          }
+        } catch (err) {
+          setStatus(String(err), 'err')
+        } finally {
+          testBtn.disabled = false
+        }
+      })
+
+      saveBtn.addEventListener('click', async () => {
+        const pasted = apiKeyInput.value.trim()
+        if (!pasted && !currentSettings?.hasApiKey) {
+          setStatus('Please paste your GEMINI_API_KEY first, or choose Offline Mode below.', 'err')
+          apiKeyInput.focus()
+          return
+        }
+
+        setBusy(true, 'Starting Local Engine...')
+        setStatus('Saving configuration and starting CrucibleFishSwarm...', 'info')
+        try {
+          const res = await window.crucibleDesktop.saveSettings({
+            apiKey: pasted,
+            storageMode: getSelectedStorageMode(),
+            models: {
+              orchestrator: modelOrchestrator.value.trim(),
+              specialist: modelSpecialist.value.trim(),
+              fast: modelFast.value.trim(),
+            },
+          })
+          if (!res.ok) {
+            setStatus(res.error || 'Failed to launch studio.', 'err')
+            setBusy(false, mode === 'settings' ? 'Save & Restart Engine' : 'Save & Launch Studio')
+          }
+        } catch (err) {
+          setStatus(String(err), 'err')
+          setBusy(false, mode === 'settings' ? 'Save & Restart Engine' : 'Save & Launch Studio')
+        }
+      })
+
+      secondaryBtn.addEventListener('click', async () => {
+        if (mode === 'settings') {
+          await window.crucibleDesktop.closeSettingsWindow()
+          return
+        }
+        setBusy(true, 'Launching Offline...')
+        setStatus('Starting CrucibleFishSwarm in Offline Demo Mode...', 'info')
+        try {
+          const res = await window.crucibleDesktop.continueOffline()
+          if (!res.ok) {
+            setStatus(res.error || 'Failed to launch offline mode.', 'err')
+            setBusy(false, 'Save & Launch Studio')
+          }
+        } catch (err) {
+          setStatus(String(err), 'err')
+          setBusy(false, 'Save & Launch Studio')
+        }
+      })
+
+      document.getElementById('openEnvBtn').addEventListener('click', () => {
+        window.crucibleDesktop.openEnvFile()
+      })
+      document.getElementById('openDataBtn').addEventListener('click', () => {
+        window.crucibleDesktop.openAppDataFolder()
+      })
+      document.getElementById('openRunsBtn').addEventListener('click', () => {
+        window.crucibleDesktop.openRunsFolder()
+      })
+
+      // Refresh status when returning from external .env editor
+      window.addEventListener('focus', () => {
+        load().catch(() => {})
+      })
+
+      load()
+    </script>
+  </body>
+</html>

@@ -1,0 +1,530 @@
+{
+  "agents": [
+    {
+      "id": "tin",
+      "name": "Tin",
+      "role": "CrucibleFish Orchestrator",
+      "status": "lead",
+      "summary": "CrucibleFish Orchestrator and Chief of Staff. Leads the adaptive 8-section intake hard gate, pre-run confirmation blueprint, continuous Waves 0\u20136 dispatch, sandboxed Python execution, ephemeral isolation, and final PDF delivery.",
+      "waveRole": "Waves 0 to 6: Intake, orchestration, sandbox execution, final synthesis",
+      "primaryArtifacts": [
+        "brief.json",
+        "exec_log.json",
+        "final_summary"
+      ],
+      "suggestedTier": "`GEMINI_ORCHESTRATOR_MODEL` (Pro)",
+      "tier": "orchestrator",
+      "temperature": 0.3,
+      "webGrounding": false,
+      "waves": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "animal": "Cat",
+      "color": "#22c55e",
+      "avatar": "/avatars/tin.png",
+      "promptFile": "server/agents/prompts/tin.md",
+      "skills": []
+    },
+    {
+      "id": "quinn",
+      "name": "Quinn",
+      "role": "CrucibleFish Market Researcher",
+      "status": "core",
+      "summary": "CrucibleFish Market Researcher (Wave 1). Gathers dated, primary-source supporting and contrary evidence, local census/demographic stats, and competitor benchmarks into research.json to ground every simulation.",
+      "waveRole": "Wave 1: External research, primary sources, supporting and contrary evidence",
+      "primaryArtifacts": [
+        "research.json"
+      ],
+      "suggestedTier": "Pro / Search-grounded (temp 0.2)",
+      "tier": "specialist",
+      "temperature": 0.2,
+      "webGrounding": true,
+      "waves": [
+        1
+      ],
+      "animal": "Owl",
+      "color": "#2563eb",
+      "avatar": "/avatars/quinn.png",
+      "promptFile": "server/agents/prompts/quinn.md",
+      "skills": [
+        {
+          "slug": "competitor-dossier",
+          "title": "Competitor Dossier",
+          "description": "Builds dated, source-backed competitor profiles covering pricing, positioning, distribution, strengths, weaknesses, and recent moves.",
+          "file": "server/agents/skills/quinn/competitor-dossier.md"
+        },
+        {
+          "slug": "literature-and-benchmark-scan",
+          "title": "Literature and Benchmark Scan",
+          "description": "Compiles empirical benchmarks, base rates, and market sizing inputs from studies, filings, and public datasets with clear caveats.",
+          "file": "server/agents/skills/quinn/literature-and-benchmark-scan.md"
+        },
+        {
+          "slug": "research-brief",
+          "title": "Research brief",
+          "description": "Produces dated, primary-source research briefs that separate observed facts, estimates, and open gaps.",
+          "file": "server/agents/skills/quinn/research-brief.md"
+        },
+        {
+          "slug": "source-verification",
+          "title": "Source Verification",
+          "description": "Audits claims, statistics, quotes, and citations against primary sources to catch stale data, circular quoting, and unsupported leaps.",
+          "file": "server/agents/skills/quinn/source-verification.md"
+        }
+      ]
+    },
+    {
+      "id": "milo",
+      "name": "Milo",
+      "role": "CrucibleFish Surface & Calibration Lead",
+      "status": "core",
+      "summary": "CrucibleFish Surface & Calibration Lead (Waves 1\u20132). Maps landing pages and product touchpoints into surface_map.json, defines domainContext attributes, and calibrates buyer segments and priors in blueprint.json.",
+      "waveRole": "Wave 1 to 2: Surface/page teardown, segments, ICP, persona archetypes, parameter calibration",
+      "primaryArtifacts": [
+        "surface_map.json",
+        "blueprint.json"
+      ],
+      "suggestedTier": "Pro (temp 0.4)",
+      "tier": "specialist",
+      "temperature": 0.4,
+      "webGrounding": false,
+      "waves": [
+        1,
+        2
+      ],
+      "animal": "Fox",
+      "color": "#14b8a6",
+      "avatar": "/avatars/milo.png",
+      "promptFile": "server/agents/prompts/milo.md",
+      "skills": [
+        {
+          "slug": "competitive-positioning",
+          "title": "Competitive Positioning",
+          "description": "Maps direct, indirect, and status-quo alternatives across buyer criteria to locate defensible whitespace and switching costs.",
+          "file": "server/agents/skills/milo/competitive-positioning.md"
+        },
+        {
+          "slug": "market-reality-check",
+          "title": "Market Reality Check",
+          "description": "Grounds startup ideas, pricing, segments, and simulation assumptions in observable market reality.",
+          "file": "server/agents/skills/milo/market-reality-check.md"
+        },
+        {
+          "slug": "segment-and-icp-mapping",
+          "title": "Segment and ICP Mapping",
+          "description": "Defines sharp buyer segments, ideal customer profiles, jobs-to-be-done, buying triggers, budget holders, and switching barriers.",
+          "file": "server/agents/skills/milo/segment-and-icp-mapping.md"
+        },
+        {
+          "slug": "simulation-parameter-calibration",
+          "title": "Simulation Parameter Calibration",
+          "description": "Converts real-world market evidence into bounded, documented prior ranges (low/base/high) for customer and GTM simulations.",
+          "file": "server/agents/skills/milo/simulation-parameter-calibration.md"
+        }
+      ]
+    },
+    {
+      "id": "edie",
+      "name": "Edie",
+      "role": "CrucibleFish Persona & Copy Writer",
+      "status": "core",
+      "summary": "CrucibleFish Persona & Copy Writer (Waves 3 & 5). Authors realistic written customer interaction profiles (personas.json), hyperlocal community threads (threads.json), and verified executive report copy (report_copy.json).",
+      "waveRole": "Wave 3 & Wave 5: Persona batch writing, community threads, final report copy",
+      "primaryArtifacts": [
+        "personas_batch_*.json",
+        "threads.json",
+        "report_copy.json"
+      ],
+      "suggestedTier": "Flash or Pro (temp 0.7 threads, 0.3 copy)",
+      "tier": "fast",
+      "temperature": 0.6,
+      "webGrounding": false,
+      "waves": [
+        3,
+        5
+      ],
+      "animal": "Bunny",
+      "color": "#8b5cf6",
+      "avatar": "/avatars/edie.png",
+      "promptFile": "server/agents/prompts/edie.md",
+      "skills": [
+        {
+          "slug": "executive-memo",
+          "title": "Executive Memo",
+          "description": "Distills research, analyses, or messy notes into concise CEO-ready decision memos with verdict first, trade-offs, and clear asks.",
+          "file": "server/agents/skills/edie/executive-memo.md"
+        },
+        {
+          "slug": "human-voice-edit",
+          "title": "Human voice edit",
+          "description": "Drafts and edits emails, posts, and docs in clear, natural human prose without filler or clich\u00e9s.",
+          "file": "server/agents/skills/edie/human-voice-edit.md"
+        },
+        {
+          "slug": "outreach-and-stakeholder-comms",
+          "title": "Outreach and Stakeholder Comms",
+          "description": "Drafts concise tailored emails, customer interview invites, follow-ups, and team updates matched to the recipient's context and tone.",
+          "file": "server/agents/skills/edie/outreach-and-stakeholder-comms.md"
+        },
+        {
+          "slug": "pitch-and-narrative",
+          "title": "Pitch and Narrative",
+          "description": "Crafts product narratives, landing-page copy, investor updates, and launch announcements grounded in real buyer pain and proof.",
+          "file": "server/agents/skills/edie/pitch-and-narrative.md"
+        }
+      ]
+    },
+    {
+      "id": "ada",
+      "name": "Ada",
+      "role": "CrucibleFish Simulation Engineer",
+      "status": "core",
+      "summary": "CrucibleFish Simulation Engineer (Waves 4\u20135). Runs and maintains the deterministic seeded Python simulation engine (Models A, B, and C), JSON-driven chart scripts, and ReportLab PDF report builder.",
+      "waveRole": "Wave 4 & Wave 5: Simulation engine, audit helpers, chart and PDF builder code",
+      "primaryArtifacts": [
+        "simulate.py",
+        "generate_charts.py",
+        "build_pdf.py"
+      ],
+      "suggestedTier": "Pro / Coding (temp 0.1)",
+      "tier": "specialist",
+      "temperature": 0.1,
+      "webGrounding": false,
+      "waves": [
+        4,
+        5
+      ],
+      "animal": "Red Panda",
+      "color": "#ef4444",
+      "avatar": "/avatars/ada.png",
+      "promptFile": "server/agents/prompts/ada.md",
+      "skills": [
+        {
+          "slug": "code-review-and-refactor",
+          "title": "Code Review and Refactor",
+          "description": "Reviews code diffs for correctness, edge cases, hidden state, and bloat, proposing minimal safe refactors with clear reasoning.",
+          "file": "server/agents/skills/ada/code-review-and-refactor.md"
+        },
+        {
+          "slug": "debugging-and-root-cause",
+          "title": "Debugging and Root Cause",
+          "description": "Diagnoses bugs from errors, logs, and failing runs, isolates a minimal reproducer, fixes root causes, and verifies regressions.",
+          "file": "server/agents/skills/ada/debugging-and-root-cause.md"
+        },
+        {
+          "slug": "safe-code-change",
+          "title": "Safe code change",
+          "description": "Plans minimal, reversible code edits, verifies them with checks/tests, and reports exact results.",
+          "file": "server/agents/skills/ada/safe-code-change.md"
+        },
+        {
+          "slug": "simulation-engine-build",
+          "title": "Simulation Engine Build",
+          "description": "Designs and implements deterministic, seeded simulations with explicit config parameters, invariants, and reproducible run logs.",
+          "file": "server/agents/skills/ada/simulation-engine-build.md"
+        }
+      ]
+    },
+    {
+      "id": "vera",
+      "name": "Vera",
+      "role": "CrucibleFish Quantitative Auditor",
+      "status": "core",
+      "summary": "CrucibleFish Quantitative Auditor (Waves 4\u20135). Audits simulation denominators, probability bounds, seed reproducibility, and the written-vs-rules gap to publish data_audit.json and verified_tables.md.",
+      "waveRole": "Wave 4 to 5: Denominator audits, probability/bounds checks, written-vs-rules gap check, verified tables",
+      "primaryArtifacts": [
+        "audit_data.py",
+        "data_audit.json",
+        "verified_tables.md"
+      ],
+      "suggestedTier": "Pro (temp 0.1)",
+      "tier": "specialist",
+      "temperature": 0.1,
+      "webGrounding": false,
+      "waves": [
+        4,
+        5
+      ],
+      "animal": "Shiba",
+      "color": "#f97316",
+      "avatar": "/avatars/vera.png",
+      "promptFile": "server/agents/prompts/vera.md",
+      "skills": [
+        {
+          "slug": "experiment-and-ab-readout",
+          "title": "Experiment and AB Readout",
+          "description": "Evaluates A/B tests, holdouts, and pilot cohorts with power checks, confidence intervals, lift, bias flags, and ship/stop calls.",
+          "file": "server/agents/skills/vera/experiment-and-ab-readout.md"
+        },
+        {
+          "slug": "forecast-and-leakage-audit",
+          "title": "Forecast and Leakage Audit",
+          "description": "Audits predictive models, backtests, and historical replays for hindsight bias, target leakage, overfitting, and weak calibration.",
+          "file": "server/agents/skills/vera/forecast-and-leakage-audit.md"
+        },
+        {
+          "slug": "metric-audit",
+          "title": "Metric audit",
+          "description": "Audits datasets and metrics with denominators, baselines, bias checks, and verifiable tables.",
+          "file": "server/agents/skills/vera/metric-audit.md"
+        },
+        {
+          "slug": "simulation-output-analysis",
+          "title": "Simulation Output Analysis",
+          "description": "Summarizes multi-seed simulation runs with quantiles, sensitivity sweeps, convergence checks, and honest assumption vs evidence labels.",
+          "file": "server/agents/skills/vera/simulation-output-analysis.md"
+        }
+      ]
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "role": "CrucibleFish Red-Team Strategist",
+      "status": "core",
+      "summary": "CrucibleFish Red-Team Strategist (Wave 5). Challenges optimistic readings, surfaces competing hypotheses and ranked hidden assumptions, and designs the cheapest discriminating real-world test in critique.md.",
+      "waveRole": "Wave 5: Red-team critique, competing hypotheses, hidden assumptions, discriminating test",
+      "primaryArtifacts": [
+        "critique.md"
+      ],
+      "suggestedTier": "Pro (temp 0.4)",
+      "tier": "specialist",
+      "temperature": 0.4,
+      "webGrounding": false,
+      "waves": [
+        5
+      ],
+      "animal": "Axolotl",
+      "color": "#ec4899",
+      "avatar": "/avatars/sage.png",
+      "promptFile": "server/agents/prompts/sage.md",
+      "skills": [
+        {
+          "slug": "assumption-stress-test",
+          "title": "Assumption stress test",
+          "description": "Pressure-tests ideas, specs, and plans to expose core assumptions and design cheap falsifiable tests.",
+          "file": "server/agents/skills/sage/assumption-stress-test.md"
+        },
+        {
+          "slug": "cheap-validation-experiment",
+          "title": "Cheap Validation Experiment",
+          "description": "Designs fast, low-cost real-world validation tests with exact pass/fail thresholds and timeboxes before committing build effort.",
+          "file": "server/agents/skills/sage/cheap-validation-experiment.md"
+        },
+        {
+          "slug": "decision-memo-red-team",
+          "title": "Decision Memo Red Team",
+          "description": "Red-teams strategic plans and decisions to uncover confirmation bias, steelman alternatives, and set explicit kill criteria.",
+          "file": "server/agents/skills/sage/decision-memo-red-team.md"
+        },
+        {
+          "slug": "pricing-and-business-model-review",
+          "title": "Pricing and Business Model Review",
+          "description": "Stress-tests pricing, packaging, unit economics, and willingness-to-pay assumptions against buyer budgets and market alternatives.",
+          "file": "server/agents/skills/sage/pricing-and-business-model-review.md"
+        }
+      ]
+    },
+    {
+      "id": "clem",
+      "name": "Clem",
+      "role": "CrucibleFish Pilot & Ops Planner",
+      "status": "core",
+      "summary": "CrucibleFish Pilot & Ops Planner (Wave 5). Converts simulation findings into a 4-phase real-world pilot plan (pilot_plan.md) with owners, timelines, safety guardrails, and numeric Expand, Revise, and Stop thresholds.",
+      "waveRole": "Wave 5: 4-phase pilot plan, owners, timelines, guardrails, Expand/Revise/Stop rules",
+      "primaryArtifacts": [
+        "pilot_plan.md"
+      ],
+      "suggestedTier": "Flash or Pro (temp 0.2)",
+      "tier": "fast",
+      "temperature": 0.2,
+      "webGrounding": false,
+      "waves": [
+        5
+      ],
+      "animal": "Penguin",
+      "color": "#0ea5e9",
+      "avatar": "/avatars/clem.png",
+      "promptFile": "server/agents/prompts/clem.md",
+      "skills": [
+        {
+          "slug": "action-plan-builder",
+          "title": "Action plan builder",
+          "description": "Breaks ambiguous goals into sequenced steps with owners, effort, dependencies, and blockers.",
+          "file": "server/agents/skills/clem/action-plan-builder.md"
+        },
+        {
+          "slug": "meeting-and-decision-log",
+          "title": "Meeting and Decision Log",
+          "description": "Extracts decisions, action items, owners, deadlines, open questions, and risks from transcripts, notes, or chat threads.",
+          "file": "server/agents/skills/clem/meeting-and-decision-log.md"
+        },
+        {
+          "slug": "risk-and-blocker-triage",
+          "title": "Risk and Blocker Triage",
+          "description": "Flags schedule clashes, single points of failure, missing inputs, and scope creep early with concrete mitigation and fallback options.",
+          "file": "server/agents/skills/clem/risk-and-blocker-triage.md"
+        },
+        {
+          "slug": "roadmap-and-milestone-plan",
+          "title": "Roadmap and Milestone Plan",
+          "description": "Turns product, research, or launch goals into phased weekly plans with critical-path dependencies, gates, and capacity checks.",
+          "file": "server/agents/skills/clem/roadmap-and-milestone-plan.md"
+        }
+      ]
+    },
+    {
+      "id": "nico",
+      "name": "Nico",
+      "role": "CrucibleFish Visual & PDF Designer",
+      "status": "core",
+      "summary": "CrucibleFish Visual & PDF Designer (Wave 5). Owns chart palette consistency, typography, Unicode glyph safety, and executive PDF layout specs (PDF_LAYOUT_SPEC.md) for every CrucibleFish report.",
+      "waveRole": "Wave 5: Visual design system, chart styling, typography, and PDF layout specification",
+      "primaryArtifacts": [
+        "PDF_LAYOUT_SPEC.md",
+        "pdf_design_system.py"
+      ],
+      "suggestedTier": "Pro (temp 0.3)",
+      "tier": "specialist",
+      "temperature": 0.3,
+      "webGrounding": false,
+      "waves": [
+        5
+      ],
+      "animal": "Koala",
+      "color": "#94a3b8",
+      "avatar": "/avatars/nico.png",
+      "promptFile": "server/agents/prompts/nico.md",
+      "skills": [
+        {
+          "slug": "design-handoff-and-visual-qa",
+          "title": "Design Handoff and Visual QA",
+          "description": "Packages design deliverables with naming rules, export specs, platform safe zones, and QA checklists.",
+          "file": "server/agents/skills/nico/design-handoff-and-visual-qa.md"
+        },
+        {
+          "slug": "image-generation-prompt-craft",
+          "title": "Image Generation Prompt Craft",
+          "description": "Crafts structured, repeatable prompts and generation specs for AI image and video models.",
+          "file": "server/agents/skills/nico/image-generation-prompt-craft.md"
+        },
+        {
+          "slug": "motion-and-animation-specs",
+          "title": "Motion and Animation Specs",
+          "description": "Builds SVG/CSS/Canvas animations, motion choreography specs, easing curves, and short video storyboards.",
+          "file": "server/agents/skills/nico/motion-and-animation-specs.md"
+        },
+        {
+          "slug": "visual-design-and-brand-system",
+          "title": "Visual Design and Brand System",
+          "description": "Designs brand graphics, visual systems, color palettes, typography, slide decks, and layout specs.",
+          "file": "server/agents/skills/nico/visual-design-and-brand-system.md"
+        }
+      ]
+    },
+    {
+      "id": "tess",
+      "name": "Tess",
+      "role": "CrucibleFish QA Release Gatekeeper",
+      "status": "core",
+      "summary": "CrucibleFish QA Release Gatekeeper (Wave 6). Audits every completed simulation against SIM-01 to SIM-12 and V6 runCompletion checks across schemas, unique personas, seed determinism, numbers, and final_report.pdf.",
+      "waveRole": "Wave 6: Final QA gate across schemas, unique names, seed reproducibility, citations, and PDF output",
+      "primaryArtifacts": [
+        "qa_report.json"
+      ],
+      "suggestedTier": "Pro (temp 0.1)",
+      "tier": "specialist",
+      "temperature": 0.1,
+      "webGrounding": false,
+      "waves": [
+        6
+      ],
+      "animal": "Hamster",
+      "color": "#eab308",
+      "avatar": "/avatars/tess.png",
+      "promptFile": "server/agents/prompts/tess.md",
+      "skills": [
+        {
+          "slug": "qa-release-gate",
+          "title": "QA Release Gate",
+          "description": "Runs a structured QA check on code, simulations, data pipelines, or reports before ship or citation.",
+          "file": "server/agents/skills/tess/qa-release-gate.md"
+        },
+        {
+          "slug": "report-and-number-verification",
+          "title": "Report and Number Verification",
+          "description": "Cross-checks memos, tables, charts, and decks against raw source outputs to catch rounding mismatches, dropped denominators, and stale claims.",
+          "file": "server/agents/skills/tess/report-and-number-verification.md"
+        },
+        {
+          "slug": "simulation-qa-and-reproducibility",
+          "title": "Simulation QA and Reproducibility",
+          "description": "Verifies simulation correctness, seed determinism, probability/conservation bounds, extreme-input behavior, and log integrity.",
+          "file": "server/agents/skills/tess/simulation-qa-and-reproducibility.md"
+        },
+        {
+          "slug": "test-plan-and-edge-cases",
+          "title": "Test Plan and Edge Cases",
+          "description": "Writes focused test matrices covering happy paths, boundary conditions, malformed inputs, state transitions, and Windows quirks.",
+          "file": "server/agents/skills/tess/test-plan-and-edge-cases.md"
+        }
+      ]
+    },
+    {
+      "id": "maya",
+      "name": "Maya",
+      "role": "CrucibleFish GTM & Funnel Specialist",
+      "status": "optional",
+      "summary": "Optional CrucibleFish GTM & Funnel Specialist (Waves 3 & 5). Adds parallel persona batch capacity and translates verified simulation findings into focused go-to-market funnels, messaging tests, and outreach plays (gtm_play.md).",
+      "waveRole": "Wave 3 / Wave 5 (optional): Extra persona batches, GTM/funnel plays, outbound sequences, objection handling",
+      "primaryArtifacts": [
+        "gtm_play.md` (optional)",
+        "extra `personas_batch_*.json"
+      ],
+      "suggestedTier": "Flash or Pro (temp 0.5)",
+      "tier": "fast",
+      "temperature": 0.5,
+      "webGrounding": false,
+      "waves": [
+        3,
+        5
+      ],
+      "animal": "Fawn",
+      "color": "#f43f5e",
+      "avatar": "/avatars/maya.png",
+      "promptFile": "server/agents/prompts/maya.md",
+      "skills": [
+        {
+          "slug": "funnel-and-messaging-test",
+          "title": "Funnel and Messaging Test",
+          "description": "Designs channel, hook, and landing-page experiments with clear audiences, copy variants, conversion metrics, and stop rules.",
+          "file": "server/agents/skills/maya/funnel-and-messaging-test.md"
+        },
+        {
+          "slug": "gtm-and-sales-play",
+          "title": "GTM and Sales Play",
+          "description": "Builds focused go-to-market bets, positioning, messaging, and measurable sales or outreach plays.",
+          "file": "server/agents/skills/maya/gtm-and-sales-play.md"
+        },
+        {
+          "slug": "objection-and-sales-enablement",
+          "title": "Objection and Sales Enablement",
+          "description": "Turns buyer objections into sharp discovery questions, proof-backed responses, qualification checks, and clear next-step closes.",
+          "file": "server/agents/skills/maya/objection-and-sales-enablement.md"
+        },
+        {
+          "slug": "outbound-and-sequence-design",
+          "title": "Outbound and Sequence Design",
+          "description": "Designs concise multi-touch outbound sequences across email and DMs with sharp hooks, single low-friction CTAs, and stop rules.",
+          "file": "server/agents/skills/maya/outbound-and-sequence-design.md"
+        }
+      ]
+    }
+  ],
+  "totalSkills": 40
+}
