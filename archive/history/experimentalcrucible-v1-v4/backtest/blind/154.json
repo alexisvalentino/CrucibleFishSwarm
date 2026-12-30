@@ -1,0 +1,15 @@
+{
+  "n": 154,
+  "market": "United States",
+  "launchYear": "2010",
+  "idea": "Subscription service streaming video games from remote servers",
+  "targetUsers": "PC and Mac users who want to play recent games without powerful hardware.",
+  "coreOffer": "Games run on the company's servers and stream as video to the user's computer, so users can rent, buy or demo games without installing them.",
+  "currentWorkaround": "Buying game discs or downloads and a capable console or PC.",
+  "facts": [
+    "Monthly service fee announced at USD 14.95, with games bought or rented on top.",
+    "Quality depends on the user's broadband connection.",
+    "Founded by a well-known Silicon Valley inventor.",
+    "Requires deals with game publishers to carry titles."
+  ]
+}

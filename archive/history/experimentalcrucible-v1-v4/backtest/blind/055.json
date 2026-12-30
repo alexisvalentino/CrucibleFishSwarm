@@ -1,0 +1,16 @@
+{
+  "n": 55,
+  "market": "Global",
+  "launchYear": "2014",
+  "idea": "Mobile app that lets shoppers buy instantly from ads, posters and broadcasts",
+  "targetUsers": "Retailers and brands that want to sell directly from advertising, and smartphone shoppers.",
+  "coreOffer": "A shopper app that stores payment and delivery details on the phone and completes a purchase after scanning a QR code, hearing an audio watermark in a broadcast, or detecting a beacon.",
+  "currentWorkaround": "Shoppers see an ad, then visit a store or retailer website and check out with a card form.",
+  "facts": [
+    "Retailers integrate the service; shoppers use the app for free.",
+    "Uses QR codes, inaudible audio watermarks and Bluetooth beacons rather than NFC.",
+    "More than 240 retailers are reported as signed up at launch.",
+    "Raised a USD 76 million Series A in August 2013.",
+    "Competes with NFC phone wallets and retailers' own mobile apps."
+  ]
+}

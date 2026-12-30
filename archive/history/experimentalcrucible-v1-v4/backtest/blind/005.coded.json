@@ -1,0 +1,33 @@
+{
+    "n":  5,
+    "inputs":  {
+                   "buyer":  "smb",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "high",
+                   "switching":  "hard",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "money"
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "pricePerMonth":  "Per-transaction fee with no amount stated.",
+                "frequency":  "Payments are coded weekly and these merchants take few card payments.",
+                "unitEconomics":  "Fee per transaction is not quantified.",
+                "switching":  "Requires a hardware card reader.",
+                "subsidy":  "Not stated.",
+                "buyer":  "Small merchants pay.",
+                "regulation":  "Card payment processing requires rules compliance; no licence stated.",
+                "competition":  "Only bank terminals on contracts exist locally; the US reader is not offered in Sweden.",
+                "free":  "Merchants pay a transaction fee.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Processes and moves card payments for the merchant.",
+                "pain":  "Renting a terminal on a monthly contract costs money while cash-only loses sales."
+            }
+}

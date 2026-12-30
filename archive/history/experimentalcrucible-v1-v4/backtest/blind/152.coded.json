@@ -1,0 +1,33 @@
+{
+    "n":  152,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "warm",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Bangkok residents order.",
+                "pricePerMonth":  "Per-order delivery charge amount not stated, coded 0.",
+                "free":  "Users pay per-order delivery charges.",
+                "frequency":  "Food delivery is weekly.",
+                "pain":  "Not stated; default medium.",
+                "switching":  "Companion app, quick to try.",
+                "channel":  "Reaches existing users of the companys messaging app.",
+                "trustKinds":  "Paying for food and messengers is not money trust.",
+                "competition":  "Existing delivery apps have limited restaurant lists.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Delivery charge amount not stated."
+            }
+}

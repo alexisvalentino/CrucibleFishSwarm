@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "note": "Outcome key for scoring only. Never read this file when generating predictions or coding case inputs.",
+  "notPredictionInput": true,
+  "outcomes": [
+    {
+      "caseId": "grab_mytaksi",
+      "direction": "positive",
+      "summary": "By its fifth anniversary, Grab reported over 45 million app downloads and up to 2.5 million daily rides.",
+      "source": {
+        "title": "Moving SEA Together: five years of Grab",
+        "publishedAt": "2017-06-06",
+        "url": "https://www.grab.com/sg/wp-content/uploads/media/images/press/GRAB_5_YEARS_Moving_SEA_Together_Report.pdf#page=9"
+      }
+    },
+    {
+      "caseId": "carousell",
+      "direction": "positive",
+      "summary": "In 2021, Carousell reported tens of millions of users across eight markets and a US$100 million investment round.",
+      "source": {
+        "title": "Carousell Group raises US$100 million",
+        "publishedAt": "2021-09-15",
+        "url": "https://press.carousell.com/2021/09/15/carousell-group-raises-us100-million-from-stic-investments-to-accelerate-classifieds-4-0-in-greater-southeast-asia/"
+      }
+    },
+    {
+      "caseId": "redmart",
+      "direction": "positive",
+      "summary": "Lazada announced an acquisition agreement in 2016 and said RedMart would continue operating independently after the transaction.",
+      "source": {
+        "title": "Lazada Group and RedMart team up in Singapore",
+        "publishedAt": "2016-11-02",
+        "url": "https://lazada-com.oss-ap-southeast-1.aliyuncs.com/60-press-release.pdf#page=1"
+      },
+      "qualification": "Strategic acquisition is treated as a positive commercial outcome; it does not establish standalone profitability."
+    },
+    {
+      "caseId": "shopee",
+      "direction": "positive",
+      "summary": "Sea reported US$11.9 billion Shopee GMV in 2020 and a leading shopping-app position across Southeast Asia and Taiwan.",
+      "source": {
+        "title": "Sea Limited 2020 full-year results",
+        "publishedAt": "2021-03-02",
+        "url": "https://cdn.sea.com/webmain/static/resource/seagroup/website/investornews/4Q2020/khiWHUxulNOmaecf/2021.03.02%20Sea%20Fourth%20Quarter%20and%20Full%20Year%202020%20Results.pdf#page=2"
+      }
+    },
+    {
+      "caseId": "honestbee",
+      "direction": "negative",
+      "summary": "The Singapore High Court records that Honestbee was wound up on 7 July 2020.",
+      "source": {
+        "title": "Mirae Asset Daewoo Co Ltd v Sng Zhiwei Joel [2021] SGHC 166",
+        "publishedAt": "2021-07-02",
+        "url": "https://www.elitigation.sg/gd/s/2021_SGHC_166"
+      }
+    },
+    {
+      "caseId": "qlapa",
+      "direction": "negative",
+      "summary": "Qlapa officially stopped its marketplace service in March 2019 after about four years of operation.",
+      "source": {
+        "title": "Qlapa Tutup Setelah Beroperasi 4 Tahun",
+        "publishedAt": "2019-03-04",
+        "url": "https://teknologi.bisnis.com/read/20190304/266/895856/qlapa-tutup-setelah-beroperasi-4-tahun"
+      }
+    },
+    {
+      "caseId": "razer_pay",
+      "direction": "negative",
+      "summary": "Razer ended beta testing of its B2C wallet in Malaysia and Singapore in 2021 and focused its fintech strategy on merchant payments.",
+      "source": {
+        "title": "Razer 2021 annual results circular",
+        "publishedAt": "2022-03-29",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0329/2022032901804.pdf#page=83"
+      }
+    },
+    {
+      "caseId": "zipster",
+      "direction": "negative",
+      "summary": "The transport app and its developer mobilityX shut down less than two years after the September 2019 launch.",
+      "source": {
+        "title": "SMRT-backed start-up mobilityX and its transport app Zipster shut down",
+        "publishedAt": "2021-06-29",
+        "url": "https://www.straitstimes.com/singapore/smrt-backed-start-up-mobilityx-and-its-transport-app-zipster-shut-down"
+      }
+    },
+    {
+      "caseId": "hooq_ph",
+      "direction": "negative",
+      "summary": "HOOQ commenced creditors' voluntary liquidation in March 2020.",
+      "source": {
+        "title": "Creditors' voluntary liquidation of HOOQ Digital Pte Ltd",
+        "publishedAt": "2020-03-27",
+        "url": "https://cdn1.singteldigital.com/content/dam/singtel/investorRelations/stockExchange/2020/797-sgx.pdf#page=2"
+      }
+    },
+    {
+      "caseId": "viu_my",
+      "direction": "positive",
+      "summary": "PCCW reported Viu's paid subscriber base reached 15.5 million across its markets in 2024, with subscription revenue growth.",
+      "source": {
+        "title": "PCCW 2024 Annual Results Announcement",
+        "publishedAt": "2025-02-21",
+        "url": "https://www.pccw.com/staticfiles/PCCWCorpsite/About%20PCCW/Investor%20Relations/Announcements%20%26%20Notices/2025/Feb/e01_PCCW%202024%20annual%20results%20announcement%202025-02-21.pdf#page=1"
+      }
+    },
+    {
+      "caseId": "lazada",
+      "direction": "positive",
+      "summary": "Alibaba paid about $1 billion for a controlling stake in April 2016 at a $1.5 billion valuation, then paid close to $1 billion more in June 2017 to raise its stake to 83% at a $3.15 billion valuation, with over 100,000 merchants across six countries.",
+      "source": {
+        "title": "Alibaba ups its stake in Southeast Asia's Lazada with $1 billion investment",
+        "publishedAt": "2017-06-28",
+        "url": "https://techcrunch.com/2017/06/28/alibaba-ups-its-stake-in-southeast-asias-lazada-with-1-billion-investment/"
+      },
+      "addedIn": "batch-2"
+    },
+    {
+      "caseId": "tokopedia",
+      "direction": "positive",
+      "summary": "In December 2023 TikTok agreed to invest $1.5 billion (about Rp 23.4 trillion) for roughly 75% of Tokopedia, which was then still operating as part of the GoTo group.",
+      "source": {
+        "title": "TikTok Kuasai 75 Persen Saham Tokopedia, Bayar Rp 23 Triliun",
+        "publishedAt": "2023-12-11",
+        "url": "https://tekno.kompas.com/read/2023/12/11/12000087/tiktok-kuasai-75-persen-saham-tokopedia-bayar-rp-23-triliun"
+      },
+      "addedIn": "batch-2"
+    },
+    {
+      "caseId": "blibli",
+      "direction": "positive",
+      "summary": "Blibli listed on the Indonesia Stock Exchange on 8 November 2022 in the country's second-largest IPO of that year, and its shares rose up to 4.9% on debut.",
+      "source": {
+        "title": "E-commerce firm Blibli up nearly 5% in Indonesia stock debut",
+        "publishedAt": "2022-11-08",
+        "url": "https://www.cnbc.com/2022/11/08/blibli-ipo-stock-of-e-commerce-firm-up-in-indonesia-debut.html"
+      },
+      "addedIn": "batch-2"
+    },
+    {
+      "caseId": "sale_stock_sorabel",
+      "direction": "negative",
+      "summary": "Sorabel (renamed from Sale Stock in 2019) stopped operating and went into liquidation effective 30 July 2020, ending employment for all staff.",
+      "source": {
+        "title": "Sorabel Tutup Operasional Akhir Juli 2020 (DailySocial.id, via Wayback Machine)",
+        "publishedAt": "2020-07-23",
+        "url": "https://web.archive.org/web/20241016074437/https://dailysocial.id/post/sorabel-tutup-operasional-akhir-juli-2020"
+      },
+      "addedIn": "batch-2"
+    },
+    {
+      "caseId": "jd_id",
+      "direction": "negative",
+      "summary": "JD.ID stopped taking orders on 15 February 2023 and shut down its Indonesian service on 31 March 2023, after laying off about 30% of staff in December 2022.",
+      "source": {
+        "title": "JD.ID Resmi Tutup, Situs Berubah Jadi E-Commerce China",
+        "publishedAt": "2023-04-03",
+        "url": "https://www.cnnindonesia.com/ekonomi/20230403094756-92-932723/jdid-resmi-tutup-situs-berubah-jadi-e-commerce-china"
+      },
+      "addedIn": "batch-2"
+    },
+    {
+      "caseId": "rakuten_belanja_online",
+      "direction": "negative",
+      "summary": "In February 2016 Rakuten announced it would close its e-commerce marketplaces in Indonesia, Singapore and Malaysia the following month, laying off about 150 staff.",
+      "source": {
+        "title": "Rakuten Writes Down $340M In Assets, Shutters Marketplaces In Southeast Asia",
+        "publishedAt": "2016-02-12",
+        "url": "https://techcrunch.com/2016/02/12/raktrenchment/"
+      },
+      "addedIn": "batch-2"
+    },
+    {
+      "caseId": "touch_n_go_ewallet",
+      "direction": "positive",
+      "summary": "By 2024 the wallet had 22 million eKYC-verified users, FY2023 revenue of RM234.5 million, and its operator turned a profit in Q3 2024 while forecasting its first full-year profit for 2025.",
+      "source": {
+        "title": "TNG Digital foresees first full-year profit in 2025 amid plans to deepen user relationship",
+        "publishedAt": "2024-11-11",
+        "url": "https://theedgemalaysia.com/node/733479"
+      },
+      "addedIn": "batch-2"
+    },
+    {
+      "caseId": "stashaway",
+      "direction": "positive",
+      "summary": "Less than four years after its July 2017 launch, the service managed over US$1 billion in assets and had expanded to Malaysia, Thailand, Hong Kong and the UAE.",
+      "source": {
+        "title": "StashAway achieves assets under management of over US$1b",
+        "publishedAt": "2021-01-25",
+        "url": "https://theedgemalaysia.com/article/stashaway-achieves-assets-under-management-over-us1b"
+      },
+      "addedIn": "batch-2"
+    },
+    {
+      "caseId": "joox_malaysia",
+      "direction": "positive",
+      "summary": "Within about 18 months the app topped the music charts in Hong Kong, Thailand, Malaysia and Indonesia with 50 million downloads, according to a McKinsey study.",
+      "source": {
+        "title": "Tencent's Joox music streaming service proves a hit across Asia",
+        "publishedAt": "2016-11-17",
+        "url": "https://www.scmp.com/tech/china-tech/article/2046842/tencents-joox-music-streaming-service-proves-hit-across-asia"
+      },
+      "addedIn": "batch-2"
+    },
+    {
+      "caseId": "hodlnaut",
+      "direction": "negative",
+      "summary": "In November 2023 the platform was ordered to liquidate and repay about 17,000 customers.",
+      "source": {
+        "title": "Crypto Lender Hodlnaut Ordered To Liquidate, Repay 17,000 Customers",
+        "publishedAt": "2023-11-13",
+        "url": "https://finance.yahoo.com/news/crypto-lender-hodlnaut-ordered-liquidate-060116554.html"
+      },
+      "addedIn": "batch-2"
+    },
+    {
+      "caseId": "zipmex_thailand",
+      "direction": "negative",
+      "summary": "Thailand's Finance Minister, on the SEC's recommendation, revoked the exchange's digital asset exchange and broker licences effective 28 May 2024 because of its financial condition and inadequate management.",
+      "source": {
+        "title": "Zipmex's digital asset exchange and broker licenses revoked",
+        "publishedAt": "2024-06-10",
+        "url": "https://www.sec.or.th/EN/Pages/News_Detail.aspx?SECID=10850"
+      },
+      "addedIn": "batch-2"
+    },
+    {
+      "caseId": "tiktok_music_indonesia",
+      "direction": "negative",
+      "summary": "The operator announced the service would shut down on 28 November 2024, about 16 months after launch, with subscription renewals cancelled.",
+      "source": {
+        "title": "TikTok is killing its short-lived music streaming platform.",
+        "publishedAt": "2024-09-24",
+        "url": "https://www.theverge.com/2024/9/24/24252949/tiktok-is-killing-its-short-lived-music-streaming-platform"
+      },
+      "addedIn": "batch-2"
+    },
+    {
+      "caseId": "gojek",
+      "direction": "positive",
+      "summary": "Gojek merged with Tokopedia to form GoTo, which listed on the Indonesia Stock Exchange in April 2022 after raising US$1.1bn, with about 2.5 million registered drivers.",
+      "source": {
+        "title": "For Indonesia's tech star GoTo, success a long time in the making (Al Jazeera)",
+        "publishedAt": "2022-04-14",
+        "url": "https://www.aljazeera.com/economy/2022/4/14/for-indonesias-tech-star-goto-success-a-long-time-in-the-making"
+      },
+      "addedIn": "batch-2"
+    },
+    {
+      "caseId": "line_man",
+      "direction": "positive",
+      "summary": "After merging with Wongnai, the service had raised more than US$372m at a valuation above US$1bn and was weighing an IPO, while competing with GrabFood for the lead in Thai food delivery.",
+      "source": {
+        "title": "Thai food delivery app Line Man Wongnai weighs IPO in Thailand, US in 2025 (TechCrunch)",
+        "publishedAt": "2024-05-08",
+        "url": "https://techcrunch.com/2024/05/08/thai-food-delivery-app-line-man-wongnai-weighs-ipo-in-thailand-us-in-2025/"
+      },
+      "addedIn": "batch-2"
+    },
+    {
+      "caseId": "xanh_sm",
+      "direction": "positive",
+      "summary": "By October 2026 the service had completed about 850 million rides and operated in nine markets, including Laos, Indonesia, the Philippines, India and the US.",
+      "source": {
+        "title": "Green SM of Southeast Asia richest man launches all-electric taxi service in US (VnExpress International)",
+        "publishedAt": "2026-10-15",
+        "url": "https://e.vnexpress.net/news/tech/tech-news/green-sm-of-southeast-asia-richest-man-launches-all-electric-taxi-service-in-us-5132816.html"
+      },
+      "addedIn": "batch-2"
+    },
+    {
+      "caseId": "obike",
+      "direction": "negative",
+      "summary": "oBike abruptly ceased operations in Singapore in June 2018, leaving at least 14,000 bicycles on the streets and users seeking refunds of deposits of up to S$49.",
+      "source": {
+        "title": "oBike's rental bicycles remain uncollected across Singapore, but town councils prepared to take action (The Straits Times)",
+        "publishedAt": "2018-06-27",
+        "url": "https://www.straitstimes.com/singapore/transport/fate-of-thousands-of-obikes-in-limbo-after-firm-shuts-down-singapore-business"
+      },
+      "addedIn": "batch-2"
+    },
+    {
+      "caseId": "baemin_vietnam",
+      "direction": "negative",
+      "summary": "Baemin stopped all services in Vietnam from 8 December 2023, citing intense competition, after holding 12% of the food delivery market against Grab's 45% and ShopeeFood's 41%.",
+      "source": {
+        "title": "Food delivery company Baemin to exit Vietnam (VnExpress International)",
+        "publishedAt": "2023-11-24",
+        "url": "https://e.vnexpress.net/news/business/companies/food-delivery-company-baemin-to-exit-vietnam-4680947.html"
+      },
+      "addedIn": "batch-2"
+    },
+    {
+      "caseId": "goviet",
+      "direction": "negative",
+      "summary": "GoTo closed its Gojek ride-hailing, food delivery and courier business in Vietnam effective 16 September 2024, when the unit accounted for less than 1% of GoTo's gross transactions.",
+      "source": {
+        "title": "GoTo exits tough Vietnam market to focus on reaching profit (The Business Times)",
+        "publishedAt": "2024-09-04",
+        "url": "https://www.businesstimes.com.sg/companies-markets/transport-logistics/goto-exits-tough-vietnam-market-focus-reaching-profit"
+      },
+      "addedIn": "batch-2"
+    },
+    {
+      "caseId": "propertyguru",
+      "direction": "positive",
+      "summary": "EQT completed its acquisition of PropertyGuru for USD 6.70 per share, an equity value of about USD 1.1 billion, when the company served over 31 million property seekers a month across four countries.",
+      "source": {
+        "title": "EQT Completes Acquisition of PropertyGuru",
+        "publishedAt": "2024-12-13",
+        "url": "https://eqtgroup.com/news/eqt-completes-acquisition-of-propertyguru"
+      },
+      "addedIn": "batch-2"
+    },
+    {
+      "caseId": "halodoc",
+      "direction": "positive",
+      "summary": "Halodoc raised a US$80 million Series C led by Astra with Temasek and others, and said it served over 20 million users monthly with more than 20,000 licensed doctors.",
+      "source": {
+        "title": "Novo Holdings participates in US$ 80 million Series C investment in Indonesia's Largest Health-tech Platform Halodoc (PR Newswire via MENAFN)",
+        "publishedAt": "2021-04-21",
+        "url": "https://menafn.com/1101958037/Novo-Holdings-participates-in-US-80-million-Series-C-investment-in-Indonesias-Largest-Health-tech-Platform-Halodoc"
+      },
+      "addedIn": "batch-2"
+    },
+    {
+      "caseId": "ruangguru",
+      "direction": "positive",
+      "summary": "Ruangguru recorded over US$63 million in 2020 revenue and a US$1.8 million operating profit, its first profitable year, with more than 22 million users in three countries.",
+      "source": {
+        "title": "Ruangguru becomes profitable, sales grow 4x",
+        "publishedAt": "2021-10-08",
+        "url": "https://www.techinasia.com/ruangguru-becomes-profitable-sales-growth-4x"
+      },
+      "addedIn": "batch-2"
+    },
+    {
+      "caseId": "airy_rooms",
+      "direction": "negative",
+      "summary": "Airy told hotel partners it would stop operations permanently at the end of May 2020, after laying off more than two-thirds of its staff.",
+      "source": {
+        "title": "Airy Rooms ceasing operations",
+        "publishedAt": "2020-05-10",
+        "url": "https://travelmole.com/news/hotel/airy-rooms-ceasing-operations"
+      },
+      "addedIn": "batch-2"
+    },
+    {
+      "caseId": "kaodim",
+      "direction": "negative",
+      "summary": "Kaodim announced that the company and all its affiliate platforms would stop operating from July 1, 2022, citing prolonged Covid-19 lockdowns and rising costs.",
+      "source": {
+        "title": "Malaysian startup Kaodim to shut down on July 1, cites rising costs among challenges",
+        "publishedAt": "2022-06-02",
+        "url": "https://www.thestar.com.my/tech/tech-news/2022/06/02/malaysian-startup-kaodim-to-shut-down-on-july-1-cites-rising-costs-among-challenges"
+      },
+      "addedIn": "batch-2"
+    },
+    {
+      "caseId": "lyka",
+      "direction": "negative",
+      "summary": "The Philippine central bank affirmed its July 2021 cease-and-desist order against Lyka as an unregistered payment system operator, leaving the platform shuttered.",
+      "source": {
+        "title": "Lyka closure order affirmed after BSP denies its registration bid via proxy firm",
+        "publishedAt": "2021-10-08",
+        "url": "https://business.inquirer.net/332149/lyka-closure-order-affirmed-after-bsp-denies-its-registration-bid-via-proxy-firm"
+      },
+      "addedIn": "batch-2"
+    }
+  ]
+}

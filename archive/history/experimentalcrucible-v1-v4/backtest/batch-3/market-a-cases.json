@@ -1,0 +1,227 @@
+{
+  "cases": [
+    {
+      "id": "market_local_services_bidding_us",
+      "name": "US Local Service Provider Request and Bid Marketplace",
+      "market": "United States",
+      "launch": "2009-11",
+      "cutoff": "2009-10-31",
+      "domain": "market",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "US Local Service Provider Request and Bid Marketplace",
+        "targetUsers": "US consumers who need a local professional, such as a cleaner, handyman, tutor or photographer, and do not know whom to trust.",
+        "coreOffer": "A website where a customer posts a request for a local service and local providers respond with bids and prices, alongside a directory of provider profiles meant to be more trustworthy than classified ads.",
+        "currentWorkaround": "Search classified ads, online directories and review sites, or ask friends for referrals, then phone providers one by one.",
+        "region": "United States, starting in the San Francisco Bay Area",
+        "facts": [
+          "Customers post a job request; service providers bid on it and set their own prices.",
+          "Provider listings show a photo, bio and details of the services offered.",
+          "Aims to fix problems of classified-ad sites: no seller verification, no reviews, hard to use.",
+          "A request-and-bid local services startup that won a major startup competition launched a month earlier in the Bay Area."
+        ]
+      }
+    },
+    {
+      "id": "market_home_cleaning_handyman_booking_us",
+      "name": "US Instant Online Booking for Home Cleaners and Handymen",
+      "market": "United States",
+      "launch": "2012",
+      "cutoff": "2011-12-31",
+      "domain": "market",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "US Instant Online Booking for Home Cleaners and Handymen",
+        "targetUsers": "Busy urban renters and homeowners, starting in Boston and New York, who need recurring cleaning or small household repairs.",
+        "coreOffer": "A website where customers instantly book a vetted, pre-approved cleaner or handyman for a set time at an upfront price.",
+        "currentWorkaround": "Call local cleaning agencies or independent handymen found through referrals or classified ads, and negotiate price and time by phone.",
+        "region": "United States (Boston, then New York)",
+        "facts": [
+          "Customers book and pay online; the work is done by independent professionals.",
+          "Professionals are screened before they can take bookings.",
+          "Pitched as an instant-booking service rather than an errand marketplace where workers bid.",
+          "Existing errand marketplaces and traditional cleaning agencies already serve the market.",
+          "Incubated at a university innovation lab."
+        ]
+      }
+    },
+    {
+      "id": "market_neighbor_errands_us",
+      "name": "US Marketplace for Outsourcing Errands to Neighbors",
+      "market": "United States",
+      "launch": "2008",
+      "cutoff": "2007-12-31",
+      "domain": "market",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "US Marketplace for Outsourcing Errands to Neighbors",
+        "targetUsers": "Busy people in US cities, starting in Boston, who need small tasks done such as picking up shopping, deliveries, furniture assembly or moving help.",
+        "coreOffer": "A website where users post errands and small jobs and nearby vetted people offer to do them for pay.",
+        "currentWorkaround": "Do the errand yourself, ask friends or family, or hire someone from classified ads.",
+        "region": "United States (Boston)",
+        "facts": [
+          "Workers are local people doing tasks for pay in their spare time.",
+          "Founded by a former software engineer during the recession, when many people wanted extra income.",
+          "Classified-ad sites already carry informal gig and odd-job listings."
+        ]
+      }
+    },
+    {
+      "id": "market_home_services_matching_india",
+      "name": "India Mobile Marketplace Matching Customers With Local Service Providers",
+      "market": "India",
+      "launch": "2014-11",
+      "cutoff": "2014-10-31",
+      "domain": "market",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "India Mobile Marketplace Matching Customers With Local Service Providers",
+        "targetUsers": "Urban Indian households, starting in Delhi, who need services such as home cleaning, beauty at home, repairs or tutors.",
+        "coreOffer": "An Android app and website where a customer answers a few questions about a job and is matched with a handful of rated local providers who reply with quotes.",
+        "currentWorkaround": "Rely on word-of-mouth referrals or search phone-based local listing directories and call many providers.",
+        "region": "India (Delhi)",
+        "facts": [
+          "Matched providers reply in the app with price quotes, promising responses within hours instead of calling many listings.",
+          "Providers must apply to be listed and are rated by customers on a five-star scale.",
+          "Competitors at launch include a large phone and web local-search directory and other funded local-services startups.",
+          "Founded by former management consultants and engineers who had worked in the US."
+        ]
+      }
+    },
+    {
+      "id": "market_laundry_dry_cleaning_pickup_sf",
+      "name": "US Laundry and Dry Cleaning Pickup and Delivery Service",
+      "market": "United States",
+      "launch": "2013",
+      "cutoff": "2012-12-31",
+      "domain": "market",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "US Laundry and Dry Cleaning Pickup and Delivery Service",
+        "targetUsers": "Busy professionals in San Francisco who do not want to carry laundry and dry cleaning to a shop.",
+        "coreOffer": "Scheduled pickup of laundry and dry cleaning from home, cleaned and returned to the door.",
+        "currentWorkaround": "Drop clothes at a neighborhood dry cleaner or laundromat, or wash them at home.",
+        "region": "United States (San Francisco)",
+        "facts": [
+          "Founded by two college friends; launching in San Francisco first.",
+          "A founder grew up helping run his parents' dry cleaning storefront.",
+          "Competitors include neighborhood dry cleaners, laundry lockers and other pickup laundry startups.",
+          "Most neighborhood cleaners already send work out to large central cleaning plants."
+        ]
+      }
+    },
+    {
+      "id": "market_cheap_maid_booking_sf",
+      "name": "US Low-Price Online House Cleaning Booking",
+      "market": "United States",
+      "launch": "2012-07",
+      "cutoff": "2012-06-30",
+      "domain": "market",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "US Low-Price Online House Cleaning Booking",
+        "targetUsers": "Bay Area renters who would like a cleaner but see maid services as a luxury.",
+        "coreOffer": "Book, cancel and reschedule a vetted, insured house cleaner online at about half the usual hourly price.",
+        "currentWorkaround": "Phone a traditional cleaning agency charging around $40 an hour, hire an informal cleaner by referral, or clean yourself.",
+        "region": "United States (San Francisco Bay Area)",
+        "facts": [
+          "Charges $20 an hour, against about $40 an hour at most cleaning services; a standard apartment cleaning takes 2.5 hours.",
+          "Cleaners are background-checked, bonded, insured and trained.",
+          "The founders worked as cleaners themselves to learn the job before launch.",
+          "Competes with agencies and with a startup that offers cleaning as part of general errands.",
+          "Backed by a well-known startup accelerator and angel investors."
+        ]
+      }
+    },
+    {
+      "id": "market_on_demand_laundry_app_la",
+      "name": "US On-Demand Laundry and Dry Cleaning App",
+      "market": "United States",
+      "launch": "2013",
+      "cutoff": "2012-12-31",
+      "domain": "market",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "US On-Demand Laundry and Dry Cleaning App",
+        "targetUsers": "Busy city residents in Los Angeles who want laundry and dry cleaning collected from their door.",
+        "coreOffer": "A mobile app to book a courier who picks up laundry and dry cleaning and returns it about 24 hours later.",
+        "currentWorkaround": "Carry clothes to a local dry cleaner or laundromat a few blocks away.",
+        "region": "United States (Los Angeles)",
+        "facts": [
+          "Customers pay per item for dry cleaning and a separate price for wash and fold.",
+          "The company does no cleaning itself; it uses contract couriers and outsources washing to third-party plants.",
+          "Pitched as displacing the overbuilt network of neighborhood dry cleaners, a $15 billion US industry.",
+          "Other pickup laundry startups and locker services already operate in some cities."
+        ]
+      }
+    },
+    {
+      "id": "market_flat_rate_laundry_bag_sf",
+      "name": "US Flat-Rate Wash-and-Fold Pickup Service",
+      "market": "United States",
+      "launch": "2013-07",
+      "cutoff": "2013-06-30",
+      "domain": "market",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "US Flat-Rate Wash-and-Fold Pickup Service",
+        "targetUsers": "Time-strapped tech workers in San Francisco and Silicon Valley.",
+        "coreOffer": "Schedule a pickup online; a driver collects a bag of laundry, a partner laundromat washes and folds it, and it is returned within two days.",
+        "currentWorkaround": "Use a laundromat or in-building machines, drop clothes at a public laundry locker, or use pay-by-pound pickup services.",
+        "region": "United States (San Francisco, Mountain View, Palo Alto, Menlo Park)",
+        "facts": [
+          "Flat $25 for the first bag per pickup and $15 for each extra bag.",
+          "Two fixed pickup and drop-off windows per day.",
+          "Washing is done by partner laundromats at negotiated discounts.",
+          "Competitors include laundry locker services and several local pickup services that charge by the pound.",
+          "Founders pivoted into the idea during a startup accelerator."
+        ]
+      }
+    },
+    {
+      "id": "market_valet_parking_app_sf",
+      "name": "US On-Demand Valet Parking App",
+      "market": "United States",
+      "launch": "2014-08",
+      "cutoff": "2014-07-31",
+      "domain": "market",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "US On-Demand Valet Parking App",
+        "targetUsers": "Drivers in San Francisco who waste time and money finding parking downtown.",
+        "coreOffer": "A mobile app that sends a valet to meet the driver, park the car in a partner garage nearby and bring it back on request.",
+        "currentWorkaround": "Circle for street parking, risk tickets, or pay for a garage.",
+        "region": "United States (San Francisco)",
+        "facts": [
+          "Charges $15 per use for parking for the day, at or below many downtown garage rates.",
+          "Car wash and refuelling can be added while the car is parked.",
+          "Relies on partnerships with parking garages in each neighborhood served.",
+          "Owners confirm hand-off with a four-digit code."
+        ]
+      }
+    },
+    {
+      "id": "market_personal_valet_app_sf",
+      "name": "US App to Summon a Personal Parking Valet",
+      "market": "United States",
+      "launch": "2014-10",
+      "cutoff": "2014-09-30",
+      "domain": "market",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "US App to Summon a Personal Parking Valet",
+        "targetUsers": "San Francisco drivers going to work or out to dinner in neighborhoods with scarce parking.",
+        "coreOffer": "An iOS app that sends a uniformed valet to meet you anywhere in the city, park your car in a partner lot and return it when you ask.",
+        "currentWorkaround": "Search for street parking, pay for garages, or take a taxi or ride-hail instead of driving.",
+        "region": "United States (San Francisco)",
+        "facts": [
+          "Charges $5 an hour with a $15 daily maximum.",
+          "Carries a $1 million general liability insurance policy; valets are trained and vetted.",
+          "Uses deals with garages and parking lots around the city.",
+          "Another on-demand valet app already operates in the city.",
+          "Raised a $5.5 million seed round from venture firms before launch."
+        ]
+      }
+    }
+  ]
+}

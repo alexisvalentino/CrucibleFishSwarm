@@ -1,0 +1,14 @@
+{
+  "n": 72,
+  "market": "United States",
+  "launchYear": "2013",
+  "idea": "Bay Area delivery of cheap pre-cooked meals within minutes",
+  "targetUsers": "Bay Area residents who want a cheap hot meal fast.",
+  "coreOffer": "Order from a small daily menu of meals cooked in bulk; drivers carry the meals in warming cases in their cars and deliver in under ten minutes.",
+  "currentWorkaround": "Cook at home or order delivery from a traditional restaurant.",
+  "facts": [
+    "Meals cost under USD 10, aiming to be cheaper than cooking or restaurant delivery.",
+    "The company cooks its own meals instead of acting as a middleman for restaurants.",
+    "Only a limited selection of meals is offered each day."
+  ]
+}

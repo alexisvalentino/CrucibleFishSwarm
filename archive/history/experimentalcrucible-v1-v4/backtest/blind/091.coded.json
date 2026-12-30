@@ -1,0 +1,33 @@
+{
+    "n":  91,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  180,
+                   "free":  false,
+                   "frequency":  "daily",
+                   "pain":  "low",
+                   "switching":  "hard",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Households buy.",
+                "pricePerMonth":  "About $6 per pack used daily, excluding the $699 press.",
+                "free":  "Press and packs are paid.",
+                "frequency":  "Regular juice drinkers juice daily.",
+                "pain":  "Bottled juice and home juicers are good alternatives.",
+                "switching":  "Requires buying and installing hardware.",
+                "channel":  "Not stated.",
+                "trustKinds":  "A countertop appliance is not home entry or health care.",
+                "competition":  "Bottled juice and home juicers are widely available.",
+                "regulation":  "Food products need safety compliance but no licence.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

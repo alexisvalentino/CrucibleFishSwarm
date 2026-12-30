@@ -1,0 +1,33 @@
+{
+    "n":  89,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "data"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Individual adults use it.",
+                "pricePerMonth":  "Free to use.",
+                "free":  "Free.",
+                "frequency":  "Budgeting is monthly like bills.",
+                "pain":  "Not stated.",
+                "switching":  "Uploading statements takes setup but nothing must be migrated.",
+                "channel":  "Not stated; the CEO\u0027s phone number is for feedback.",
+                "trustKinds":  "Users upload bank statements.",
+                "competition":  "Established paid desktop finance programs dominate.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

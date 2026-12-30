@@ -1,0 +1,14 @@
+{
+  "n": 20,
+  "market": "United States / Global",
+  "launchYear": "2009",
+  "idea": "Social network for GPS-recorded rides and runs",
+  "targetUsers": "Competitive amateur cyclists and runners.",
+  "coreOffer": "A service where athletes upload GPS-recorded rides and runs, compare times on the same stretches of road with others, and follow friends.",
+  "currentWorkaround": "Cycling computers and GPS watches with their own desktop software, and club rides for comparison.",
+  "facts": [
+    "Freemium: core tracking free, extra features in a paid plan.",
+    "Accepts uploads from third-party GPS devices.",
+    "Founded by two former university rowing teammates."
+  ]
+}

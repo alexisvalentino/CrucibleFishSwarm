@@ -1,0 +1,33 @@
+{
+    "n":  53,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "good"
+               },
+    "why":  {
+                "buyer":  "Urban women buy.",
+                "pricePerMonth":  "Pay only for goods, so 0.",
+                "free":  "No fee beyond goods.",
+                "frequency":  "Beauty is a monthly repeat purchase.",
+                "pain":  "Limited ranges and fakes are a cost but not every time, so medium.",
+                "switching":  "Ordering online needs nothing moved.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Cash on delivery and ordinary checkout.",
+                "competition":  "General marketplaces sell cosmetics with counterfeit concerns.",
+                "regulation":  "No licence stated.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Earns the retail margin on owned inventory."
+            }
+}

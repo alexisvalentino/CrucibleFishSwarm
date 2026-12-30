@@ -1,0 +1,33 @@
+{
+    "n":  66,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "daily",
+                   "pain":  "medium",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Commuters.",
+                "pricePerMonth":  "Fares are passed through; no subscription price.",
+                "free":  "No fee to the product beyond pass-through fares.",
+                "frequency":  "Commuting is daily.",
+                "pain":  "Not stated beyond juggling separate apps.",
+                "switching":  "Booking and payment setup is more than five minutes but nothing hard.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Ordinary fare checkout is not money.",
+                "competition":  "Alternatives are separate single-mode apps.",
+                "regulation":  "No licence stated.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

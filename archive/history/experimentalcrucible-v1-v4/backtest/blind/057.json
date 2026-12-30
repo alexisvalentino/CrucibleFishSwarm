@@ -1,0 +1,15 @@
+{
+  "n": 57,
+  "market": "United States",
+  "launchYear": "2013",
+  "idea": "US On-Demand Laundry and Dry Cleaning App",
+  "targetUsers": "Busy city residents in Los Angeles who want laundry and dry cleaning collected from their door.",
+  "coreOffer": "A mobile app to book a courier who picks up laundry and dry cleaning and returns it about 24 hours later.",
+  "currentWorkaround": "Carry clothes to a local dry cleaner or laundromat a few blocks away.",
+  "facts": [
+    "Customers pay per item for dry cleaning and a separate price for wash and fold.",
+    "The company does no cleaning itself; it uses contract couriers and outsources washing to third-party plants.",
+    "Pitched as displacing the overbuilt network of neighborhood dry cleaners, a $15 billion US industry.",
+    "Other pickup laundry startups and locker services already operate in some cities."
+  ]
+}

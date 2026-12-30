@@ -1,0 +1,15 @@
+{
+  "n": 77,
+  "market": "United Kingdom",
+  "launchYear": "2010",
+  "idea": "UK online marketplace where individuals lend directly to small businesses",
+  "targetUsers": "UK small and medium-sized businesses that need term loans, and individual savers looking for higher returns.",
+  "coreOffer": "A website where businesses post loan requests after a credit check and many individual lenders each fund part of a loan at a set interest rate.",
+  "currentWorkaround": "Businesses borrow from high-street banks or use overdrafts and credit cards; savers use bank deposit accounts.",
+  "facts": [
+    "Businesses repay interest to the individual lenders who fund their loans; the platform arranges the loans.",
+    "Launches after the financial crisis, when UK banks are cutting lending to small businesses to strengthen their balance sheets.",
+    "The first UK peer-to-peer lender, operating since 2005, lends to consumers rather than businesses.",
+    "Founded by three friends who quit their jobs in 2009 to build it."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+    "n":  153,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "home"
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "People posting errands (demand side).",
+                "pricePerMonth":  "No fee stated.",
+                "free":  "No fee to the product stated; pay goes to workers.",
+                "frequency":  "Errands are occasional; monthly.",
+                "pain":  "Not stated; default medium.",
+                "switching":  "Post an errand in minutes.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Workers do tasks such as furniture assembly in the home.",
+                "competition":  "Classified ads carry informal gig listings.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

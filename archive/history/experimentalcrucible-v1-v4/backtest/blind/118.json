@@ -1,0 +1,12 @@
+{
+  "n": 118,
+  "market": "Singapore",
+  "launchYear": "2017",
+  "idea": "Singapore Automated Investing App",
+  "targetUsers": "Retail savers in Singapore who keep most of their money in bank deposits and want a low-effort way to invest.",
+  "coreOffer": "A MAS-licensed digital investment manager that builds and automatically rebalances a personalised, globally diversified ETF portfolio based on the user's chosen risk level, with no minimum balance and no lock-in.",
+  "currentWorkaround": "Bank deposits, unit trusts sold through banks and financial advisers, or self-directed stock and ETF investing through a brokerage.",
+  "facts": [
+    "Price at launch: The management fee is a percentage of assets and the launch fee schedule was not confirmed from a fetched source, so 0 with priceKnown false."
+  ]
+}

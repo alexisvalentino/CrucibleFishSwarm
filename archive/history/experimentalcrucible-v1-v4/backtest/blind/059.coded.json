@@ -1,0 +1,33 @@
+{
+    "n":  59,
+    "inputs":  {
+                   "buyer":  "smb",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Teams writing together decide.",
+                "pricePerMonth":  "No fee stated.",
+                "free":  "Anyone can use it without an account.",
+                "frequency":  "Collaborative writing is weekly.",
+                "pain":  "Emailing documents is slow but works, so medium.",
+                "switching":  "Create a document in seconds with no account.",
+                "channel":  "Not stated.",
+                "trustKinds":  "No listed trust kind.",
+                "competition":  "Only near-real-time web editors exist.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

@@ -1,0 +1,33 @@
+{
+    "n":  36,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Mothers buy.",
+                "pricePerMonth":  "Earns retail margin on goods; no fee.",
+                "free":  "Goods are not a fee.",
+                "frequency":  "Retail buying is monthly.",
+                "pain":  "Discount shopping with good alternatives.",
+                "switching":  "Join with nothing to move.",
+                "channel":  "Not stated; emails are for members.",
+                "trustKinds":  "Selling kids\u0027 goods does not involve children.",
+                "competition":  "Fashion flash sites and general retailers, none in kids\u0027 flash sales.",
+                "regulation":  "No licence.",
+                "subsidy":  "Discounts come from suppliers; no below-cost plan stated.",
+                "unitEconomics":  "Margin size not stated."
+            }
+}

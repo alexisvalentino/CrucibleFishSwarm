@@ -1,0 +1,33 @@
+{
+    "n":  35,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "thin"
+               },
+    "why":  {
+                "buyer":  "Professionals pay.",
+                "pricePerMonth":  "Price not stated.",
+                "free":  "Paid service.",
+                "frequency":  "Laundry is weekly.",
+                "pain":  "Dropping clothes at cleaners works; medium.",
+                "switching":  "Schedule a pickup with nothing to move.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Doorstep pickup does not enter the home.",
+                "competition":  "Local cleaners, lockers and other startups.",
+                "regulation":  "No licence.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Pickup and delivery logistics are a large share of each order."
+            }
+}

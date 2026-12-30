@@ -1,0 +1,33 @@
+{
+    "n":  86,
+    "inputs":  {
+                   "buyer":  "developer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "daily",
+                   "pain":  "medium",
+                   "switching":  "hard",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Developers and small teams pay by card.",
+                "pricePerMonth":  "Paid plan price not stated.",
+                "free":  "Private repos are paid.",
+                "frequency":  "Developers commit code daily.",
+                "pain":  "Not stated.",
+                "switching":  "Users must move their repositories.",
+                "channel":  "Not stated; an invite-only beta is not a stated channel.",
+                "trustKinds":  "Code hosting involves none of the listed trust kinds.",
+                "competition":  "SourceForge and Google Code already host code.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Self-funded, no below-cost plan stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

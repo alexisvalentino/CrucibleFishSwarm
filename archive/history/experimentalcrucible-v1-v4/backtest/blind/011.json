@@ -1,0 +1,12 @@
+{
+  "n": 11,
+  "market": "Indonesia",
+  "launchYear": "2009",
+  "idea": "Indonesia C2C and Small-Merchant Online Marketplace",
+  "targetUsers": "Indonesian shoppers outside and inside big cities who want access to goods not stocked locally, and individuals or small shops who want to sell online.",
+  "coreOffer": "A free website where individuals and small merchants open an online shop and list products, and buyers across Indonesia search and order from them.",
+  "currentWorkaround": "Buying from local shops, travelling to big cities, or trading through online forum buy-and-sell sections and social media with direct bank transfer between strangers.",
+  "facts": [
+    "Price at launch: Buyers pay for goods only; no recurring buyer service fee is documented, so 0 with priceKnown false (no currency conversion needed)."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "n": 124,
+  "market": "United States",
+  "launchYear": "2015",
+  "idea": "Throw-and-fly camera drone that follows the user and films them automatically",
+  "targetUsers": "Outdoor and action-sports enthusiasts and travelers who want video of themselves without a camera operator.",
+  "coreOffer": "A waterproof quadcopter camera that uses GPS and computer vision to follow a small wearable tracker and record 1080p video and photos with no pilot.",
+  "currentWorkaround": "Helmet or handheld action cameras, a friend filming, or manually piloted camera drones.",
+  "facts": [
+    "One-time device purchase, sold first as discounted pre-orders before production.",
+    "Founded in 2013 by two university robotics lab graduates; seed round led by angel investors in 2014.",
+    "Competes with manually piloted consumer camera drones and with other autonomous drone projects in development.",
+    "Recreational drone flying rules apply to users."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "n": 125,
+  "market": "India",
+  "launchYear": "2014",
+  "idea": "India Mobile Marketplace Matching Customers With Local Service Providers",
+  "targetUsers": "Urban Indian households, starting in Delhi, who need services such as home cleaning, beauty at home, repairs or tutors.",
+  "coreOffer": "An Android app and website where a customer answers a few questions about a job and is matched with a handful of rated local providers who reply with quotes.",
+  "currentWorkaround": "Rely on word-of-mouth referrals or search phone-based local listing directories and call many providers.",
+  "facts": [
+    "Matched providers reply in the app with price quotes, promising responses within hours instead of calling many listings.",
+    "Providers must apply to be listed and are rated by customers on a five-star scale.",
+    "Competitors at launch include a large phone and web local-search directory and other funded local-services startups.",
+    "Founded by former management consultants and engineers who had worked in the US."
+  ]
+}

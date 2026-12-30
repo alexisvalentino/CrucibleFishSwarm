@@ -1,0 +1,16 @@
+{
+  "n": 14,
+  "market": "United States",
+  "launchYear": "2012",
+  "idea": "US Low-Price Online House Cleaning Booking",
+  "targetUsers": "Bay Area renters who would like a cleaner but see maid services as a luxury.",
+  "coreOffer": "Book, cancel and reschedule a vetted, insured house cleaner online at about half the usual hourly price.",
+  "currentWorkaround": "Phone a traditional cleaning agency charging around $40 an hour, hire an informal cleaner by referral, or clean yourself.",
+  "facts": [
+    "Charges $20 an hour, against about $40 an hour at most cleaning services; a standard apartment cleaning takes 2.5 hours.",
+    "Cleaners are background-checked, bonded, insured and trained.",
+    "The founders worked as cleaners themselves to learn the job before launch.",
+    "Competes with agencies and with a startup that offers cleaning as part of general errands.",
+    "Backed by a well-known startup accelerator and angel investors."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+    "n":  148,
+    "inputs":  {
+                   "buyer":  "developer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "high",
+                   "switching":  "some",
+                   "channel":  "community",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Developers and their companies pay.",
+                "pricePerMonth":  "Per-minute price amount not stated, coded 0.",
+                "free":  "Pay-as-you-go usage fees.",
+                "frequency":  "Production apps make calls regularly; weekly.",
+                "pain":  "Workaround needs carrier contracts and hardware, clearly costly.",
+                "switching":  "Requires code integration but no contract or data move.",
+                "channel":  "Developer evangelism and hackathons.",
+                "trustKinds":  "No trust kinds.",
+                "competition":  "Carriers and on-premise vendors do it in a manual, hardware-heavy way.",
+                "regulation":  "Telecom rules compliance without a licence stated.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Fee stated but no margin."
+            }
+}

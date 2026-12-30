@@ -1,0 +1,34 @@
+{
+    "n":  95,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "rarely",
+                   "pain":  "high",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "health",
+                                      "data"
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "heavy",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Smartphone users consult.",
+                "pricePerMonth":  "Consultation fees go to doctors; no service fee.",
+                "free":  "No service fee.",
+                "frequency":  "Doctor visits are rare.",
+                "pain":  "Clinic queues cost time every visit and the workaround is clearly bad.",
+                "switching":  "Try in minutes.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Health care with sensitive medical data.",
+                "competition":  "Alternatives are in-person clinics.",
+                "regulation":  "Medicine and pharmacy need licences.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

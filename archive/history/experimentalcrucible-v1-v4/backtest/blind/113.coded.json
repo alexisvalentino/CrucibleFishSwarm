@@ -1,0 +1,33 @@
+{
+    "n":  113,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "City professionals pay.",
+                "pricePerMonth":  "Per-item prices are not stated.",
+                "free":  "Customer pays per item.",
+                "frequency":  "Laundry is a weekly chore.",
+                "pain":  "Saves time but local cleaners work.",
+                "switching":  "Request a pickup in an app with nothing to move.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Couriers collect at the door without entering the home.",
+                "competition":  "Other startups and local cleaners are local or manual alternatives.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "No margin or fee level stated."
+            }
+}

@@ -1,0 +1,33 @@
+{
+    "n":  146,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Residents and students order and pay.",
+                "pricePerMonth":  "Fee not stated, coded 0.",
+                "free":  "The brief implies the service charges but does not say how, so not free.",
+                "frequency":  "Food delivery is weekly.",
+                "pain":  "Not stated; picking up in person is a moderate workaround.",
+                "switching":  "Order from a website in minutes.",
+                "channel":  "Not stated; a simple website is not a channel.",
+                "trustKinds":  "Paying for food and drivers is not money trust; no home entry.",
+                "competition":  "Existing sites mostly list restaurants that deliver themselves.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Fee not stated, so cannot judge thin; unknown."
+            }
+}

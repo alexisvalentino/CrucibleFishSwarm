@@ -1,0 +1,124 @@
+{
+  "outcomes": [
+    {
+      "caseId": "fintech_uk_sme_p2p_lending",
+      "direction": "positive",
+      "summary": "Launched in August 2010 and had facilitated GBP 160 million of loans by October 2013, then expanded to the US and Europe and listed on the London Stock Exchange.",
+      "source": {
+        "title": "Funding Circle - Wikipedia",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Funding_Circle"
+      },
+      "brand": "Funding Circle",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "fintech_nordic_mobile_card_reader",
+      "direction": "positive",
+      "summary": "Launched in Sweden in 2011, expanded to 13 countries, and was bought by PayPal for USD 2.2 billion in 2018, where it kept running as Zettle by PayPal.",
+      "source": {
+        "title": "Zettle - Wikipedia",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Zettle"
+      },
+      "brand": "iZettle",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "fintech_us_app_renters_insurance",
+      "direction": "positive",
+      "summary": "Expanded to the Netherlands and France and went public on the New York Stock Exchange in July 2020.",
+      "source": {
+        "title": "Lemonade, Inc. - Wikipedia",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Lemonade,_Inc."
+      },
+      "brand": "Lemonade",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "fintech_us_tech_health_insurer",
+      "direction": "positive",
+      "summary": "Grew from 16,000 members in its first year to about 400,000 members by January 2020 and was ranked on the Fortune 500 in 2025.",
+      "source": {
+        "title": "Oscar Health - Wikipedia",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Oscar_Health"
+      },
+      "brand": "Oscar Health",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "fintech_us_per_mile_car_insurance",
+      "direction": "positive",
+      "summary": "Expanded to California and other states, began underwriting its own policies in 2016, went public in February 2021 and was bought by Lemonade at an implied equity value of about USD 500 million in 2022.",
+      "source": {
+        "title": "Metromile - Wikipedia",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Metromile"
+      },
+      "brand": "Metromile",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "fintech_ny_health_coop_insurer",
+      "direction": "negative",
+      "summary": "Began selling plans in October 2013 and announced on September 27, 2015 that it would cease operations, effective immediately.",
+      "source": {
+        "title": "Health Republic Insurance of New York - Wikipedia",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Health_Republic_Insurance_of_New_York"
+      },
+      "brand": "Health Republic Insurance of New York",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "fintech_ad_to_buy_mobile_checkout",
+      "direction": "negative",
+      "summary": "Parent company was placed into administration in February 2016, less than two years after launch, and most retailer deals turned out to be non-binding letters of intent.",
+      "source": {
+        "title": "Powa Technologies - Wikipedia",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Powa_Technologies"
+      },
+      "brand": "PowaTag (Powa Technologies)",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "fintech_cn_p2p_lending_platform",
+      "direction": "negative",
+      "summary": "Stopped trading in December 2015 and was shut down by authorities in February 2016 as a Ponzi scheme that had taken about 50 billion yuan from 900,000 investors.",
+      "source": {
+        "title": "Ezubao - Wikipedia",
+        "publishedAt": "2026-11-24",
+        "url": "https://en.wikipedia.org/wiki/Ezubao"
+      },
+      "brand": "Ezubao",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "fintech_us_campus_payment_card",
+      "direction": "negative",
+      "summary": "Launched to college students on September 24, 2014, failed to deliver a viable product, and had shut down by May 2016.",
+      "source": {
+        "title": "Clinkle - Wikipedia",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Clinkle"
+      },
+      "brand": "Clinkle",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "fintech_uk_p2p_loan_investment_manager",
+      "direction": "negative",
+      "summary": "Its peer-to-peer lending platform operated from October 2015 until May 2019, when it ceased its core property-lending investment service after struggling to obtain FCA regulation.",
+      "source": {
+        "title": "BondMason - Wikipedia",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/BondMason"
+      },
+      "brand": "BondMason",
+      "addedIn": "batch-3"
+    }
+  ]
+}

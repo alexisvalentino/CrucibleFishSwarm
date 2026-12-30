@@ -1,0 +1,12 @@
+{
+  "n": 58,
+  "market": "Vietnam",
+  "launchYear": "2023",
+  "idea": "Vietnam All-Electric Taxi and Ride-Hailing App",
+  "targetUsers": "Hanoi residents and visitors who take taxis or app-booked car rides.",
+  "coreOffer": "A taxi service run with a company-owned fleet of electric cars from an affiliated domestic carmaker, with salaried drivers, bookable through its own app, a hotline or street hail.",
+  "currentWorkaround": "Booking car rides through an established regional ride-hailing app or local ride-hailing apps, or using traditional petrol taxi companies.",
+  "facts": [
+    "Price at launch: Riders pay per-trip fares and no recurring service fee is documented, so 0 with priceKnown false; no currency conversion was needed."
+  ]
+}

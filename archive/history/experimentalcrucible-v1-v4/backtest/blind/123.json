@@ -1,0 +1,15 @@
+{
+  "n": 123,
+  "market": "United States",
+  "launchYear": "2011",
+  "idea": "Wi-Fi thermostat that learns a household's schedule and saves energy",
+  "targetUsers": "Homeowners with central heating and cooling who find programmable thermostats hard to use and want lower energy bills.",
+  "coreOffer": "A thermostat that learns from the temperatures users set over the first weeks, builds its own schedule, senses when nobody is home to switch to energy-saving mode, and can be controlled from a phone.",
+  "currentWorkaround": "Manual or programmable thermostats that most people never program, so heating and cooling run when nobody is home.",
+  "facts": [
+    "One-time hardware purchase paid by the homeowner; it replaces the existing wall thermostat.",
+    "Works with most standard central heating and cooling systems using standard wiring connections.",
+    "Founded in 2010 by two former consumer-electronics product executives; backed by venture investors before launch.",
+    "Competes with established thermostat makers selling programmable models through hardware stores and installers."
+  ]
+}

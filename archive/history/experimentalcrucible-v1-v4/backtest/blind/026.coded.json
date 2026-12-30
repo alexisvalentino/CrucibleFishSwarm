@@ -1,0 +1,33 @@
+{
+    "n":  26,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  65,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "high",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "thin"
+               },
+    "why":  {
+                "buyer":  "Drivers pay.",
+                "pricePerMonth":  "$5/hour, $15 daily max, about weekly use: ~$65/month.",
+                "free":  "Per-use fee.",
+                "frequency":  "On-demand valet for work or dinner, about weekly.",
+                "pain":  "Scarce parking costs time every trip and the workaround is bad.",
+                "switching":  "Install app with nothing to move.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Handling a car is not a listed trust kind.",
+                "competition":  "One other valet app, not stated as funded or dominant.",
+                "regulation":  "Parking and valet rules compliance; no licence.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Valet labour is a large share and the fee is small."
+            }
+}

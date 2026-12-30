@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1120" viewBox="0 0 1280 1120" role="img" aria-labelledby="title desc">
+  <title id="title">CrucibleFish logo explorations, concepts 07 through 12</title>
+  <desc id="desc">Six additional minimal logo concepts in the project's current blue, white, and dark ink palette.</desc>
+  <rect width="1280" height="1120" fill="#F8FAFC"/>
+  <text x="40" y="56" fill="#131722" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.5">CrucibleFish</text>
+  <text x="40" y="86" fill="#6A6D78" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="1.4">MORE LOGO STUDIES · DIRECTIONS 07–12</text>
+  <g transform="translate(1020 48)">
+    <circle cx="0" cy="0" r="6" fill="#2962FF"/>
+    <text x="14" y="5" fill="#434651" font-family="Inter, Arial, sans-serif" font-size="13">#2962FF</text>
+    <circle cx="112" cy="0" r="6" fill="#131722"/>
+    <text x="126" y="5" fill="#434651" font-family="Inter, Arial, sans-serif" font-size="13">#131722</text>
+  </g>
+  <path d="M40 108H1240" stroke="#E0E3EB" stroke-width="1"/>
+
+  <!-- 07 Confluence -->
+  <g transform="translate(40 136)">
+    <rect width="580" height="296" rx="18" fill="#FFFFFF" stroke="#E0E3EB"/>
+    <text x="28" y="40" fill="#8A92A6" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">07</text>
+    <text x="60" y="40" fill="#131722" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="650">Confluence</text>
+    <g transform="translate(42 86) scale(1.22)" fill="none" stroke-linecap="round">
+      <path d="M24 9C15 9 9 18 9 32S15 55 24 55" stroke="#131722" stroke-width="4.2"/>
+      <path d="M40 9C49 9 55 18 55 32S49 55 40 55" stroke="#2962FF" stroke-width="4.2"/>
+      <circle cx="32" cy="32" r="5.5" fill="#131722" stroke="none"/>
+    </g>
+    <text x="142" y="139" fill="#131722" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="650" letter-spacing="-0.8">CrucibleFish</text>
+    <text x="143" y="170" fill="#6A6D78" font-family="Inter, Arial, sans-serif" font-size="13">Two open forms meeting around one point.</text>
+    <text x="28" y="256" fill="#8A92A6" font-family="Inter, Arial, sans-serif" font-size="12">A balanced mark for evidence and experiment working together.</text>
+  </g>
+
+  <!-- 08 Cohort -->
+  <g transform="translate(660 136)">
+    <rect width="580" height="296" rx="18" fill="#FFFFFF" stroke="#E0E3EB"/>
+    <text x="28" y="40" fill="#8A92A6" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">08</text>
+    <text x="60" y="40" fill="#131722" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="650">Cohort</text>
+    <g transform="translate(42 86) scale(1.22)">
+      <circle cx="18" cy="18" r="6" fill="#131722"/>
+      <circle cx="46" cy="18" r="6" fill="#131722"/>
+      <circle cx="18" cy="46" r="6" fill="#131722"/>
+      <circle cx="46" cy="46" r="6" fill="#131722"/>
+      <circle cx="32" cy="32" r="8" fill="#2962FF"/>
+    </g>
+    <text x="142" y="139" fill="#131722" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="650" letter-spacing="-0.8">CrucibleFish</text>
+    <text x="143" y="170" fill="#6A6D78" font-family="Inter, Arial, sans-serif" font-size="13">A small group gathered around a shared signal.</text>
+    <text x="28" y="256" fill="#8A92A6" font-family="Inter, Arial, sans-serif" font-size="12">The most data-oriented direction; clear at very small sizes.</text>
+  </g>
+
+  <!-- 09 Open orbit -->
+  <g transform="translate(40 456)">
+    <rect width="580" height="296" rx="18" fill="#FFFFFF" stroke="#E0E3EB"/>
+    <text x="28" y="40" fill="#8A92A6" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">09</text>
+    <text x="60" y="40" fill="#131722" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="650">Open orbit</text>
+    <g transform="translate(42 86) scale(1.22)" fill="none" stroke-linecap="round">
+      <path d="M49 20A23 23 0 1 0 49 44" stroke="#131722" stroke-width="4.2"/>
+      <path d="M47 17A23 23 0 0 1 47 47" stroke="#2962FF" stroke-width="4.2"/>
+      <circle cx="32" cy="32" r="5.4" fill="#131722" stroke="none"/>
+    </g>
+    <text x="142" y="139" fill="#131722" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="650" letter-spacing="-0.8">CrucibleFish</text>
+    <text x="143" y="170" fill="#6A6D78" font-family="Inter, Arial, sans-serif" font-size="13">An open boundary around a steady center.</text>
+    <text x="28" y="256" fill="#8A92A6" font-family="Inter, Arial, sans-serif" font-size="12">Suggests repeatable learning without implying a forecast.</text>
+  </g>
+
+  <!-- 10 Focus frame -->
+  <g transform="translate(660 456)">
+    <rect width="580" height="296" rx="18" fill="#FFFFFF" stroke="#E0E3EB"/>
+    <text x="28" y="40" fill="#8A92A6" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">10</text>
+    <text x="60" y="40" fill="#131722" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="650">Focus frame</text>
+    <g transform="translate(42 86) scale(1.22)" fill="none" stroke="#131722" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M23 10H11V22M41 10H53V22M53 42V54H41M23 54H11V42"/>
+      <rect x="26" y="26" width="12" height="12" rx="2" fill="#2962FF" stroke="none"/>
+    </g>
+    <text x="142" y="139" fill="#131722" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="650" letter-spacing="-0.8">CrucibleFish</text>
+    <text x="143" y="170" fill="#6A6D78" font-family="Inter, Arial, sans-serif" font-size="13">Four corners hold one testable idea in focus.</text>
+    <text x="28" y="256" fill="#8A92A6" font-family="Inter, Arial, sans-serif" font-size="12">Precise and workbench-like, with a strong app icon silhouette.</text>
+  </g>
+
+  <!-- 11 C-basin -->
+  <g transform="translate(40 776)">
+    <rect width="580" height="296" rx="18" fill="#FFFFFF" stroke="#E0E3EB"/>
+    <text x="28" y="40" fill="#8A92A6" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">11</text>
+    <text x="60" y="40" fill="#131722" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="650">C-basin</text>
+    <g transform="translate(42 86) scale(1.22)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M49 16C44 10 38 8 31 8C18 8 9 18 9 32C9 46 18 56 31 56C38 56 44 54 49 48" stroke="#2962FF" stroke-width="5"/>
+      <path d="M30 39H48" stroke="#131722" stroke-width="4"/>
+    </g>
+    <text x="142" y="139" fill="#131722" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="650" letter-spacing="-0.8">CrucibleFish</text>
+    <text x="143" y="170" fill="#6A6D78" font-family="Inter, Arial, sans-serif" font-size="13">A custom C that opens into a small basin.</text>
+    <text x="28" y="256" fill="#8A92A6" font-family="Inter, Arial, sans-serif" font-size="12">A stronger letterform route, reduced to two simple strokes.</text>
+  </g>
+
+  <!-- 12 Tidal lines -->
+  <g transform="translate(660 776)">
+    <rect width="580" height="296" rx="18" fill="#FFFFFF" stroke="#E0E3EB"/>
+    <text x="28" y="40" fill="#8A92A6" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">12</text>
+    <text x="60" y="40" fill="#131722" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="650">Tidal lines</text>
+    <g transform="translate(42 86) scale(1.22)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 19C16 15 22 15 28 19S40 23 46 19H54" stroke="#131722" stroke-width="4"/>
+      <path d="M10 32C16 28 22 28 28 32S40 36 46 32H54" stroke="#2962FF" stroke-width="4"/>
+      <path d="M10 45C16 41 22 41 28 45S40 49 46 45H54" stroke="#131722" stroke-width="4"/>
+    </g>
+    <text x="142" y="139" fill="#131722" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="650" letter-spacing="-0.8">CrucibleFish</text>
+    <text x="143" y="170" fill="#6A6D78" font-family="Inter, Arial, sans-serif" font-size="13">Three even currents reduced to essential strokes.</text>
+    <text x="28" y="256" fill="#8A92A6" font-family="Inter, Arial, sans-serif" font-size="12">A quieter nod to the fish name; no face, chart, or arrow.</text>
+  </g>
+</svg>

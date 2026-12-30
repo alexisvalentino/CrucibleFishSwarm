@@ -1,0 +1,295 @@
+{
+  "scoredAt": "2026-12-13T19:26:21.492Z",
+  "predictionsFrozenAt": "2026-12-05T15:48:21.487Z",
+  "n": 34,
+  "committed": 18,
+  "coverage": 0.5294117647058824,
+  "hits": 8,
+  "accuracy": 0.4444444444444444,
+  "baseline": {
+    "direction": "positive",
+    "accuracy": 0.5,
+    "note": "Always predict the majority direction of the outcome set."
+  },
+  "rank": {
+    "meanP50Positive": 0.23352941176470587,
+    "meanP50Negative": 0.26176470588235295,
+    "pairs": 289,
+    "auc": 0.4186851211072664
+  },
+  "rows": [
+    {
+      "caseId": "grab_mytaksi",
+      "action": "PROTOTYPE",
+      "call": "positive",
+      "outcome": "positive",
+      "p50": 0.3,
+      "hit": true
+    },
+    {
+      "caseId": "carousell",
+      "action": "WAIT BEFORE PIVOT",
+      "call": "abstain",
+      "outcome": "positive",
+      "p50": 0.2,
+      "hit": null
+    },
+    {
+      "caseId": "redmart",
+      "action": "PROTOTYPE",
+      "call": "positive",
+      "outcome": "positive",
+      "p50": 0.3,
+      "hit": true
+    },
+    {
+      "caseId": "shopee",
+      "action": "WAIT BEFORE PIVOT",
+      "call": "abstain",
+      "outcome": "positive",
+      "p50": 0.2,
+      "hit": null
+    },
+    {
+      "caseId": "honestbee",
+      "action": "PROTOTYPE",
+      "call": "positive",
+      "outcome": "negative",
+      "p50": 0.3,
+      "hit": false
+    },
+    {
+      "caseId": "qlapa",
+      "action": "WAIT BEFORE PIVOT",
+      "call": "abstain",
+      "outcome": "negative",
+      "p50": 0.2,
+      "hit": null
+    },
+    {
+      "caseId": "razer_pay",
+      "action": "WAIT BEFORE PIVOT",
+      "call": "abstain",
+      "outcome": "negative",
+      "p50": 0.23,
+      "hit": null
+    },
+    {
+      "caseId": "zipster",
+      "action": "PROTOTYPE",
+      "call": "positive",
+      "outcome": "negative",
+      "p50": 0.47,
+      "hit": false
+    },
+    {
+      "caseId": "hooq_ph",
+      "action": "PROTOTYPE",
+      "call": "positive",
+      "outcome": "negative",
+      "p50": 0.34,
+      "hit": false
+    },
+    {
+      "caseId": "viu_my",
+      "action": "PROTOTYPE",
+      "call": "positive",
+      "outcome": "positive",
+      "p50": 0.34,
+      "hit": true
+    },
+    {
+      "caseId": "lazada",
+      "action": "WAIT BEFORE PIVOT",
+      "call": "abstain",
+      "outcome": "positive",
+      "p50": 0.2,
+      "hit": null
+    },
+    {
+      "caseId": "tokopedia",
+      "action": "WAIT BEFORE PIVOT",
+      "call": "abstain",
+      "outcome": "positive",
+      "p50": 0.2,
+      "hit": null
+    },
+    {
+      "caseId": "blibli",
+      "action": "WAIT BEFORE PIVOT",
+      "call": "abstain",
+      "outcome": "positive",
+      "p50": 0.2,
+      "hit": null
+    },
+    {
+      "caseId": "sale_stock_sorabel",
+      "action": "WAIT BEFORE PIVOT",
+      "call": "abstain",
+      "outcome": "negative",
+      "p50": 0.2,
+      "hit": null
+    },
+    {
+      "caseId": "jd_id",
+      "action": "WAIT BEFORE PIVOT",
+      "call": "abstain",
+      "outcome": "negative",
+      "p50": 0.2,
+      "hit": null
+    },
+    {
+      "caseId": "rakuten_belanja_online",
+      "action": "WAIT BEFORE PIVOT",
+      "call": "abstain",
+      "outcome": "negative",
+      "p50": 0.2,
+      "hit": null
+    },
+    {
+      "caseId": "touch_n_go_ewallet",
+      "action": "WAIT BEFORE PIVOT",
+      "call": "abstain",
+      "outcome": "positive",
+      "p50": 0.23,
+      "hit": null
+    },
+    {
+      "caseId": "stashaway",
+      "action": "WAIT BEFORE PIVOT",
+      "call": "abstain",
+      "outcome": "positive",
+      "p50": 0.15,
+      "hit": null
+    },
+    {
+      "caseId": "joox_malaysia",
+      "action": "PROTOTYPE",
+      "call": "positive",
+      "outcome": "positive",
+      "p50": 0.47,
+      "hit": true
+    },
+    {
+      "caseId": "hodlnaut",
+      "action": "WAIT BEFORE PIVOT",
+      "call": "abstain",
+      "outcome": "negative",
+      "p50": 0.15,
+      "hit": null
+    },
+    {
+      "caseId": "zipmex_thailand",
+      "action": "WAIT BEFORE PIVOT",
+      "call": "abstain",
+      "outcome": "negative",
+      "p50": 0.23,
+      "hit": null
+    },
+    {
+      "caseId": "tiktok_music_indonesia",
+      "action": "PROTOTYPE",
+      "call": "positive",
+      "outcome": "negative",
+      "p50": 0.47,
+      "hit": false
+    },
+    {
+      "caseId": "gojek",
+      "action": "PROTOTYPE",
+      "call": "positive",
+      "outcome": "positive",
+      "p50": 0.3,
+      "hit": true
+    },
+    {
+      "caseId": "line_man",
+      "action": "PROTOTYPE",
+      "call": "positive",
+      "outcome": "positive",
+      "p50": 0.3,
+      "hit": true
+    },
+    {
+      "caseId": "xanh_sm",
+      "action": "PROTOTYPE",
+      "call": "positive",
+      "outcome": "positive",
+      "p50": 0.3,
+      "hit": true
+    },
+    {
+      "caseId": "obike",
+      "action": "PROTOTYPE",
+      "call": "positive",
+      "outcome": "negative",
+      "p50": 0.33,
+      "hit": false
+    },
+    {
+      "caseId": "baemin_vietnam",
+      "action": "PROTOTYPE",
+      "call": "positive",
+      "outcome": "negative",
+      "p50": 0.3,
+      "hit": false
+    },
+    {
+      "caseId": "goviet",
+      "action": "PROTOTYPE",
+      "call": "positive",
+      "outcome": "negative",
+      "p50": 0.3,
+      "hit": false
+    },
+    {
+      "caseId": "propertyguru",
+      "action": "WAIT BEFORE PIVOT",
+      "call": "abstain",
+      "outcome": "positive",
+      "p50": 0.12,
+      "hit": null
+    },
+    {
+      "caseId": "halodoc",
+      "action": "TRIM",
+      "call": "negative",
+      "outcome": "positive",
+      "p50": 0.08,
+      "hit": false
+    },
+    {
+      "caseId": "ruangguru",
+      "action": "TRIM",
+      "call": "negative",
+      "outcome": "positive",
+      "p50": 0.08,
+      "hit": false
+    },
+    {
+      "caseId": "airy_rooms",
+      "action": "WAIT BEFORE PIVOT",
+      "call": "abstain",
+      "outcome": "negative",
+      "p50": 0.12,
+      "hit": null
+    },
+    {
+      "caseId": "kaodim",
+      "action": "TRIM",
+      "call": "negative",
+      "outcome": "negative",
+      "p50": 0.08,
+      "hit": true
+    },
+    {
+      "caseId": "lyka",
+      "action": "PROTOTYPE",
+      "call": "positive",
+      "outcome": "negative",
+      "p50": 0.33,
+      "hit": false
+    }
+  ],
+  "summary": "18 of 34 cases got a directional call (coverage 53%). 8 of 18 committed calls were right (44%). Always predicting \"positive\" scores 50% on this set. Ranking by median active share puts the positive case higher in 42% of positive/negative pairs (50% is chance)."
+}

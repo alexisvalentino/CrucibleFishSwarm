@@ -1,0 +1,33 @@
+{
+    "n":  32,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "daily",
+                   "pain":  "medium",
+                   "switching":  "hard",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "data"
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Phone owners.",
+                "pricePerMonth":  "Free.",
+                "free":  "Free.",
+                "frequency":  "Messaging is daily.",
+                "pain":  "SMS costs per message but works; medium.",
+                "switching":  "Habit tied to friends installing it.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Uses the contact list.",
+                "competition":  "SMS and PC messengers are poor alternatives.",
+                "regulation":  "No licence.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

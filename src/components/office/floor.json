@@ -1,0 +1,17 @@
+{
+  "width": 544,
+  "height": 324,
+  "stations": [
+    { "id": "quinn", "x": 78,  "y": 86,  "room": "Research library", "walk": 30 },
+    { "id": "milo",  "x": 188, "y": 86,  "room": "Calibration lab", "walk": 34 },
+    { "id": "edie",  "x": 356, "y": 86,  "room": "Writing studio", "walk": 32 },
+    { "id": "ada",   "x": 466, "y": 86,  "room": "Compute lab", "walk": 28 },
+    { "id": "maya",  "x": 78,  "y": 175, "room": "Sales desk", "walk": 34 },
+    { "id": "tin",   "x": 272, "y": 175, "room": "Command desk", "walk": 40 },
+    { "id": "tess",  "x": 466, "y": 175, "room": "Release gate", "walk": 34 },
+    { "id": "sage",  "x": 78,  "y": 267, "room": "Strategy room", "walk": 32 },
+    { "id": "clem",  "x": 188, "y": 267, "room": "Pilot planning", "walk": 35 },
+    { "id": "nico",  "x": 356, "y": 267, "room": "Design studio", "walk": 32 },
+    { "id": "vera",  "x": 466, "y": 267, "room": "Audit bay", "walk": 30 }
+  ]
+}

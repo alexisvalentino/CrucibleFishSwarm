@@ -1,0 +1,33 @@
+{
+    "n":  70,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "daily",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "warm",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Busy adults.",
+                "pricePerMonth":  "No price stated.",
+                "free":  "Not stated.",
+                "frequency":  "Short daily sessions.",
+                "pain":  "Nice-to-have with books and classes as options.",
+                "switching":  "Install an app.",
+                "channel":  "Company already runs events and sells CDs to an audience.",
+                "trustKinds":  "Mindfulness is not health care.",
+                "competition":  "Alternatives are classes, books and CDs.",
+                "regulation":  "None.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

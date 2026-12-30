@@ -1,0 +1,16 @@
+{
+  "n": 150,
+  "market": "United States",
+  "launchYear": "2013",
+  "idea": "Electronic card that stores several credit and debit cards in one",
+  "targetUsers": "US consumers who carry many payment, debit and gift cards in their wallet.",
+  "coreOffer": "A card-sized device with a small screen and button that stores up to eight cards, syncs with a phone app over Bluetooth, and swipes like a normal card.",
+  "currentWorkaround": "Carrying each plastic card separately; early phone wallets need special merchant terminals.",
+  "facts": [
+    "One-time hardware price of USD 100, or USD 50 during the pre-order campaign.",
+    "Merchants need no new equipment because the card emulates a magnetic stripe.",
+    "Funded by a startup accelerator and seed investors, including a former phone-wallet executive.",
+    "Selling through a self-run pre-order campaign on its own website, with delivery planned for summer 2014.",
+    "Card data is added by photographing the card and swiping it through a phone dongle."
+  ]
+}

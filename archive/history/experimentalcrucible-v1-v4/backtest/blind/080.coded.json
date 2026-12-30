@@ -1,0 +1,33 @@
+{
+    "n":  80,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "monthly",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Buyers are the demand side.",
+                "pricePerMonth":  "Buyer fees unknown.",
+                "free":  "Not stated.",
+                "frequency":  "Marketplace buying is monthly.",
+                "pain":  "Handmade goods are a nice-to-have.",
+                "switching":  "Browse a site.",
+                "channel":  "Not stated.",
+                "trustKinds":  "None.",
+                "competition":  "Social media and general marketplaces, none said to be dominant for crafts.",
+                "regulation":  "None.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

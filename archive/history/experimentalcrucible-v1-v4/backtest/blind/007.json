@@ -1,0 +1,15 @@
+{
+  "n": 7,
+  "market": "United States",
+  "launchYear": "2015",
+  "idea": "US Live Video Streaming App for Social Followers",
+  "targetUsers": "Smartphone users active on a large microblogging network who want to broadcast live video to their followers.",
+  "coreOffer": "A mobile app that broadcasts live video from the phone and notifies the user's followers on an existing social network the moment they go live.",
+  "currentWorkaround": "Post recorded videos to video sites or social networks after the fact.",
+  "facts": [
+    "Free to use; no revenue model at launch.",
+    "Depends on connecting to a large third-party social network's follower graph to reach viewers.",
+    "Built on back-end technology the team developed over two years for an earlier video product.",
+    "Plans to launch through a product discovery website and a large tech and media festival."
+  ]
+}

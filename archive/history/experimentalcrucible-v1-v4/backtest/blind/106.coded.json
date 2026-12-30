@@ -1,0 +1,33 @@
+{
+    "n":  106,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "rarely",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "warm",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Individual men buy.",
+                "pricePerMonth":  "One-time purchase with no price stated and no recurring fee.",
+                "free":  "The user pays for the product itself.",
+                "frequency":  "Buying trousers happens a few times a year.",
+                "pain":  "Ill-fitting pants and tailoring cost money and time but are an ordinary problem.",
+                "switching":  "Ordering online needs nothing moved.",
+                "channel":  "First customers came from friends, classmates and word of mouth.",
+                "trustKinds":  "None of the trust kinds apply.",
+                "competition":  "Alternatives are off-the-rack pants plus manual tailoring, not better-fit pants.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

@@ -1,0 +1,16 @@
+{
+  "n": 101,
+  "market": "United States",
+  "launchYear": "2015",
+  "idea": "Mobile-only app for buying and selling US stocks with no commission",
+  "targetUsers": "Young US adults who want to start investing small amounts and find broker commissions and minimums off-putting.",
+  "coreOffer": "A smartphone app where users open a brokerage account and buy or sell US-listed stocks with zero commission per trade.",
+  "currentWorkaround": "Online discount brokers charging roughly USD 7-10 per trade, often with account minimums and desktop-first tools.",
+  "facts": [
+    "No commission per trade and no account minimum.",
+    "Operates as a registered broker-dealer subject to SEC and FINRA rules.",
+    "Competes with established online discount brokers.",
+    "Ran an invite-based beta on the iOS App Store from December 2014.",
+    "Built a pre-launch waiting list after demoing the app at a student hackathon."
+  ]
+}

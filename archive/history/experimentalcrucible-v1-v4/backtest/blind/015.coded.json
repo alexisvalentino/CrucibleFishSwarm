@@ -1,0 +1,33 @@
+{
+    "n":  15,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "daily",
+                   "pain":  "low",
+                   "switching":  "hard",
+                   "channel":  "warm",
+                   "trustKinds":  [
+                                      "data"
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "pricePerMonth":  "Free to use.",
+                "frequency":  "Social is coded daily.",
+                "unitEconomics":  "Not stated; no revenue model.",
+                "switching":  "Only useful when friends in your contacts also join.",
+                "subsidy":  "Not stated.",
+                "buyer":  "Individual smartphone users.",
+                "regulation":  "None needed.",
+                "competition":  "Another anonymous confession app exists but is not stated as dominant.",
+                "free":  "No fee.",
+                "channel":  "Released to a small Silicon Valley circle relying on word of mouth.",
+                "trustKinds":  "Uses phone contacts and anonymous personal posts.",
+                "pain":  "Nice-to-have with free alternatives."
+            }
+}

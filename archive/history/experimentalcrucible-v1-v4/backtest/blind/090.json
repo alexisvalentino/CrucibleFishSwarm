@@ -1,0 +1,15 @@
+{
+  "n": 90,
+  "market": "United Kingdom",
+  "launchYear": "2011",
+  "idea": "Simple ad-free music streaming aimed at people new to digital music",
+  "targetUsers": "UK adults who have not yet adopted digital music services.",
+  "coreOffer": "An ad-free, on-demand music streaming service with a simple interface aimed at mainstream listeners.",
+  "currentWorkaround": "CDs, radio, download stores and existing streaming services.",
+  "facts": [
+    "Paid subscription with no free ad-supported tier.",
+    "Catalogue of about 10 million tracks licensed from the major labels.",
+    "Built on a white-label music platform company's technology.",
+    "Competes with established download stores and a fast-growing music streaming service."
+  ]
+}

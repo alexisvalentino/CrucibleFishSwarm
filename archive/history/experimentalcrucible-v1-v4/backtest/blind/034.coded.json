@@ -1,0 +1,33 @@
+{
+    "n":  34,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "paid",
+                   "trustKinds":  [
+                                      "money"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "some",
+                   "subsidy":  true,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Buyer demand side.",
+                "pricePerMonth":  "Free at launch.",
+                "free":  "No fee at launch.",
+                "frequency":  "Marketplace buying is monthly.",
+                "pain":  "Auction sites and shops work; medium.",
+                "switching":  "List an item in minutes.",
+                "channel":  "Plans television advertising.",
+                "trustKinds":  "Holds payment until the item arrives.",
+                "competition":  "A dominant auction site.",
+                "regulation":  "Escrow payment rules compliance.",
+                "subsidy":  "Free at launch to win users, fee later.",
+                "unitEconomics":  "Not stated."
+            }
+}

@@ -1,0 +1,33 @@
+{
+    "n":  18,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  8,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "pricePerMonth":  "USD 8 per month.",
+                "frequency":  "Video is coded weekly.",
+                "unitEconomics":  "Not stated.",
+                "switching":  "Free trial, nothing to move.",
+                "subsidy":  "Not stated.",
+                "buyer":  "Households subscribe.",
+                "regulation":  "None needed.",
+                "competition":  "A dominant streaming service already serves the US.",
+                "free":  "Paid subscription.",
+                "channel":  "Not stated.",
+                "trustKinds":  "None of the trust kinds apply.",
+                "pain":  "Entertainment with many alternatives."
+            }
+}

@@ -1,0 +1,16 @@
+{
+  "n": 3,
+  "market": "United States",
+  "launchYear": "2011",
+  "idea": "US Proximity-Based Group Photo Sharing App",
+  "targetUsers": "iPhone users at events and gatherings who want to see photos other people nearby are taking.",
+  "coreOffer": "A mobile app that groups photos taken by people physically near each other into a shared stream, without needing to add friends.",
+  "currentWorkaround": "Share photos on existing social networks with friends, or email them afterwards.",
+  "facts": [
+    "Free to use; no revenue model at launch.",
+    "The app is only useful when other users are nearby at the same time.",
+    "Raised $41 million before launch from venture investors and venture debt.",
+    "Bought its short domain name for $350,000.",
+    "Large social networks and photo-sharing apps already exist."
+  ]
+}

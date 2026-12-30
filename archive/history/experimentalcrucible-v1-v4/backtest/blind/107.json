@@ -1,0 +1,16 @@
+{
+  "n": 107,
+  "market": "Middle East and North Africa",
+  "launchYear": "2012",
+  "idea": "Middle East licensed music streaming app",
+  "targetUsers": "Smartphone users in Arab countries who listen to Arabic and international music.",
+  "coreOffer": "A mobile app that streams a licensed catalogue of Arabic and international music on demand, with a free tier and a paid tier.",
+  "currentWorkaround": "Downloading pirated music files, listening on radio or TV, or using global stores with thin Arabic catalogues.",
+  "facts": [
+    "Built by a Lebanon-based founding team as a legal alternative to widespread music piracy in the Arab world.",
+    "Launches as a mobile-only app.",
+    "Uses a low-bitrate audio encoding partnership so streams work on slow or unstable mobile connections.",
+    "Free listening plus a paid subscription tier.",
+    "Needs licences from record labels for Arabic and international catalogues."
+  ]
+}

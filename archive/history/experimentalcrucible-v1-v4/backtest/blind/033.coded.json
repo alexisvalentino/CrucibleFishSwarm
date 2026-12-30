@@ -1,0 +1,33 @@
+{
+    "n":  33,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "daily",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "warm",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Music fans subscribe.",
+                "pricePerMonth":  "Subscription price not stated.",
+                "free":  "Monthly subscription.",
+                "frequency":  "Music is daily.",
+                "pain":  "Good free options like internet radio.",
+                "switching":  "Browser stream with nothing to move.",
+                "channel":  "Runs a music social network and blog ad network.",
+                "trustKinds":  "No trust kinds.",
+                "competition":  "Existing subscription music services.",
+                "regulation":  "No licence.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

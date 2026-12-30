@@ -1,0 +1,33 @@
+{
+    "n":  23,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  6.99,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Film fans subscribe.",
+                "pricePerMonth":  "Standard plan USD 6.99/month.",
+                "free":  "Subscription fee.",
+                "frequency":  "Video is weekly.",
+                "pain":  "Entertainment with alternatives.",
+                "switching":  "Try a stream with nothing to move.",
+                "channel":  "Not stated.",
+                "trustKinds":  "No trust kinds in the offer.",
+                "competition":  "A smaller arthouse site and thin general catalogues; none stated as dominant in this job.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

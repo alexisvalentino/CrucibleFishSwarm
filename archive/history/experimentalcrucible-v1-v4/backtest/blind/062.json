@@ -1,0 +1,15 @@
+{
+  "n": 62,
+  "market": "United States",
+  "launchYear": "2005",
+  "idea": "Free web-based calorie and diet tracker",
+  "targetUsers": "Adults trying to lose weight who want to count calories.",
+  "coreOffer": "A website where users log the food they eat and their exercise and see daily calorie totals against a goal.",
+  "currentWorkaround": "Paper food diaries, calorie-count books and paid diet programmes.",
+  "facts": [
+    "Free to use; revenue planned from advertising.",
+    "Built by a single founder and self-funded.",
+    "Web only; users enter meals on a computer.",
+    "Users log food several times a day."
+  ]
+}

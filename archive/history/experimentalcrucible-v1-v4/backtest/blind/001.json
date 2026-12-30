@@ -1,0 +1,12 @@
+{
+  "n": 1,
+  "market": "Thailand",
+  "launchYear": "2020",
+  "idea": "Thailand Crypto Trading App",
+  "targetUsers": "Thai retail investors, including first-time investors, interested in buying bitcoin and other digital assets.",
+  "coreOffer": "A licensed digital asset exchange and broker app with a curated list of coins, fractional purchases from THB 30, zero trading commission at launch and insured custody.",
+  "currentWorkaround": "Other locally licensed crypto exchanges, overseas exchanges, or traditional stock and fund investing.",
+  "facts": [
+    "Price at launch: The launch announcement stated zero commission and there was no subscription, so the documented service fee is 0."
+  ]
+}

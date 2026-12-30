@@ -1,0 +1,33 @@
+{
+    "n":  136,
+    "inputs":  {
+                   "buyer":  "smb",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Professionals and assistants choose the tool.",
+                "pricePerMonth":  "Free with no paid tier yet.",
+                "free":  "Users pay no fee.",
+                "frequency":  "Scheduling meetings is weekly for the target users.",
+                "pain":  "Back-and-forth emails waste time, but the workaround works.",
+                "switching":  "Connecting a calendar takes minutes and invitees install nothing.",
+                "channel":  "Not stated; invitee pages and the plug-in are product features, not a stated channel.",
+                "trustKinds":  "Calendar availability is not sensitive personal data.",
+                "competition":  "Another meeting scheduler and polling sites exist, but none is named as well-funded or dominant.",
+                "regulation":  "No licence or permits are needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

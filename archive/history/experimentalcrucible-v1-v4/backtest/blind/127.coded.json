@@ -1,0 +1,33 @@
+{
+    "n":  127,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "hard",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "money"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "heavy",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "US adults open the account.",
+                "pricePerMonth":  "No monthly fee.",
+                "free":  "The user pays no fee.",
+                "frequency":  "Payments are weekly.",
+                "pain":  "Not stated.",
+                "switching":  "Moving a checking account means moving deposits and payment links.",
+                "channel":  "Not stated; a waiting list is not a stated channel.",
+                "trustKinds":  "A checking account holds the user\u0027s money.",
+                "competition":  "Several established US app-only accounts and large banks already compete.",
+                "regulation":  "Banking needs a licence, here through an FDIC-insured partner bank.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

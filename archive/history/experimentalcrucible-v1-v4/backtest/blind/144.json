@@ -1,0 +1,17 @@
+{
+  "n": 144,
+  "market": "Global",
+  "launchYear": "2015",
+  "idea": "US Free Voice and Text Chat App for Gamers",
+  "targetUsers": "PC gamers who play online multiplayer games with friends and need to talk while playing.",
+  "coreOffer": "A free app that lets groups create persistent servers with text channels and low-latency voice channels, with minimal impact on game performance.",
+  "currentWorkaround": "Use general calling apps or self-hosted voice server software that someone has to rent and set up.",
+  "facts": [
+    "Free to use; no paid tier at launch.",
+    "Existing voice tools for gamers require hosting a server or have clunky interfaces.",
+    "Built by a small game studio whose first mobile game did not succeed commercially.",
+    "The lead founder previously sold a mobile social gaming network for about $104 million.",
+    "Backed before launch by venture investors.",
+    "Plans to reach first users through gaming communities on online forums."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+    "n":  111,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "some",
+                   "channel":  "community",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Players buy the console, the demand side.",
+                "pricePerMonth":  "One-time USD 99 hardware purchase, no recurring fee.",
+                "free":  "The buyer pays for the console.",
+                "frequency":  "Gaming coded weekly for casual players.",
+                "pain":  "Entertainment with phone games and consoles available.",
+                "switching":  "Plugging a console into a TV takes setup but no install or data move.",
+                "channel":  "First units go to crowdfunding backers.",
+                "trustKinds":  "None of the trust kinds apply.",
+                "competition":  "Established home consoles and mobile games already do the job.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

@@ -1,0 +1,16 @@
+{
+  "n": 32,
+  "market": "South Korea",
+  "launchYear": "2010",
+  "idea": "South Korea Free Smartphone Messaging App",
+  "targetUsers": "South Korean smartphone owners who send many text messages to friends and family.",
+  "coreOffer": "A free messaging app that uses the phone's contact list to connect users with friends and lets them send unlimited messages and photos and chat in groups over the internet.",
+  "currentWorkaround": "Send SMS text messages billed by the mobile carrier, or use PC instant messengers.",
+  "facts": [
+    "Free to users; no monetisation plan is stated at launch.",
+    "Smartphones are just starting to spread in South Korea after the first iPhone went on sale there in late 2009.",
+    "Carriers charge per SMS message.",
+    "Messaging is a daily habit, and the app's value depends on friends also installing it.",
+    "Made by a Korean startup founded by a former executive of a large internet company."
+  ]
+}

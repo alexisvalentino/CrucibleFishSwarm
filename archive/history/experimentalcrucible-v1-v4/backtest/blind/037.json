@@ -1,0 +1,15 @@
+{
+  "n": 37,
+  "market": "United States",
+  "launchYear": "2013",
+  "idea": "US Location-Based Anonymous Feed for College Campuses",
+  "targetUsers": "US college students who want to see and post campus gossip and jokes.",
+  "coreOffer": "A mobile app showing anonymous posts from people within a few miles, with upvotes and downvotes, so each campus gets its own feed.",
+  "currentWorkaround": "Campus forums, confession pages on social networks, or group chats.",
+  "facts": [
+    "Free to use; no revenue model at launch.",
+    "No account or real name required.",
+    "Built by two recent college graduates who learned to code iPhone apps in a class together.",
+    "Plans to grow campus by campus through students sharing it."
+  ]
+}

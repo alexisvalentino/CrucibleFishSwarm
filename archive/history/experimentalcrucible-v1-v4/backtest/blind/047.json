@@ -1,0 +1,16 @@
+{
+  "n": 47,
+  "market": "Global, from Estonia",
+  "launchYear": "2011",
+  "idea": "Pipeline-first sales CRM for small teams",
+  "targetUsers": "Salespeople and sales managers at small and medium-sized businesses.",
+  "coreOffer": "A cloud CRM whose main screen shows every deal as a card moving through pipeline stages, from first contact to closed.",
+  "currentWorkaround": "Spreadsheets, sticky notes on a wall, or heavyweight CRM systems that are expensive and slow to set up.",
+  "facts": [
+    "Founded by sales trainers who tracked their own pipeline on sticky notes after trying a CRM tool that cost their firm EUR 50,000.",
+    "Sold as a monthly cloud subscription in several tiers, paid by the business.",
+    "Competes with a large enterprise cloud CRM, a long-standing desktop contact manager, and lighter web contact tools.",
+    "The founders see spreadsheets and sticky notes as the main competitors.",
+    "Aims at SME customers in many countries, including the US, through self-serve web sign-up."
+  ]
+}

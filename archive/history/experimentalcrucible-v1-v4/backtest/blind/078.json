@@ -1,0 +1,12 @@
+{
+  "n": 78,
+  "market": "Singapore",
+  "launchYear": "2017",
+  "idea": "Singapore Dockless Bicycle Sharing App",
+  "targetUsers": "Singapore residents making short trips, such as the first and last mile between home, MRT stations and bus stops.",
+  "coreOffer": "Shared bicycles with built-in Bluetooth locks that users find and unlock through a smartphone app and can leave anywhere at the end of a trip instead of at a docking station; users pay a refundable deposit held by the operator plus per-ride charges.",
+  "currentWorkaround": "Walking, feeder buses, riding a personally owned bicycle, or taking a taxi for short trips.",
+  "facts": [
+    "Price at launch: Per-ride charges are fares and the deposit is refundable, so no recurring service fee is documented; 0 with priceKnown false and no currency conversion needed."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+    "n":  62,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "daily",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Adults dieting for themselves.",
+                "pricePerMonth":  "Free to use.",
+                "free":  "Ad-funded with no user fee.",
+                "frequency":  "Users log food several times a day.",
+                "pain":  "Weight loss matters but costs are not per occurrence; workaround is paper diaries.",
+                "switching":  "Web signup with nothing to move.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Calorie logging is not health care or money handling.",
+                "competition":  "Alternatives are paper diaries, books and paid programmes, manual or different.",
+                "regulation":  "None stated.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Ad revenue planned, no margin stated."
+            }
+}

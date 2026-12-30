@@ -1,0 +1,33 @@
+{
+    "n":  88,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "hard",
+                   "channel":  "paid",
+                   "trustKinds":  [
+                                      "money"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "heavy",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Individual savers pay.",
+                "pricePerMonth":  "Asset-based fee percentage not stated.",
+                "free":  "Charges a yearly asset fee.",
+                "frequency":  "Investing is monthly.",
+                "pain":  "Not stated.",
+                "switching":  "Users must move savings into a new account.",
+                "channel":  "Launch at a startup conference to reach users via tech press, coded as mass media.",
+                "trustKinds":  "Holds and invests the user\u0027s money.",
+                "competition":  "Discount brokers and fund companies already do the job.",
+                "regulation":  "Requires SEC registration and a broker-dealer.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Fee rate not stated."
+            }
+}

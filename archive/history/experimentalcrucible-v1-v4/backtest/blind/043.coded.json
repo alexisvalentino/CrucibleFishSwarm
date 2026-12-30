@@ -1,0 +1,33 @@
+{
+    "n":  43,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "good"
+               },
+    "why":  {
+                "buyer":  "Coded by the demand side, city renters.",
+                "pricePerMonth":  "Percentage of each rental, amount not stated, so 0.",
+                "free":  "Renters pay rentals that include the platform cut.",
+                "frequency":  "Occasional rentals by carless city residents, about monthly.",
+                "pain":  "Rental agencies and car clubs are workable, so medium.",
+                "switching":  "Renters must sign up and be cleared for insurance, more than a five-minute try.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Payment and insurance handled as ordinary checkout; no listed trust kind.",
+                "competition":  "A fleet-based car-sharing club already does the job.",
+                "regulation":  "Insurance options and rental rules need compliance but no licence is stated.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "A percentage take on each rental is stated."
+            }
+}

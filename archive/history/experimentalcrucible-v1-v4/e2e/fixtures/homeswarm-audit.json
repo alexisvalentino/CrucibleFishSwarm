@@ -1,0 +1,62 @@
+{
+    "take":  "Treat this as a reason to test the offer, not as a forecast: simulated customers still using it on day 30 were 19%, likely about 18 to 22 in 100. The recommendation is “Keep going”: the simulated share was still rising at day 30, so test the offer before changing it or building. The biggest unknown is whether these San Francisco households really need this service weekly.",
+    "findings":  [
+                     {
+                         "point":  "Fewer simulated customers pay than use it.",
+                         "detail":  "On day 30, 6.4% were paying and 13.6% were using it. At $300 a month—the same as what they pay today—payment is the more important real-world test.",
+                         "source":  "paying"
+                     },
+                     {
+                         "point":  "The assumed service frequency can change the recommendation.",
+                         "detail":  "Changing frequency from Weekly to Rarely gives 4% still using it on day 30 and “Narrow it”; changing it to Daily gives 30% and “Build small.” Ask whether households need this weekly, and how often they would actually book it.",
+                         "source":  "guesses"
+                     },
+                     {
+                         "point":  "The call is not settled across the hand-set rate redraws.",
+                         "detail":  "16 of 24 redraws keep “Keep going”; 2 say “Fix first,” 1 says “Narrow it,” and 5 say “Build small.” The recommendation changes in 8 of 24 redraws.",
+                         "source":  "stability"
+                     }
+                 ],
+    "caveats":  [
+                    {
+                        "point":  "The backtest covers very few paid consumer offers.",
+                        "detail":  "It covers 34 cases: 30 free consumer apps, 4 paid consumer cases, and 0 business-buyer cases. It does not cover this kind of offer well; 8 of 18 correct recommendations happens by chance 76% of the time.",
+                        "source":  "backtest"
+                    }
+                ],
+    "doNext":  [
+                   {
+                       "step":  "Find 60 busy dual-income San Francisco households who outsource cleaning or small chores, and offer the service at $300/month.",
+                       "source":  "plan"
+                   },
+                   {
+                       "step":  "Ask each household how often they need cleaning or small fixes, what they use today, and whether they would pay $300/month for weekly service.",
+                       "source":  "guesses"
+                   },
+                   {
+                       "step":  "Use the plan\u0027s 14-day test: Go if 6 or more pay or keep using it; Rethink if fewer than 3 do; Fix if 3 to 5 do.",
+                       "source":  "test"
+                   },
+                   {
+                       "step":  "Deliver the service by hand for the test, make starting a single simple step, and log the outcome after 14 days.",
+                       "source":  "drivers"
+                   }
+               ],
+    "blindSpots":  [
+                       {
+                           "area":  "safety",
+                           "risk":  "Check how to keep people, homes, and pets safe when robots enter and work in homes.",
+                           "why":  "The rules do not assess safe operation, damage, or what happens if a robot fails during a visit."
+                       },
+                       {
+                           "area":  "legal",
+                           "risk":  "Check California and San Francisco requirements for the small repair work in the offer.",
+                           "why":  "Some repair work may require a licensed contractor, and the rules do not distinguish which tasks the service would perform."
+                       }
+                   ],
+    "dropped":  {
+                    "unsourced":  0,
+                    "numbers":  1
+                },
+    "screened":  0
+}

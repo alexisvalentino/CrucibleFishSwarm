@@ -1,0 +1,14 @@
+{
+  "n": 87,
+  "market": "China",
+  "launchYear": "2014",
+  "idea": "Online platform matching retail investors with borrowers",
+  "targetUsers": "Chinese retail savers, including small investors outside big cities, looking for returns above bank deposits.",
+  "coreOffer": "Investors put money into listed loan projects online and receive fixed interest as borrowers repay.",
+  "currentWorkaround": "Bank deposits at low regulated rates, wealth management products, or informal lending.",
+  "facts": [
+    "Promises investors annual returns of 9% to 14.6%, several times bank deposit rates.",
+    "Investors are matched with borrowers over the internet and expect to be repaid with interest over time.",
+    "Competes with bank deposits and with other Chinese online peer-to-peer lending platforms."
+  ]
+}

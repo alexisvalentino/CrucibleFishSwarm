@@ -1,0 +1,33 @@
+{
+    "n":  68,
+    "inputs":  {
+                   "buyer":  "smb",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Local businesses pay.",
+                "pricePerMonth":  "Business fee amount not stated.",
+                "free":  "The business pays.",
+                "frequency":  "Reading feedback taken as weekly.",
+                "pain":  "Not stated beyond late discovery via review sites.",
+                "switching":  "Customers need an app, some setup.",
+                "channel":  "Accelerator mentioned but no channel stated.",
+                "trustKinds":  "None.",
+                "competition":  "Comment cards and surveys are manual; public review sites do a different job.",
+                "regulation":  "None.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

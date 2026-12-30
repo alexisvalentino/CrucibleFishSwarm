@@ -1,0 +1,33 @@
+{
+    "n":  52,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Riders choose and pay.",
+                "pricePerMonth":  "Fares go to drivers, no fee, so 0.",
+                "free":  "No service fee documented.",
+                "frequency":  "Taxis are weekly.",
+                "pain":  "Street xe om and existing apps work, so medium.",
+                "switching":  "Installing an app and booking a ride is quick.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Paying a driver is not money.",
+                "competition":  "An established regional ride-hailing app already does this.",
+                "regulation":  "Ride-hailing rules apply but the app holds no fleet licence stated.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

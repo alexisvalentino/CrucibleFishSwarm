@@ -1,0 +1,12 @@
+{
+  "n": 115,
+  "market": "Indonesia",
+  "launchYear": "2011",
+  "idea": "Indonesia Japanese-Model Merchant Mall Marketplace",
+  "targetUsers": "Indonesian online shoppers, and local merchants who want their own branded storefront online.",
+  "coreOffer": "An online shopping mall, run as a joint venture between a large Japanese e-commerce company and a local media group, where merchants open customisable shops and consumers register free to buy electronics, fashion, household and hobby goods.",
+  "currentWorkaround": "Shopping in physical stores, or buying from individual sellers on forums, classifieds and local C2C marketplaces.",
+  "facts": [
+    "Price at launch: Consumer registration was free and buyers paid only for goods; no recurring consumer service fee is documented, so 0 with priceKnown false (no currency conversion needed)."
+  ]
+}

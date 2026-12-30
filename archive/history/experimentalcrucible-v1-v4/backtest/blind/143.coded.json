@@ -1,0 +1,33 @@
+{
+    "n":  143,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  2.42,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Viewers in Malaysia pay.",
+                "pricePerMonth":  "Premium tier MYR 10 = USD 2.42 per month.",
+                "free":  "Premium tier is paid; free tier not modelled.",
+                "frequency":  "Video is coded weekly.",
+                "pain":  "Entertainment with free alternatives such as broadcast TV.",
+                "switching":  "Streaming app is quick to try.",
+                "channel":  "Not stated.",
+                "trustKinds":  "No trust kinds in the core offer.",
+                "competition":  "Broadcast TV and other streaming services already do the job.",
+                "regulation":  "No licence stated.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

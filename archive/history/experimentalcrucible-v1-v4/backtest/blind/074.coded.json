@@ -1,0 +1,34 @@
+{
+    "n":  74,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "hard",
+                   "channel":  "community",
+                   "trustKinds":  [
+                                      "money",
+                                      "data"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "some",
+                   "subsidy":  true,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Students.",
+                "pricePerMonth":  "Free app.",
+                "free":  "Free app.",
+                "frequency":  "Payments are weekly.",
+                "pain":  "Cash, debit cards and P2P apps work well.",
+                "switching":  "Paying friends ties the habit to other people.",
+                "channel":  "Through campuses and nearby merchants.",
+                "trustKinds":  "Prepaid card holds money and customer data goes to merchants.",
+                "competition":  "A popular P2P payment app.",
+                "regulation":  "Card compliance but no licence stated.",
+                "subsidy":  "Free rewards on every seventh payment to win users.",
+                "unitEconomics":  "Merchant data revenue planned, no margin stated."
+            }
+}

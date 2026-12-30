@@ -1,0 +1,33 @@
+{
+    "n":  134,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "daily",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Stressed adults use the app.",
+                "pricePerMonth":  "No fee is stated, so coded 0.",
+                "free":  "No fee is stated.",
+                "frequency":  "Meditation is a daily practice.",
+                "pain":  "Relaxation has good free options online.",
+                "switching":  "Opening the site or app takes minutes with nothing to move.",
+                "channel":  "Not stated; web and app stores are distribution.",
+                "trustKinds":  "No money, home, children, health care or sensitive data is involved.",
+                "competition":  "Classes, CDs, books and free audio exist, but no dominant app is named.",
+                "regulation":  "No licence or permits are needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

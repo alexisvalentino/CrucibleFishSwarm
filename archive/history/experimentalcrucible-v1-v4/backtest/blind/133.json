@@ -1,0 +1,15 @@
+{
+  "n": 133,
+  "market": "United States",
+  "launchYear": "2015",
+  "idea": "Screenless wrist strap that measures athletes' strain, recovery and sleep",
+  "targetUsers": "Competitive and professional athletes and their teams who want to train hard without overtraining.",
+  "coreOffer": "A wrist strap with no screen or buttons that continuously records heart rate, heart rate variability and sleep, and gives a daily recovery score in a phone app.",
+  "currentWorkaround": "Chest-strap heart-rate monitors used during workouts, coach judgment, and general fitness bands.",
+  "facts": [
+    "Founded in 2012 by a college athlete and two co-founders; incubated at a university innovation lab.",
+    "All data is viewed in a phone app because the device has no display.",
+    "Aimed first at elite athletes and sports teams rather than the mass fitness market.",
+    "Competes with mass-market fitness bands and with chest-strap heart-rate monitors."
+  ]
+}

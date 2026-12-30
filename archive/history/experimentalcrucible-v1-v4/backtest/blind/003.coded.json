@@ -1,0 +1,33 @@
+{
+    "n":  3,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "hard",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "data"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "pricePerMonth":  "Free to use.",
+                "frequency":  "Used at events and gatherings, roughly weekly.",
+                "unitEconomics":  "Not stated; no revenue model.",
+                "switching":  "Only useful when other people nearby also use it, a habit tied to others.",
+                "subsidy":  "Not stated.",
+                "buyer":  "Individual iPhone users.",
+                "regulation":  "None needed.",
+                "competition":  "Large social networks and photo-sharing apps already exist.",
+                "free":  "No fee.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Shares location-based photos with strangers nearby.",
+                "pain":  "Nice-to-have; photos can already be shared on social networks."
+            }
+}

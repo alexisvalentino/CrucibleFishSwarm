@@ -1,0 +1,33 @@
+{
+    "n":  47,
+    "inputs":  {
+                   "buyer":  "smb",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "daily",
+                   "pain":  "medium",
+                   "switching":  "hard",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "SME businesses pay.",
+                "pricePerMonth":  "Tiered monthly subscription without stated prices, so 0.",
+                "free":  "Businesses pay a subscription.",
+                "frequency":  "Salespeople work their pipeline daily.",
+                "pain":  "Spreadsheets and sticky notes work but poorly, so medium.",
+                "switching":  "Teams must move their deal data into it.",
+                "channel":  "Self-serve sign-up is how they buy, not how they are reached; not stated.",
+                "trustKinds":  "Business contact data, not sensitive personal data.",
+                "competition":  "A large enterprise cloud CRM already competes.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

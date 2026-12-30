@@ -1,0 +1,233 @@
+{
+  "cases": [
+    {
+      "id": "saas_dragdrop_website_builder",
+      "name": "Drag-and-Drop Website Builder",
+      "market": "United States",
+      "launch": "2006-09",
+      "cutoff": "2006-08-31",
+      "domain": "saas",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Browser-based drag-and-drop website builder",
+        "targetUsers": "Small businesses and individuals who want a simple website without hiring a developer or learning HTML.",
+        "coreOffer": "A web app where users build multipage websites by dragging text, images, maps and other elements onto pages, then publish to hosted servers or download the files.",
+        "currentWorkaround": "Hiring a web designer, using desktop HTML editors, or basic free page creators with limited layouts.",
+        "region": "United States",
+        "facts": [
+          "Built by a small team of university students in their dorm.",
+          "Free to use at launch with hosting included; no paid tier yet.",
+          "Uses an Ajax interface, so editing happens in the browser with no software to install.",
+          "Competes with a free page creator from a large search company and other online site builders.",
+          "Opens as a private beta that limits new sign-ups while capacity grows."
+        ]
+      }
+    },
+    {
+      "id": "saas_smb_cloud_payroll",
+      "name": "Cloud Payroll for Small Businesses",
+      "market": "United States (California first)",
+      "launch": "2012-12-11",
+      "cutoff": "2012-12-10",
+      "domain": "saas",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Online payroll service for small businesses",
+        "targetUsers": "Small US businesses, many without a corporate office, that run payroll themselves on paper or spreadsheets.",
+        "coreOffer": "A web service that runs payroll, calculates and pays payroll taxes automatically, and prepares government payroll filings for approval.",
+        "currentWorkaround": "Paper and spreadsheets, desktop accounting software, or large payroll processors built for bigger companies.",
+        "region": "United States, starting in California",
+        "facts": [
+          "Priced at USD 25 per month plus USD 4 per employee per month, falling to USD 1 per employee once a company reaches ten employees.",
+          "The business owner pays; sign-up is meant to take about 10 minutes.",
+          "Main competitors are two large incumbent payroll processors with a combined market value of about USD 38 billion.",
+          "Must comply with state and federal payroll tax rules, so it launches in one state first.",
+          "Raised USD 6.1 million in seed funding from a startup accelerator network and well-known tech founders before launch."
+        ]
+      }
+    },
+    {
+      "id": "saas_visual_sales_pipeline_crm",
+      "name": "Visual Sales Pipeline CRM",
+      "market": "Global, from Estonia",
+      "launch": "2011-03",
+      "cutoff": "2011-02-28",
+      "domain": "saas",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Pipeline-first sales CRM for small teams",
+        "targetUsers": "Salespeople and sales managers at small and medium-sized businesses.",
+        "coreOffer": "A cloud CRM whose main screen shows every deal as a card moving through pipeline stages, from first contact to closed.",
+        "currentWorkaround": "Spreadsheets, sticky notes on a wall, or heavyweight CRM systems that are expensive and slow to set up.",
+        "region": "Global, founded in Estonia",
+        "facts": [
+          "Founded by sales trainers who tracked their own pipeline on sticky notes after trying a CRM tool that cost their firm EUR 50,000.",
+          "Sold as a monthly cloud subscription in several tiers, paid by the business.",
+          "Competes with a large enterprise cloud CRM, a long-standing desktop contact manager, and lighter web contact tools.",
+          "The founders see spreadsheets and sticky notes as the main competitors.",
+          "Aims at SME customers in many countries, including the US, through self-serve web sign-up."
+        ]
+      }
+    },
+    {
+      "id": "saas_cloud_retail_pos",
+      "name": "Cloud Point-of-Sale for Retailers",
+      "market": "New Zealand, then global",
+      "launch": "2010-08",
+      "cutoff": "2010-07-31",
+      "domain": "saas",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Browser-based point of sale and inventory for independent shops",
+        "targetUsers": "Independent retailers and small retail chains.",
+        "coreOffer": "Web-based point-of-sale and inventory software that runs in a browser, keeps selling when offline, and syncs stock levels when the connection returns.",
+        "currentWorkaround": "Cash registers and server-based POS software installed in the shop, with stock tracked separately.",
+        "region": "New Zealand",
+        "facts": [
+          "Founded in Auckland by a software developer.",
+          "Sold as a monthly subscription paid by the retailer.",
+          "Stores inventory in the browser so sales continue during internet outages.",
+          "Connects to standard shop hardware such as card terminals and barcode scanners.",
+          "Other cloud POS products for small retailers already exist in several markets."
+        ]
+      }
+    },
+    {
+      "id": "saas_meeting_scheduling_links",
+      "name": "Meeting Scheduling Link Tool",
+      "market": "United States",
+      "launch": "2013",
+      "cutoff": "2012-12-31",
+      "domain": "saas",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Shareable booking link for external meetings",
+        "targetUsers": "Salespeople, consultants and other professionals who book many meetings with people outside their company.",
+        "coreOffer": "A web tool that reads the user's calendar and gives them a link where others pick an open slot, so no back-and-forth email is needed.",
+        "currentWorkaround": "Back-and-forth emails proposing times, group polling tools, or assistants who coordinate calendars.",
+        "region": "United States",
+        "facts": [
+          "Founded in Atlanta by a former enterprise software salesperson frustrated by scheduling sales calls.",
+          "Funded from the founder's savings and a small-business loan, working out of a local co-working incubator.",
+          "Development is outsourced to a software agency in Ukraine.",
+          "Launches as a free version for individual users.",
+          "Competes with group polling schedulers and with the free calendar apps of large tech companies."
+        ]
+      }
+    },
+    {
+      "id": "saas_universal_oneclick_checkout",
+      "name": "Universal One-Click Checkout for Online Stores",
+      "market": "United States",
+      "launch": "2020",
+      "cutoff": "2019-12-31",
+      "domain": "saas",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "One-click login and checkout button for any online store",
+        "targetUsers": "Online merchants who lose sales at checkout, and the shoppers who buy from them.",
+        "coreOffer": "A button that merchants add to their sites; a shopper enters email, name, phone, address and card once, and can then log in and pay with one click on any store using the button.",
+        "currentWorkaround": "Store-by-store accounts and checkout forms, guest checkout, or wallets and logins tied to large tech and payment companies.",
+        "region": "United States",
+        "facts": [
+          "Founded in 2019 by a serial entrepreneur and a former ride-hailing executive.",
+          "Earns money on the spread between the payment fee it charges merchants and what it pays its card processor.",
+          "Becomes more useful to shoppers the more stores carry the button, so it needs wide merchant adoption.",
+          "Competes with logins and wallets from large tech platforms and payment companies.",
+          "Raised a seed round led by a large venture firm in late 2019."
+        ]
+      }
+    },
+    {
+      "id": "saas_outlook_meeting_scheduler",
+      "name": "Cross-Company Meeting Scheduler",
+      "market": "Global, from Canada",
+      "launch": "2009",
+      "cutoff": "2008-12-31",
+      "domain": "saas",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Calendar-sharing meeting scheduler that works across companies",
+        "targetUsers": "Professionals, assistants and managers who schedule many meetings with people at other organisations.",
+        "coreOffer": "A service that connects to the user's calendar and shows a shareable page of their free time, so invitees inside or outside the company can pick a slot that fits everyone.",
+        "currentWorkaround": "Back-and-forth emails, phone calls, or group polling sites where organisers list candidate times.",
+        "region": "Global, from Montreal, Canada",
+        "facts": [
+          "Based in Montreal; raised CAD 1.5 million from two Canadian venture investors in 2007.",
+          "Started as a plug-in for a widely used desktop email and calendar client and syncs with popular web calendars.",
+          "Free to use, with no paid tier yet.",
+          "Invitees do not need to install anything; they use a web page that shows the organiser's availability.",
+          "Competes with another collaborative meeting scheduler and with group date-polling sites."
+        ]
+      }
+    },
+    {
+      "id": "saas_local_business_text_feedback",
+      "name": "Customer Feedback Messaging for Local Businesses",
+      "market": "United States",
+      "launch": "2010-12",
+      "cutoff": "2010-11-30",
+      "domain": "saas",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Private customer feedback channel for local businesses",
+        "targetUsers": "Local businesses such as restaurants and shops that want to hear complaints and suggestions directly from customers.",
+        "coreOffer": "Customers send feedback to a business from their phones, and the business reads and replies in a web dashboard.",
+        "currentWorkaround": "Comment cards, asking customers in person, or finding out from public review sites after the fact.",
+        "region": "United States",
+        "facts": [
+          "Founded by three people in Mountain View and part of a well-known startup accelerator.",
+          "Starts as a mobile-first service, with customers sending feedback from smartphone apps.",
+          "The business is the paying customer; consumers use it free.",
+          "Competes with public online review sites and simple comment-card or survey tools."
+        ]
+      }
+    },
+    {
+      "id": "saas_social_network_storefronts",
+      "name": "Social Network Storefronts for Small Retailers",
+      "market": "Global, via a large social network",
+      "launch": "2009-10-14",
+      "cutoff": "2009-10-13",
+      "domain": "saas",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Storefront app that lets any seller run a shop inside a social network",
+        "targetUsers": "Small retailers and individual sellers who want to sell to fans on their social network pages.",
+        "coreOffer": "An app that lets a seller set up products, categories, photos, shipping and terms as a store tab on their social network page, with a shopping cart shared across all stores using it.",
+        "currentWorkaround": "Sending fans to a separate e-commerce site, or custom storefront apps that only large retailers can afford.",
+        "region": "Global",
+        "facts": [
+          "Free for retailers at launch.",
+          "Payments run through a large online payment company's new adaptive payments API, as part of its pilot programme.",
+          "Checkout happens on a separate page off the social network because the network has no e-commerce security options yet.",
+          "Grew out of a web service that adds a shopping cart to any site with one line of code.",
+          "A few large retailers already run their own storefronts on the social network."
+        ]
+      }
+    },
+    {
+      "id": "saas_mobile_sales_email",
+      "name": "Mobile Email Productivity App for Salespeople",
+      "market": "United States",
+      "launch": "2014-04-24",
+      "cutoff": "2014-04-23",
+      "domain": "saas",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Mobile-first email client for closing sales deals",
+        "targetUsers": "Salespeople who manage prospects and clients from their phones.",
+        "coreOffer": "A mobile email app that tracks email opens and link clicks, indexes all attachments, and lets reps send files from cloud storage quickly.",
+        "currentWorkaround": "Standard phone mail apps, desktop CRM tools, and desktop email tracking plug-ins.",
+        "region": "United States",
+        "facts": [
+          "Founded by former executives of a large enterprise CRM company.",
+          "Raised USD 3.25 million in seed funding from venture firms and angels.",
+          "Works with one large provider's business email at launch, with other email systems and Android planned.",
+          "Competes with several sales productivity and email tracking startups.",
+          "Launches as a private beta with invite codes."
+        ]
+      }
+    }
+  ]
+}

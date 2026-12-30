@@ -1,0 +1,33 @@
+{
+    "n":  60,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "community",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "good"
+               },
+    "why":  {
+                "buyer":  "Coded by demand side, young buyers.",
+                "pricePerMonth":  "Commission falls on sales, buyers pay no fee, so 0.",
+                "free":  "Listing is free and buyers pay the seller price.",
+                "frequency":  "Marketplace buying is monthly.",
+                "pain":  "Second-hand fashion is a nice-to-have with existing options.",
+                "switching":  "Download and browse in minutes.",
+                "channel":  "Word of mouth among young users.",
+                "trustKinds":  "Ordinary checkout only.",
+                "competition":  "General auction sites already resell clothes.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "A commission on each sale is stated."
+            }
+}

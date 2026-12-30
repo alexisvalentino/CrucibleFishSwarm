@@ -1,0 +1,33 @@
+{
+    "n":  96,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "warm",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Women selling and buying clothes.",
+                "pricePerMonth":  "Monetisation not stated.",
+                "free":  "No fee.",
+                "frequency":  "Marketplace buying or selling is monthly.",
+                "pain":  "Getting rid of clothes is a nice-to-have with free options.",
+                "switching":  "List an item in minutes.",
+                "channel":  "Word of mouth among friends.",
+                "trustKinds":  "No listed trust kinds.",
+                "competition":  "Alternatives are second-hand shops and general classifieds.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

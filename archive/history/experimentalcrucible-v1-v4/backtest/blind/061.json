@@ -1,0 +1,16 @@
+{
+  "n": 61,
+  "market": "United States / Europe",
+  "launchYear": "2019",
+  "idea": "Console-quality games streamed from data centres to any screen",
+  "targetUsers": "Gamers who want to play high-end games without buying a console or gaming PC.",
+  "coreOffer": "Games run in the provider's data centres and stream to a TV, browser or phone at up to 4K, with a subscription tier and games bought from its store.",
+  "currentWorkaround": "Buying a game console or gaming PC and buying games for it.",
+  "facts": [
+    "Launch bundle costs USD 129 and includes a streaming stick, a controller and three months of the paid tier.",
+    "At launch only the paid tier is available; games are also bought individually.",
+    "Needs a fast, stable home internet connection.",
+    "Run by a large internet company with its own data centres.",
+    "Other cloud gaming services from console and graphics-chip makers exist."
+  ]
+}

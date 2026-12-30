@@ -1,0 +1,33 @@
+{
+    "n":  131,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Recreational runners and cyclists use the apps.",
+                "pricePerMonth":  "No fee is stated, so coded 0.",
+                "free":  "No fee is stated.",
+                "frequency":  "Workouts are coded weekly.",
+                "pain":  "Tracking runs is a nice-to-have with watches and logs as alternatives.",
+                "switching":  "Installing an app takes minutes with nothing to move.",
+                "channel":  "Not stated; app stores are distribution, not a reach channel.",
+                "trustKinds":  "No money, home, children, health care or sensitive data is involved.",
+                "competition":  "GPS sports watches and paper logs exist, but no well-funded app doing the same job is named.",
+                "regulation":  "No licence or permits are needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

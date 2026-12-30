@@ -1,0 +1,33 @@
+{
+    "n":  12,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "thin"
+               },
+    "why":  {
+                "pricePerMonth":  "Small pickup fee with no amount stated.",
+                "frequency":  "Shipping a package is occasional, coded monthly.",
+                "unitEconomics":  "Couriers and packers are a large share of each shipment and the fee is small.",
+                "switching":  "Photograph an item in minutes.",
+                "subsidy":  "Not stated.",
+                "buyer":  "Individuals shipping packages.",
+                "regulation":  "None needed.",
+                "competition":  "Post offices and shipping stores are manual alternatives.",
+                "free":  "Users pay a pickup fee.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Collects items but does not enter the home or hold money.",
+                "pain":  "Queueing at the post office is a hassle but not stated as costly; medium."
+            }
+}

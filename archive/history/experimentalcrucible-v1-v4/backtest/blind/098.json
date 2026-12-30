@@ -1,0 +1,16 @@
+{
+  "n": 98,
+  "market": "United States",
+  "launchYear": "2007",
+  "idea": "Free web app that pulls all bank and card accounts into one budget view",
+  "targetUsers": "US adults with several bank, credit card and loan accounts who want to see their spending and balances in one place.",
+  "coreOffer": "A website that connects to the user's bank, card, investment and loan accounts, categorises transactions automatically, and shows budgets and balances on one screen.",
+  "currentWorkaround": "Paid desktop personal finance software with manual imports, spreadsheets, or logging in to each bank site separately.",
+  "facts": [
+    "Free for users.",
+    "Account connections run through a licensed third-party account aggregation provider.",
+    "Main competitors are established paid desktop finance programs and a few small online finance startups.",
+    "Backed by early-stage venture investors before launch.",
+    "Launching on stage at a startup conference competition to reach early adopters through tech press."
+  ]
+}

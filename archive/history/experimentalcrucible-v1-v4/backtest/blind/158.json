@@ -1,0 +1,16 @@
+{
+  "n": 158,
+  "market": "United States",
+  "launchYear": "2013",
+  "idea": "Searchable Team Messaging App",
+  "targetUsers": "Teams inside companies that coordinate work over email and chat.",
+  "coreOffer": "A hosted team chat with channels, file sharing and search across all past messages and integrations.",
+  "currentWorkaround": "Internal email threads, IRC servers or existing hosted team chat tools.",
+  "facts": [
+    "Freemium: free tier with limited message search history; paid plans charge per user per month.",
+    "Companies pay for their teams.",
+    "Competitors at launch include HipChat, Campfire and Yammer.",
+    "The company holds venture funding raised before launch.",
+    "Has been tested in a closed preview with a small set of friendly companies."
+  ]
+}

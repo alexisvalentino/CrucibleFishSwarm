@@ -1,0 +1,16 @@
+{
+  "n": 12,
+  "market": "United States",
+  "launchYear": "2014",
+  "idea": "US On-Demand Pickup, Packing and Shipping App",
+  "targetUsers": "People in San Francisco who need to ship packages and dislike going to the post office.",
+  "coreOffer": "A smartphone app where users photograph an item, a courier picks it up within minutes, and the company packs it and ships it through the cheapest major carrier.",
+  "currentWorkaround": "Pack the item yourself and queue at a post office or a shipping store.",
+  "facts": [
+    "Plans to charge a small pickup fee on top of postage; packing is included.",
+    "Couriers and packing staff are a large share of the cost of each shipment.",
+    "Post offices and shipping stores are the main alternative.",
+    "Raised about $2.1 million in seed funding before launch.",
+    "Launches in one city first."
+  ]
+}

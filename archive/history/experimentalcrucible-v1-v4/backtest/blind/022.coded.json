@@ -1,0 +1,33 @@
+{
+    "n":  22,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Riders choose and pay for trips.",
+                "pricePerMonth":  "Fares go to drivers; no service fee stated.",
+                "free":  "Fares passed to drivers are not a fee.",
+                "frequency":  "Taxi rides are weekly.",
+                "pain":  "Negotiating at ojek bases is a hassle but workable; medium.",
+                "switching":  "Install an app with nothing to move.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Paying a driver is not money trust.",
+                "competition":  "Street ojek bases and call centre are local and manual.",
+                "regulation":  "Passenger transport needs rules compliance; no licence stated.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

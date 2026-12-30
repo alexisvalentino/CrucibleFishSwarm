@@ -1,0 +1,33 @@
+{
+    "n":  8,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  true,
+                   "unitEconomics":  "thin"
+               },
+    "why":  {
+                "pricePerMonth":  "No recurring service fee; meals and delivery are per order.",
+                "frequency":  "Food delivery is coded weekly.",
+                "unitEconomics":  "Rider delivery is a large share of each order.",
+                "switching":  "Install and order in minutes.",
+                "subsidy":  "Relies on introductory discounts to win users.",
+                "buyer":  "Diners are the demand side.",
+                "regulation":  "None needed.",
+                "competition":  "Established ride-hailing apps already offer food delivery.",
+                "free":  "No service fee to the product.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Ordinary checkout; none apply.",
+                "pain":  "Not stated as clearly bad; default medium."
+            }
+}

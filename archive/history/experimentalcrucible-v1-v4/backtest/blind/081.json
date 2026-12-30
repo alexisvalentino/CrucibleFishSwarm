@@ -1,0 +1,16 @@
+{
+  "n": 81,
+  "market": "United States",
+  "launchYear": "2014",
+  "idea": "App-based checking account with no monthly or overdraft fees",
+  "targetUsers": "Lower- and middle-income US adults living paycheck to paycheck who pay bank fees for low balances and overdrafts.",
+  "coreOffer": "A mobile checking account with a debit card, no monthly fees, no overdraft fees and no minimum balance, held at an FDIC-insured partner bank.",
+  "currentWorkaround": "Big-bank checking accounts with monthly and overdraft fees, prepaid cards, or check-cashing shops.",
+  "facts": [
+    "Free to the user; revenue comes from interchange fees on debit card purchases.",
+    "Not a bank itself; deposits are held by a partner bank and FDIC-insured.",
+    "Competes with large banks, prepaid debit cards and a few other online-only accounts.",
+    "Founded in San Francisco in 2012.",
+    "Launching with a feature on a national daytime TV talk show."
+  ]
+}

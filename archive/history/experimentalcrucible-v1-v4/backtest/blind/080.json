@@ -1,0 +1,12 @@
+{
+  "n": 80,
+  "market": "Indonesia",
+  "launchYear": "2015",
+  "idea": "Indonesia Handmade Marketplace",
+  "targetUsers": "Indonesian craft makers and consumers interested in handmade local goods.",
+  "coreOffer": "An online marketplace that connects Indonesian craft makers with buyers seeking locally made handmade products.",
+  "currentWorkaround": "Sell through social media or general marketplaces, or buy crafts from local shops and fairs.",
+  "facts": [
+    "Price at launch: Seller-set item prices; buyer fees at launch are unknown, so coded 0."
+  ]
+}

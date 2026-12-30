@@ -1,0 +1,33 @@
+{
+    "n":  79,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  125,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "hard",
+                   "channel":  "sales",
+                   "trustKinds":  [
+                                      "home"
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Affluent adults.",
+                "pricePerMonth":  "USD 1,500 bike over 12 months, membership amount not stated.",
+                "free":  "Bike and membership are paid.",
+                "frequency":  "Exercise classes taken as weekly.",
+                "pain":  "Studio classes cost money but are a working option.",
+                "switching":  "Heavy hardware delivered and set up.",
+                "channel":  "Showrooms in shopping centres.",
+                "trustKinds":  "Delivery and setup enters the home.",
+                "competition":  "Boutique studios are local.",
+                "regulation":  "None.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

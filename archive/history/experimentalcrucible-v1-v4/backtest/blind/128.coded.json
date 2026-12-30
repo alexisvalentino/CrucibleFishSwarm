@@ -1,0 +1,33 @@
+{
+    "n":  128,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  9.95,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Readers pay the subscription.",
+                "pricePerMonth":  "USD 9.95 per month.",
+                "free":  "Users pay a monthly fee.",
+                "frequency":  "Reading books is coded weekly.",
+                "pain":  "E-book stores and libraries are good alternatives.",
+                "switching":  "Installing the app and reading takes minutes.",
+                "channel":  "Not stated; invitation access is not a stated channel.",
+                "trustKinds":  "No money, home, children, health or sensitive data is involved.",
+                "competition":  "Large online stores already sell e-books.",
+                "regulation":  "No licence or permits are needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

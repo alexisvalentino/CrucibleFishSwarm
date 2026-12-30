@@ -1,0 +1,33 @@
+{
+    "n":  158,
+    "inputs":  {
+                   "buyer":  "smb",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "daily",
+                   "pain":  "medium",
+                   "switching":  "hard",
+                   "channel":  "warm",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Companies pay for their teams; size not stated, coded smb.",
+                "pricePerMonth":  "Per-user price not stated, coded 0.",
+                "free":  "Freemium with paid plans.",
+                "frequency":  "Messaging is daily.",
+                "pain":  "Not stated; default medium.",
+                "switching":  "Habit tied to colleagues and history to move.",
+                "channel":  "Closed preview with friendly companies.",
+                "trustKinds":  "No trust kinds.",
+                "competition":  "HipChat, Campfire and Yammer already do it.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

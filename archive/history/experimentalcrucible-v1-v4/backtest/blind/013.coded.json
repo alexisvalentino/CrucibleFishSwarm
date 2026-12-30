@@ -1,0 +1,33 @@
+{
+    "n":  13,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "daily",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "pricePerMonth":  "Free to listeners.",
+                "frequency":  "Music is coded daily.",
+                "unitEconomics":  "Ad revenue share not quantified.",
+                "switching":  "Open a website and play.",
+                "subsidy":  "Not stated.",
+                "buyer":  "French listeners.",
+                "regulation":  "Needs rights deals with labels but no government licence.",
+                "competition":  "Alternatives are piracy, paid downloads and radio, not a free legal streamer.",
+                "free":  "Ad-funded, no user fee.",
+                "channel":  "Not stated.",
+                "trustKinds":  "None of the trust kinds apply.",
+                "pain":  "Good free options exist, including piracy and radio."
+            }
+}

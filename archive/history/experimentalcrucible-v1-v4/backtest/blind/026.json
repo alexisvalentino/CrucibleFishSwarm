@@ -1,0 +1,16 @@
+{
+  "n": 26,
+  "market": "United States",
+  "launchYear": "2014",
+  "idea": "US App to Summon a Personal Parking Valet",
+  "targetUsers": "San Francisco drivers going to work or out to dinner in neighborhoods with scarce parking.",
+  "coreOffer": "An iOS app that sends a uniformed valet to meet you anywhere in the city, park your car in a partner lot and return it when you ask.",
+  "currentWorkaround": "Search for street parking, pay for garages, or take a taxi or ride-hail instead of driving.",
+  "facts": [
+    "Charges $5 an hour with a $15 daily maximum.",
+    "Carries a $1 million general liability insurance policy; valets are trained and vetted.",
+    "Uses deals with garages and parking lots around the city.",
+    "Another on-demand valet app already operates in the city.",
+    "Raised a $5.5 million seed round from venture firms before launch."
+  ]
+}

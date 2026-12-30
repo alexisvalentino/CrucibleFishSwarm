@@ -1,0 +1,34 @@
+{
+    "n":  55,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "money",
+                                      "data"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Coded by demand side, shoppers.",
+                "pricePerMonth":  "Shoppers use it free.",
+                "free":  "No shopper fee.",
+                "frequency":  "Payments are weekly.",
+                "pain":  "Card forms and store visits work.",
+                "switching":  "Users must store payment and delivery details.",
+                "channel":  "Retailer sign-ups are stated but not how shoppers are reached; not stated.",
+                "trustKinds":  "It stores payment details and completes purchases.",
+                "competition":  "NFC wallets and retailer apps compete.",
+                "regulation":  "Payment handling needs compliance but no licence stated.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

@@ -1,0 +1,16 @@
+{
+  "n": 86,
+  "market": "Global",
+  "launchYear": "2008",
+  "idea": "Hosted Git Code Repository Service",
+  "targetUsers": "Software developers and small teams who use the Git version control system.",
+  "coreOffer": "A website that hosts Git repositories, with browsing, forking and social features around code.",
+  "currentWorkaround": "Run a self-hosted Git server or use older hosts built around other version control systems.",
+  "facts": [
+    "Free accounts for public open-source repositories; monthly paid plans for private repositories.",
+    "Individual developers and small companies pay by card for private hosting.",
+    "Competing code hosts at launch include SourceForge and Google Code.",
+    "The founders are self-funded with no outside investment.",
+    "Has run as an invite-only beta for a few months before public launch."
+  ]
+}

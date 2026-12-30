@@ -1,0 +1,33 @@
+{
+    "n":  44,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "hard",
+                   "channel":  "community",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Smartphone owners buy tags themselves.",
+                "pricePerMonth":  "One-time purchase with no price stated, so 0.",
+                "free":  "Users pay for the tags.",
+                "frequency":  "Misplacing items happens roughly weekly.",
+                "pain":  "Losing items costs time but searching and spares work, so medium.",
+                "switching":  "Users must buy and attach hardware.",
+                "channel":  "Pre-orders through its own crowdfunding site.",
+                "trustKinds":  "The tag holds no money, home access or sensitive data.",
+                "competition":  "Only simple radio key finders exist.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

@@ -1,0 +1,33 @@
+{
+    "n":  7,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "daily",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "community",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "none",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "pricePerMonth":  "Free to use.",
+                "frequency":  "Social is coded daily.",
+                "unitEconomics":  "Not stated; no revenue model.",
+                "switching":  "Connects to an existing follower graph, nothing to move.",
+                "subsidy":  "Not stated.",
+                "buyer":  "Individual social network users.",
+                "regulation":  "None needed.",
+                "competition":  "No direct live-to-followers alternative is stated.",
+                "free":  "No fee.",
+                "channel":  "Launches through a product discovery website and a tech festival.",
+                "trustKinds":  "None of the trust kinds apply.",
+                "pain":  "Nice-to-have; recorded video works as a free workaround."
+            }
+}

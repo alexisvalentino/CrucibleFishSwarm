@@ -1,0 +1,15 @@
+{
+  "n": 16,
+  "market": "United States",
+  "launchYear": "2012",
+  "idea": "US online booking platform for independent house cleaners",
+  "targetUsers": "Busy urban households that want their home cleaned without dealing with an agency.",
+  "coreOffer": "Book and pay for a house cleaning online at a set hourly rate; the cleaning is done by a screened independent cleaner.",
+  "currentWorkaround": "Hire a local maid agency, find a cleaner by word of mouth, or clean themselves.",
+  "facts": [
+    "Customers pay a uniform hourly rate of about USD 25.",
+    "Cleaners are independent contractors and go through third-party background checks.",
+    "Cleanings are bonded.",
+    "The co-founder does the first cleaning jobs herself."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "n": 102,
+  "market": "Sweden",
+  "launchYear": "2006",
+  "idea": "Unlimited audiobook listening for a monthly fee",
+  "targetUsers": "Swedish adults who listen to audiobooks.",
+  "coreOffer": "A subscription giving access to a library of audiobooks to listen to on a phone for a flat monthly fee.",
+  "currentWorkaround": "Buying audiobooks on CD or as downloads, or borrowing from libraries.",
+  "facts": [
+    "Flat monthly subscription rather than per-title purchase.",
+    "Needs licences from Swedish book publishers.",
+    "Founded by two Swedish entrepreneurs."
+  ]
+}

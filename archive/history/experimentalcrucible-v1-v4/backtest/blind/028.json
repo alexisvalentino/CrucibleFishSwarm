@@ -1,0 +1,15 @@
+{
+  "n": 28,
+  "market": "Spain / Global",
+  "launchYear": "2008",
+  "idea": "Online language course with native-speaker peer correction",
+  "targetUsers": "Adults who want to learn a foreign language at their own pace online.",
+  "coreOffer": "A website with structured language lessons where learners submit writing and speaking exercises that native speakers in the community correct.",
+  "currentWorkaround": "Paid classroom courses, private tutors, textbooks and CD-based self-study packages.",
+  "facts": [
+    "Launches as a free website.",
+    "Every member is both a learner and a tutor for their own native language.",
+    "Learners can talk to native speakers by text chat or voice recording.",
+    "Run by two founders from an office in Madrid."
+  ]
+}

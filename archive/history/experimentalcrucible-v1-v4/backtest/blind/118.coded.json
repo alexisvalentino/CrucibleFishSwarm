@@ -1,0 +1,34 @@
+{
+    "n":  118,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "money",
+                                      "data"
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "heavy",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Retail savers invest.",
+                "pricePerMonth":  "Percentage fee schedule not confirmed.",
+                "free":  "A management fee on assets is charged.",
+                "frequency":  "Investing is coded monthly.",
+                "pain":  "Low deposit returns are a cost but not acute.",
+                "switching":  "Must open an account and move savings.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Manages and holds the users money.",
+                "competition":  "Alternatives are bank unit trusts and self-directed brokerage.",
+                "regulation":  "MAS-licensed investment manager.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "No margin stated."
+            }
+}

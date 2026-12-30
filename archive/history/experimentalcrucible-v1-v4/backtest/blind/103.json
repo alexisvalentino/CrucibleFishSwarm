@@ -1,0 +1,16 @@
+{
+  "n": 103,
+  "market": "United States",
+  "launchYear": "2016",
+  "idea": "Licensed insurer selling renters and homeowners policies through a chatbot app",
+  "targetUsers": "Renters and homeowners in New York, especially young first-time buyers of insurance.",
+  "coreOffer": "Buy a policy in minutes through an app chatbot and file claims in the app, with many claims settled automatically.",
+  "currentWorkaround": "Buy from large incumbent insurers through agents, brokers or comparison sites.",
+  "facts": [
+    "Policyholders pay monthly premiums: renters policies from USD 5 and homeowners policies from USD 35 a month, two to four times below typical prices.",
+    "Underwriting profit left over each year is donated to non-profits chosen by policyholders.",
+    "Holds an initial insurance licence in New York and plans a state-by-state rollout; backed by large reinsurers.",
+    "Founded by two tech entrepreneurs with no insurance background.",
+    "Raised a USD 13 million seed round in December 2015."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+    "n":  42,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  108.25,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "thin"
+               },
+    "why":  {
+                "buyer":  "Individual tech workers pay.",
+                "pricePerMonth":  "$25 per pickup at weekly use is about $108 a month.",
+                "free":  "Customers pay a per-pickup fee.",
+                "frequency":  "Laundry is a weekly task.",
+                "pain":  "Saves time but laundromats and in-building machines work, so medium.",
+                "switching":  "Scheduling one pickup online needs nothing moved.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Pickup at the door does not enter the home or involve money holding.",
+                "competition":  "Local pay-by-pound services and lockers exist.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Drivers and laundromat labour are a large share of a $25 order."
+            }
+}

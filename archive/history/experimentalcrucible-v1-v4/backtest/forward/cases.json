@@ -1,0 +1,12 @@
+{
+  "note": "Launches coded before their outcome is known. Add cases with the rules in ../CODING.md; never edit a case after its prediction is frozen.",
+  "cases": [
+    {
+      "id": "example_do_not_score",
+      "addedAt": "2026-12-14",
+      "brief": { "ideaName": "Example: weekly meal kits for night-shift nurses", "region": "Singapore" },
+      "inputs": { "buyer": "consumer", "frequency": "weekly", "pain": "medium", "switching": "some", "channel": "community", "trustKinds": [], "free": false, "competition": "strong", "regulation": "some", "subsidy": false, "unitEconomics": "thin" },
+      "example": true
+    }
+  ]
+}

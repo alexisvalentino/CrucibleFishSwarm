@@ -1,0 +1,16 @@
+{
+  "n": 39,
+  "market": "United Kingdom",
+  "launchYear": "2015",
+  "idea": "Online investment manager that picks peer-to-peer loans across several UK lending platforms for investors",
+  "targetUsers": "UK individual investors who want peer-to-peer lending returns without choosing platforms and loans themselves.",
+  "coreOffer": "An investment account that sources loans from an approved panel of UK peer-to-peer platforms, builds a diversified portfolio of 50+ loans with a bias to asset-backed lending, and invests its own money in every loan first.",
+  "currentWorkaround": "Investors open accounts on individual peer-to-peer platforms and pick loans themselves, or use savings accounts.",
+  "facts": [
+    "Targets a return of 7.0% a year for investors.",
+    "Considers only UK business and consumer loans, mostly secured against property.",
+    "The investment account is not regulated by the Financial Conduct Authority and is not covered by the deposit protection scheme.",
+    "A tax-free Innovative Finance ISA wrapper for peer-to-peer loans is due in April 2016.",
+    "Founded in 2013 by an accountant with a private equity background."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "n": 19,
+  "market": "Global",
+  "launchYear": "2012",
+  "idea": "Open-Source Real-Time JSON Database",
+  "targetUsers": "Application developers who store JSON documents and want a distributed database.",
+  "coreOffer": "A distributed document database storing JSON with an embedded query language, joins and a web admin console.",
+  "currentWorkaround": "Use other document databases or relational databases.",
+  "facts": [
+    "Software is free and open source; the company plans to earn from commercial support.",
+    "Developers adopt it free; companies running it in production would pay for support.",
+    "Competitors at launch include MongoDB, CouchDB and Cassandra.",
+    "Seed funded by a startup accelerator in 2009.",
+    "Reaches developers through its open-source code on GitHub and developer forums."
+  ]
+}

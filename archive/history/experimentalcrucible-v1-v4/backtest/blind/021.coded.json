@@ -1,0 +1,34 @@
+{
+    "n":  21,
+    "inputs":  {
+                   "buyer":  "smb",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "money",
+                                      "data"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Merchants add the button and pay the payment fee.",
+                "pricePerMonth":  "Fee is a payment spread with no amount stated.",
+                "free":  "Merchants pay a payment fee to the product.",
+                "frequency":  "Payments are weekly.",
+                "pain":  "Lost checkout sales cost money but guest checkout and wallets work; medium.",
+                "switching":  "Merchants must integrate a button on their site.",
+                "channel":  "Not stated.",
+                "trustKinds":  "It moves payments and stores shoppers\u0027 card and personal details.",
+                "competition":  "Large tech platforms and payment companies offer logins and wallets.",
+                "regulation":  "Payments need rules compliance; no licence stated.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "A spread is described but no margin or amount; not stated."
+            }
+}

@@ -1,0 +1,33 @@
+{
+    "n":  112,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Households order groceries.",
+                "pricePerMonth":  "Basket prices are goods and delivery fees unknown.",
+                "free":  "No service fee stated.",
+                "frequency":  "Groceries are coded weekly.",
+                "pain":  "Supermarket trips cost time but have a working alternative.",
+                "switching":  "Ordering online needs nothing moved.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Delivery to the door does not enter the home.",
+                "competition":  "Existing supermarkets already offer ordering and delivery.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Delivery cost and fee not stated."
+            }
+}

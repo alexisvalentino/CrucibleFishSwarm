@@ -1,0 +1,124 @@
+{
+  "outcomes": [
+    {
+      "caseId": "saas_hosted_git_code_hosting",
+      "direction": "positive",
+      "summary": "Grew to over 100 million developers by 2023; raised USD 100M in 2012 and was bought by Microsoft for USD 7.5 billion in 2018 and kept running.",
+      "source": {
+        "title": "GitHub - Wikipedia",
+        "publishedAt": "2026-12-08",
+        "url": "https://en.wikipedia.org/wiki/GitHub"
+      },
+      "brand": "GitHub",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "saas_cloud_telephony_api",
+      "direction": "positive",
+      "summary": "Launched its voice API on November 20, 2008, added SMS in 2010 and went public on the NYSE in June 2016.",
+      "source": {
+        "title": "Twilio - Wikipedia",
+        "publishedAt": "2026-12-06",
+        "url": "https://en.wikipedia.org/wiki/Twilio"
+      },
+      "brand": "Twilio",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "saas_team_chat_searchable",
+      "direction": "positive",
+      "summary": "Launched publicly in August 2013, went public via direct listing in June 2019 and was acquired by Salesforce for about USD 27.7 billion in 2021.",
+      "source": {
+        "title": "Slack (software) - Wikipedia",
+        "publishedAt": "2026-12-13",
+        "url": "https://en.wikipedia.org/wiki/Slack_(software)"
+      },
+      "brand": "Slack",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "saas_enterprise_microblog",
+      "direction": "positive",
+      "summary": "Launched as an independent product on September 8, 2008; Microsoft acquired it in 2012 for USD 1.2 billion and kept it running, later as Viva Engage.",
+      "source": {
+        "title": "Viva Engage - Wikipedia",
+        "publishedAt": "2026-11-27",
+        "url": "https://en.wikipedia.org/wiki/Viva_Engage"
+      },
+      "brand": "Yammer",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "saas_cloud_video_meetings",
+      "direction": "positive",
+      "summary": "Version 1.0 released January 25, 2013; passed one million users in 2013 and the company went public on Nasdaq in April 2019.",
+      "source": {
+        "title": "Zoom (software) - Wikipedia",
+        "publishedAt": "2026-12-12",
+        "url": "https://en.wikipedia.org/wiki/Zoom_(software)"
+      },
+      "brand": "Zoom",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "saas_realtime_collab_text_editor",
+      "direction": "negative",
+      "summary": "Launched November 19, 2008, acquired by Google in December 2009 for integration into Google Wave, and the hosted service terminated on May 14, 2010.",
+      "source": {
+        "title": "Etherpad - Wikipedia",
+        "publishedAt": "2026-11-28",
+        "url": "https://en.wikipedia.org/wiki/Etherpad"
+      },
+      "brand": "EtherPad",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "saas_realtime_json_database",
+      "direction": "negative",
+      "summary": "Open-sourced at version 1.2 in 2012; on October 5, 2016 the company said it could not build a sustainable business and shut down, moving engineers to Stripe.",
+      "source": {
+        "title": "RethinkDB - Wikipedia",
+        "publishedAt": "2026-11-28",
+        "url": "https://en.wikipedia.org/wiki/RethinkDB"
+      },
+      "brand": "RethinkDB",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "saas_private_cloud_appliance",
+      "direction": "negative",
+      "summary": "Nebula One became generally available on April 2, 2013; the company announced on April 1, 2015 that it was ceasing operations.",
+      "source": {
+        "title": "Nebula (company) - Wikipedia",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Nebula_(company)"
+      },
+      "brand": "Nebula",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "saas_irc_business_chat",
+      "direction": "negative",
+      "summary": "Relaunched as a business chat service in January 2012 and announced in October 2016 that it was closing, recommending users move to Slack.",
+      "source": {
+        "title": "Grove.io - Wikipedia",
+        "publishedAt": "2026-12-13",
+        "url": "https://en.wikipedia.org/wiki/Grove.io"
+      },
+      "brand": "Grove.io",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "saas_acid_keyvalue_database",
+      "direction": "negative",
+      "summary": "Version 1.0 reached general availability August 20, 2013; in March 2015 Apple acquired the company and it stopped offering downloads of the product.",
+      "source": {
+        "title": "FoundationDB - Wikipedia",
+        "publishedAt": "2026-11-28",
+        "url": "https://en.wikipedia.org/wiki/FoundationDB"
+      },
+      "brand": "FoundationDB",
+      "addedIn": "batch-3"
+    }
+  ]
+}

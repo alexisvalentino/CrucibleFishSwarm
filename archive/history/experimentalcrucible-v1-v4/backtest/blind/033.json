@@ -1,0 +1,15 @@
+{
+  "n": 33,
+  "market": "United States",
+  "launchYear": "2009",
+  "idea": "Unlimited on-demand music streaming subscription with music editorial",
+  "targetUsers": "US music fans who read music blogs.",
+  "coreOffer": "A subscription that streams any song in a large catalogue in the browser, alongside music blog content.",
+  "currentWorkaround": "Buying downloads, internet radio, existing subscription music services.",
+  "facts": [
+    "Monthly subscription for unlimited streaming.",
+    "The company already runs a music social network and a music blog advertising network.",
+    "Investors include two major record labels.",
+    "Browser only at launch; no mobile apps yet."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+    "n":  57,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "thin"
+               },
+    "why":  {
+                "buyer":  "City residents pay.",
+                "pricePerMonth":  "Per-item prices not stated, so 0.",
+                "free":  "Customers pay per item.",
+                "frequency":  "Laundry is weekly.",
+                "pain":  "A cleaner a few blocks away works.",
+                "switching":  "Booking one pickup needs nothing moved.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Door pickup does not enter the home.",
+                "competition":  "Other startups and lockers exist in some cities.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Couriers and outsourced cleaning are a large share of each order."
+            }
+}

@@ -1,0 +1,33 @@
+{
+    "n":  150,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  8.33,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "hard",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "data"
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Consumers buy the card.",
+                "pricePerMonth":  "One-time USD 100 spread over 12 months = 8.33.",
+                "free":  "Paid hardware.",
+                "frequency":  "Card payments are weekly.",
+                "pain":  "Carrying several cards is a nice-to-have problem.",
+                "switching":  "Requires buying and setting up hardware.",
+                "channel":  "Not stated; a self-run pre-order page is not a channel.",
+                "trustKinds":  "Stores card numbers, sensitive data; it does not hold or move money.",
+                "competition":  "Early phone wallets exist but need special terminals.",
+                "regulation":  "Must comply with card network rules, no licence.",
+                "subsidy":  "Pre-order discount is temporary, not a below-cost plan.",
+                "unitEconomics":  "Not stated."
+            }
+}

@@ -1,0 +1,11 @@
+node_modules
+dist-ui
+dist-electron
+/data/*
+!/data/reference/
+!/data/demos/
+/data/demos/*
+!/data/demos/rikona.json
+!/data/demos/100x-os.json
+*.log
+.env

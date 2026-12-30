@@ -1,0 +1,16 @@
+{
+  "n": 43,
+  "market": "United States",
+  "launchYear": "2010",
+  "idea": "US peer-to-peer car rental marketplace",
+  "targetUsers": "City residents without a car who need one for a few hours or days, and car owners whose cars sit unused most of the day.",
+  "coreOffer": "A website where private owners list their own cars and neighbours rent them, with booking, payment and insurance handled by the platform.",
+  "currentWorkaround": "Rent from a traditional rental agency, join a fleet-based car-sharing club, or borrow a car from friends.",
+  "facts": [
+    "Owners set availability and price; the platform keeps a percentage of each rental.",
+    "Renters pay; owners earn money from a car they already own.",
+    "Each listed car needs an in-car device fitted for GPS tracking and keyless entry.",
+    "The main competitor is a fleet-based car-sharing club that owns its own cars.",
+    "The platform provides insurance options for rentals."
+  ]
+}

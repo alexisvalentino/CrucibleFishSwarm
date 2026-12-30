@@ -1,0 +1,34 @@
+{
+    "n":  9,
+    "inputs":  {
+                   "buyer":  "smb",
+                   "pricePerMonth":  45,
+                   "free":  false,
+                   "frequency":  "monthly",
+                   "pain":  "high",
+                   "switching":  "hard",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "money",
+                                      "data"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "good"
+               },
+    "why":  {
+                "pricePerMonth":  "USD 25 plus USD 4 per employee, about 45 for a five-person business.",
+                "frequency":  "Payroll and bills are coded monthly.",
+                "unitEconomics":  "Stated software subscription fee covers serving cost.",
+                "switching":  "Must move payroll and employee data.",
+                "subsidy":  "Not stated.",
+                "buyer":  "The business owner pays.",
+                "regulation":  "Must comply with state and federal payroll tax rules; no licence stated.",
+                "competition":  "Two large incumbent processors worth about USD 38 billion.",
+                "free":  "Paid subscription.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Pays payroll taxes and holds employee pay and tax data.",
+                "pain":  "Paper payroll risks tax penalties and costs time each run."
+            }
+}

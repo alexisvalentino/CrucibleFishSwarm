@@ -1,0 +1,14 @@
+{
+  "n": 153,
+  "market": "United States",
+  "launchYear": "2008",
+  "idea": "US Marketplace for Outsourcing Errands to Neighbors",
+  "targetUsers": "Busy people in US cities, starting in Boston, who need small tasks done such as picking up shopping, deliveries, furniture assembly or moving help.",
+  "coreOffer": "A website where users post errands and small jobs and nearby vetted people offer to do them for pay.",
+  "currentWorkaround": "Do the errand yourself, ask friends or family, or hire someone from classified ads.",
+  "facts": [
+    "Workers are local people doing tasks for pay in their spare time.",
+    "Founded by a former software engineer during the recession, when many people wanted extra income.",
+    "Classified-ad sites already carry informal gig and odd-job listings."
+  ]
+}

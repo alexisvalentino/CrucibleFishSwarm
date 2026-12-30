@@ -1,0 +1,124 @@
+{
+  "outcomes": [
+    {
+      "caseId": "saas_dragdrop_website_builder",
+      "direction": "positive",
+      "summary": "About 12 years after launch, Square acquired the website builder for about USD 365 million; it had over 625,000 paid subscribers and kept running.",
+      "source": {
+        "title": "Weebly - Wikipedia",
+        "publishedAt": "2026-12-06",
+        "url": "https://en.wikipedia.org/wiki/Weebly"
+      },
+      "brand": "Weebly",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "saas_smb_cloud_payroll",
+      "direction": "positive",
+      "summary": "Reached a USD 1 billion valuation three years after launch and a USD 9.6 billion valuation with about USD 500 million annual revenue by 2023.",
+      "source": {
+        "title": "Gusto, Inc. - Wikipedia",
+        "publishedAt": "2026-11-23",
+        "url": "https://en.wikipedia.org/wiki/Gusto,_Inc."
+      },
+      "brand": "Gusto (ZenPayroll)",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "saas_visual_sales_pipeline_crm",
+      "direction": "positive",
+      "summary": "Raised several venture rounds through 2018; in 2020 Vista Equity Partners took a majority stake at a reported valuation of about USD 1.5 billion and the product kept running.",
+      "source": {
+        "title": "Pipedrive - Wikipedia",
+        "publishedAt": "2026-09-22",
+        "url": "https://en.wikipedia.org/wiki/Pipedrive"
+      },
+      "brand": "Pipedrive",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "saas_cloud_retail_pos",
+      "direction": "positive",
+      "summary": "Grew with offices in Toronto and London and was sold to Lightspeed in March 2021 for USD 335 million.",
+      "source": {
+        "title": "Vend (software) - Wikipedia",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Vend_(software)"
+      },
+      "brand": "Vend",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "saas_meeting_scheduling_links",
+      "direction": "positive",
+      "summary": "Added a premium tier in 2014 and in January 2021 raised USD 350 million at a reported USD 3 billion valuation.",
+      "source": {
+        "title": "Calendly - Wikipedia",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Calendly"
+      },
+      "brand": "Calendly",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "saas_universal_oneclick_checkout",
+      "direction": "negative",
+      "summary": "Shut down in April 2022 after six-figure 2021 revenue and a burn rate reported as high as USD 10 million per month, a year after raising a USD 102 million Series B.",
+      "source": {
+        "title": "Fast shuts doors after slow growth, high burn precluded fundraising options",
+        "publishedAt": "2022-04-05",
+        "url": "https://techcrunch.com/2022/04/05/fast-shuts-doors-after-slow-growth-high-burn-precluded-fundraising-options/"
+      },
+      "brand": "Fast",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "saas_outlook_meeting_scheduler",
+      "direction": "negative",
+      "summary": "Acquired by RIM in April 2011; the team moved to BlackBerry calendar apps and the service was shut down on December 3, 2012.",
+      "source": {
+        "title": "RIM To Shut Down Tungle.Me, Team Will Focus On BlackBerry 10 Calendar App",
+        "publishedAt": "2012-09-18",
+        "url": "https://techcrunch.com/2012/09/18/rim-to-shut-down-tungle-me-team-will-focus-on-blackberry-10-calendar-app/"
+      },
+      "brand": "Tungle.me",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "saas_local_business_text_feedback",
+      "direction": "negative",
+      "summary": "Acquired by Google about five months after founding, then shut down on July 31, 2014, citing dwindling usage over the previous two years.",
+      "source": {
+        "title": "Google Shuts Down TalkBin, A Feedback Platform For Businesses It Acquired In 2011",
+        "publishedAt": "2014-06-28",
+        "url": "https://techcrunch.com/2014/06/28/google-shuts-down-talkbin-a-feedback-platform-for-businesses-that-it-acquired-in-2011/"
+      },
+      "brand": "TalkBin",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "saas_social_network_storefronts",
+      "direction": "negative",
+      "summary": "Ended operations on February 28, 2013; Intuit bought the team, technology and patents and its merchants were moved to a competitor.",
+      "source": {
+        "title": "Intuit Acquires Facebook Ecommerce Platform Payvment's Team, Tech, And Patents While Ecwid Takes Its 200K Merchants",
+        "publishedAt": "2013-01-28",
+        "url": "https://techcrunch.com/2013/01/28/facebook-e-commerce-platform-payvment-shuts-down-merchants-moved-to-ecwid/"
+      },
+      "brand": "Payvment",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "saas_mobile_sales_email",
+      "direction": "negative",
+      "summary": "Shut down on March 6, 2015, less than a year after launch, when SugarCRM bought its IP and assets in a talent and technology acquisition.",
+      "source": {
+        "title": "Confirmed: SugarCRM Buys Mobile Startup Stitch, Shuts It Down",
+        "publishedAt": "2015-03-08",
+        "url": "https://techcrunch.com/2015/03/08/sugarcrm-buys-mobile-startup-stitch-shuts-it-down/"
+      },
+      "brand": "Stitch",
+      "addedIn": "batch-3"
+    }
+  ]
+}

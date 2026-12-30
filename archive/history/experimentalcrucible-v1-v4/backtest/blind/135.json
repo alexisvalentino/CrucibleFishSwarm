@@ -1,0 +1,15 @@
+{
+  "n": 135,
+  "market": "United States",
+  "launchYear": "2014",
+  "idea": "US On-Demand Valet Parking App",
+  "targetUsers": "Drivers in San Francisco who waste time and money finding parking downtown.",
+  "coreOffer": "A mobile app that sends a valet to meet the driver, park the car in a partner garage nearby and bring it back on request.",
+  "currentWorkaround": "Circle for street parking, risk tickets, or pay for a garage.",
+  "facts": [
+    "Charges $15 per use for parking for the day, at or below many downtown garage rates.",
+    "Car wash and refuelling can be added while the car is parked.",
+    "Relies on partnerships with parking garages in each neighborhood served.",
+    "Owners confirm hand-off with a four-digit code."
+  ]
+}

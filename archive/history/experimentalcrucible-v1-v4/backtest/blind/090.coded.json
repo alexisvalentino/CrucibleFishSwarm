@@ -1,0 +1,33 @@
+{
+    "n":  90,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "daily",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "UK adults subscribe.",
+                "pricePerMonth":  "Subscription price not stated.",
+                "free":  "Paid subscription only.",
+                "frequency":  "Music is daily.",
+                "pain":  "Music is entertainment with good free options.",
+                "switching":  "Try in minutes with nothing to move.",
+                "channel":  "Not stated.",
+                "trustKinds":  "No listed trust kinds.",
+                "competition":  "Download stores and a fast-growing streaming service exist.",
+                "regulation":  "Label licences are commercial, not legal permits.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

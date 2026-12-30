@@ -1,0 +1,666 @@
+{
+  "cases": [
+    {
+      "id": "consumer_mena_music_streaming",
+      "name": "Middle East Licensed Music Streaming App",
+      "market": "Middle East and North Africa",
+      "launch": "2012-11-05",
+      "cutoff": "2012-11-04",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Middle East licensed music streaming app",
+        "targetUsers": "Smartphone users in Arab countries who listen to Arabic and international music.",
+        "coreOffer": "A mobile app that streams a licensed catalogue of Arabic and international music on demand, with a free tier and a paid tier.",
+        "currentWorkaround": "Downloading pirated music files, listening on radio or TV, or using global stores with thin Arabic catalogues.",
+        "region": "Middle East and North Africa",
+        "facts": [
+          "Built by a Lebanon-based founding team as a legal alternative to widespread music piracy in the Arab world.",
+          "Launches as a mobile-only app.",
+          "Uses a low-bitrate audio encoding partnership so streams work on slow or unstable mobile connections.",
+          "Free listening plus a paid subscription tier.",
+          "Needs licences from record labels for Arabic and international catalogues."
+        ]
+      }
+    },
+    {
+      "id": "consumer_uk_magazine_subscription_app",
+      "name": "UK All-You-Can-Read Digital Magazine App",
+      "market": "United Kingdom",
+      "launch": "2014-03-28",
+      "cutoff": "2014-03-27",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "UK all-you-can-read digital magazine subscription app",
+        "targetUsers": "UK adults who buy or browse several consumer magazines.",
+        "coreOffer": "A tablet and phone app giving unlimited access to the current and back issues of many magazines for one monthly fee.",
+        "currentWorkaround": "Buying single print copies at newsagents, holding separate print or digital subscriptions per title.",
+        "region": "United Kingdom",
+        "facts": [
+          "Price is GBP 9.99 per month for unlimited reading.",
+          "More than 120 magazine titles from UK publishers are signed for launch.",
+          "Publishers are paid from the subscription pool according to reading.",
+          "The same service already runs in its Swedish home market.",
+          "Pitched as a music-streaming-style model applied to magazines."
+        ]
+      }
+    },
+    {
+      "id": "consumer_community_language_learning_site",
+      "name": "Community Language Learning Website",
+      "market": "Spain / Global",
+      "launch": "2008-05",
+      "cutoff": "2008-04-30",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Online language course with native-speaker peer correction",
+        "targetUsers": "Adults who want to learn a foreign language at their own pace online.",
+        "coreOffer": "A website with structured language lessons where learners submit writing and speaking exercises that native speakers in the community correct.",
+        "currentWorkaround": "Paid classroom courses, private tutors, textbooks and CD-based self-study packages.",
+        "region": "Global, run from Madrid",
+        "facts": [
+          "Launches as a free website.",
+          "Every member is both a learner and a tutor for their own native language.",
+          "Learners can talk to native speakers by text chat or voice recording.",
+          "Run by two founders from an office in Madrid."
+        ]
+      }
+    },
+    {
+      "id": "consumer_web_calorie_tracker",
+      "name": "Web Calorie Tracking Tool",
+      "market": "United States",
+      "launch": "2005-09",
+      "cutoff": "2005-08-31",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Free web-based calorie and diet tracker",
+        "targetUsers": "Adults trying to lose weight who want to count calories.",
+        "coreOffer": "A website where users log the food they eat and their exercise and see daily calorie totals against a goal.",
+        "currentWorkaround": "Paper food diaries, calorie-count books and paid diet programmes.",
+        "region": "United States",
+        "facts": [
+          "Free to use; revenue planned from advertising.",
+          "Built by a single founder and self-funded.",
+          "Web only; users enter meals on a computer.",
+          "Users log food several times a day."
+        ]
+      }
+    },
+    {
+      "id": "consumer_austria_gps_fitness_apps",
+      "name": "Austrian GPS Running and Fitness Apps",
+      "market": "Austria / Europe",
+      "launch": "2009",
+      "cutoff": "2008-12-31",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Smartphone GPS run and workout tracking apps",
+        "targetUsers": "Recreational runners, cyclists and fitness users with smartphones.",
+        "coreOffer": "Mobile apps that use the phone's GPS to record runs and rides, show distance, pace and routes, and keep a training history online.",
+        "currentWorkaround": "Sports watches with GPS, stopwatches and paper training logs.",
+        "region": "Austria, then Europe",
+        "facts": [
+          "Founded by four people in Upper Austria.",
+          "The idea came from a university project for tracking sailboat races.",
+          "Distributed through smartphone app stores.",
+          "Smartphone app stores opened only in 2008."
+        ]
+      }
+    },
+    {
+      "id": "consumer_us_webcomics_platform",
+      "name": "US Open Webcomics Publishing Platform",
+      "market": "United States",
+      "launch": "2012",
+      "cutoff": "2011-12-31",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Open webcomic and visual-story publishing platform",
+        "targetUsers": "English-language readers of webcomics, and independent comic creators.",
+        "coreOffer": "A single site and app where anyone can publish comics in episodes and readers can follow many series in one place.",
+        "currentWorkaround": "Creators self-publish on their own websites or pay to print; readers visit many separate webcomic sites.",
+        "region": "United States",
+        "facts": [
+          "Founded by an entrepreneur who earlier ran mobile content strategy at a large electronics maker and sold a blogging company to a large internet firm.",
+          "Modelled on video-sharing sites where creators upload and earn from their audience.",
+          "A similar webtoon publishing model is already successful in South Korea."
+        ]
+      }
+    },
+    {
+      "id": "consumer_indoor_cycling_virtual_world",
+      "name": "Multiplayer Virtual Indoor Cycling Subscription",
+      "market": "Global",
+      "launch": "2015-10-29",
+      "cutoff": "2015-10-28",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Online multiplayer virtual world for indoor bike training",
+        "targetUsers": "Road cyclists and triathletes who train indoors on a bike trainer.",
+        "coreOffer": "Software that connects to the rider's indoor trainer and puts them in a 3D virtual world where they ride, train and race with other riders live.",
+        "currentWorkaround": "Riding a turbo trainer alone while watching TV or training videos.",
+        "region": "Global",
+        "facts": [
+          "Price is USD 10 per month.",
+          "Riders need their own bike and an indoor trainer, ideally one that sends power data.",
+          "An invite-only beta from September 2014 drew more than 13,000 applications for 1,000 places.",
+          "The beta was launched at cycling clothing clubhouses in London, New York and San Francisco."
+        ]
+      }
+    },
+    {
+      "id": "consumer_social_gps_ride_tracker",
+      "name": "Social GPS Ride and Run Tracker",
+      "market": "United States / Global",
+      "launch": "2009",
+      "cutoff": "2008-12-31",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Social network for GPS-recorded rides and runs",
+        "targetUsers": "Competitive amateur cyclists and runners.",
+        "coreOffer": "A service where athletes upload GPS-recorded rides and runs, compare times on the same stretches of road with others, and follow friends.",
+        "currentWorkaround": "Cycling computers and GPS watches with their own desktop software, and club rides for comparison.",
+        "region": "United States, then global",
+        "facts": [
+          "Freemium: core tracking free, extra features in a paid plan.",
+          "Accepts uploads from third-party GPS devices.",
+          "Founded by two former university rowing teammates."
+        ]
+      }
+    },
+    {
+      "id": "consumer_meditation_sleep_app_us",
+      "name": "Guided Meditation and Relaxation App",
+      "market": "United States / Global",
+      "launch": "2012",
+      "cutoff": "2011-12-31",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Guided meditation and relaxation app",
+        "targetUsers": "Stressed adults who want a simple way to relax and meditate.",
+        "coreOffer": "A website and app with guided meditations and calming scenes and sounds.",
+        "currentWorkaround": "Meditation classes, CDs and books, or free relaxation audio online.",
+        "region": "Global",
+        "facts": [
+          "Grew out of a 2011 web experiment by one co-founder that asked visitors to do nothing for two minutes.",
+          "Distributed through the web and app stores."
+        ]
+      }
+    },
+    {
+      "id": "consumer_mindfulness_app_uk",
+      "name": "Mindfulness Meditation App",
+      "market": "United Kingdom / Global",
+      "launch": "2012",
+      "cutoff": "2011-12-31",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Mobile app teaching mindfulness meditation",
+        "targetUsers": "Busy adults curious about meditation but new to it.",
+        "coreOffer": "A smartphone app with short guided mindfulness sessions led by a former monk.",
+        "currentWorkaround": "Meditation classes and retreats, books and CDs.",
+        "region": "United Kingdom, then global",
+        "facts": [
+          "The company already ran mindfulness events and sold meditation CDs.",
+          "Co-founded in 2010 by a former Buddhist monk and a business partner."
+        ]
+      }
+    },
+    {
+      "id": "consumer_free_gamified_language_app",
+      "name": "Free Gamified Language Learning App",
+      "market": "United States / Global",
+      "launch": "2012-06-19",
+      "cutoff": "2012-06-18",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Free language learning app funded by crowdsourced translation",
+        "targetUsers": "People worldwide who want to learn a language but cannot afford paid courses.",
+        "coreOffer": "Free bite-sized language lessons on the web, where learners practise by translating real web content.",
+        "currentWorkaround": "Paid software courses, classes, tutors and textbooks.",
+        "region": "Global",
+        "facts": [
+          "Free to learners; revenue planned from selling the translations learners produce.",
+          "Raised a USD 3.3 million Series A in October 2011.",
+          "Ran a private beta from November 2011.",
+          "Started by a university professor who previously sold a company to a large search firm, and his graduate student.",
+          "Initial research was funded by a fellowship and a national science grant."
+        ]
+      }
+    },
+    {
+      "id": "consumer_connected_spin_bike_classes",
+      "name": "Connected Home Spin Bike with Streamed Classes",
+      "market": "United States",
+      "launch": "2014",
+      "cutoff": "2013-12-31",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Home exercise bike with a screen streaming live studio classes",
+        "targetUsers": "Affluent urban adults who attend boutique indoor cycling classes.",
+        "coreOffer": "A premium stationary bike with a built-in touchscreen that streams live and on-demand instructor-led classes, with leaderboards against other riders.",
+        "currentWorkaround": "Paying per class at boutique cycling studios or gym memberships.",
+        "region": "United States",
+        "facts": [
+          "Users buy the bike and also pay a monthly membership for classes.",
+          "A 2013 crowdfunding campaign offered the bike at an early-bird price of USD 1,500.",
+          "Raised USD 400,000 seed in February 2012 and USD 3.5 million in December 2012.",
+          "Plans to sell through showrooms in shopping centres.",
+          "Delivery and setup of a heavy bike in the home is required."
+        ]
+      }
+    },
+    {
+      "id": "consumer_swedish_audiobook_streaming",
+      "name": "Swedish Audiobook Streaming Subscription",
+      "market": "Sweden",
+      "launch": "2006",
+      "cutoff": "2005-12-31",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Unlimited audiobook listening for a monthly fee",
+        "targetUsers": "Swedish adults who listen to audiobooks.",
+        "coreOffer": "A subscription giving access to a library of audiobooks to listen to on a phone for a flat monthly fee.",
+        "currentWorkaround": "Buying audiobooks on CD or as downloads, or borrowing from libraries.",
+        "region": "Sweden",
+        "facts": [
+          "Flat monthly subscription rather than per-title purchase.",
+          "Needs licences from Swedish book publishers.",
+          "Founded by two Swedish entrepreneurs."
+        ]
+      }
+    },
+    {
+      "id": "consumer_french_free_music_streaming",
+      "name": "French Free Ad-Supported Music Streaming Site",
+      "market": "France",
+      "launch": "2007-08",
+      "cutoff": "2007-07-31",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Free legal on-demand music streaming website",
+        "targetUsers": "French internet users who want to listen to any song on demand.",
+        "coreOffer": "A website that streams music on demand for free, paying rights holders from advertising revenue.",
+        "currentWorkaround": "Pirated downloads and peer-to-peer file sharing, paid download stores, radio.",
+        "region": "France",
+        "facts": [
+          "Free to listeners; funded by advertising shared with rights holders.",
+          "Earns a commission when listeners click through to buy tracks in a download store.",
+          "Relaunches a founder's earlier streaming project that was pulled over copyright problems.",
+          "Has not yet signed deals with all major record labels, so the catalogue is limited."
+        ]
+      }
+    },
+    {
+      "id": "consumer_china_licensed_video_site",
+      "name": "Chinese Licensed Long-Form Online Video Site",
+      "market": "China",
+      "launch": "2010-04-22",
+      "cutoff": "2010-04-21",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Online video site for licensed films and TV series in China",
+        "targetUsers": "Chinese internet users who watch films and TV series online.",
+        "coreOffer": "A website streaming licensed, high-quality films and TV series, unlike user-upload video sites.",
+        "currentWorkaround": "User-upload video sites with pirated clips, pirated DVDs, broadcast TV.",
+        "region": "China",
+        "facts": [
+          "Backed by a large Chinese search engine company.",
+          "Online video in China needs an audiovisual service permit.",
+          "Competes with established user-generated video sites."
+        ]
+      }
+    },
+    {
+      "id": "consumer_mobile_short_form_premium_video",
+      "name": "Mobile-Only Premium Short-Episode Streaming Service",
+      "market": "United States",
+      "launch": "2020-04-06",
+      "cutoff": "2020-04-05",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Mobile-only streaming of premium shows in episodes under ten minutes",
+        "targetUsers": "Young adults who watch video on their phones in short breaks.",
+        "coreOffer": "A phone app with Hollywood-produced shows and films cut into episodes of ten minutes or less.",
+        "currentWorkaround": "Free short videos on social and video-sharing apps, and long-form streaming services.",
+        "region": "United States",
+        "facts": [
+          "Two subscription price tiers.",
+          "Raised about USD 1 billion in 2018 from major studios, media companies and banks.",
+          "Sold out USD 150 million of first-year advertising before launch.",
+          "Mobile only at launch; no TV app.",
+          "Creators keep the copyright and can resell their shows after a set number of years."
+        ]
+      }
+    },
+    {
+      "id": "consumer_ebook_unlimited_subscription",
+      "name": "Unlimited E-Book Reading Subscription",
+      "market": "United States",
+      "launch": "2013-09-05",
+      "cutoff": "2013-09-04",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Unlimited e-book reading app for a monthly fee",
+        "targetUsers": "Frequent readers in the US who read on phones.",
+        "coreOffer": "A smartphone app giving unlimited reading from a large library of e-books for one monthly fee.",
+        "currentWorkaround": "Buying e-books one at a time from large online stores, or borrowing from libraries.",
+        "region": "United States",
+        "facts": [
+          "Price is USD 9.95 per month.",
+          "Access opens by invitation on a first-come, first-served basis.",
+          "One of the five largest publishers has licensed its catalogue.",
+          "Raised USD 3 million seed in October 2012.",
+          "Available on one smartphone platform only at launch."
+        ]
+      }
+    },
+    {
+      "id": "consumer_comedy_streaming_service",
+      "name": "Comedy-Only Streaming Subscription",
+      "market": "United States",
+      "launch": "2016-01-07",
+      "cutoff": "2016-01-06",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Subscription streaming service only for comedy",
+        "targetUsers": "US comedy fans.",
+        "coreOffer": "An ad-free streaming service with comedy TV shows, stand-up specials and original comedy series.",
+        "currentWorkaround": "General streaming services, cable comedy channels, free online clips.",
+        "region": "United States",
+        "facts": [
+          "Price is USD 3.99 per month.",
+          "Owned by a large US TV and film company with its own comedy library.",
+          "Ran an open beta from 3 December 2015.",
+          "Competes with large general streaming services that also carry comedy."
+        ]
+      }
+    },
+    {
+      "id": "consumer_early_access_creator_video",
+      "name": "Paid Early-Access Creator Video Service",
+      "market": "United States",
+      "launch": "2015-01-21",
+      "cutoff": "2015-01-20",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Subscription for early access to online video creators' new videos",
+        "targetUsers": "Fans of popular online video creators.",
+        "coreOffer": "A video site and app where subscribers watch creators' new videos at least 72 hours before they appear free elsewhere.",
+        "currentWorkaround": "Waiting for the free release on the dominant free video-sharing site.",
+        "region": "United States",
+        "facts": [
+          "Early access costs USD 3 per month or USD 20 per year; older videos are free with ads.",
+          "Creators are promised more revenue than on the dominant free video site from subscriptions plus ads.",
+          "Several well-known online video creators have signed up.",
+          "Founded by former executives of a major US streaming service."
+        ]
+      }
+    },
+    {
+      "id": "consumer_arthouse_film_streaming",
+      "name": "Classic and Arthouse Film Streaming Service",
+      "market": "United States",
+      "launch": "2016-11-01",
+      "cutoff": "2016-10-31",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Streaming service for classic, foreign and arthouse films",
+        "targetUsers": "US film enthusiasts and cinephiles.",
+        "coreOffer": "A streaming service of curated classic, foreign, independent and arthouse films with extras.",
+        "currentWorkaround": "General streaming services with thin classic catalogues, DVDs and Blu-rays, niche film sites.",
+        "region": "United States",
+        "facts": [
+          "Standard plan costs USD 6.99 per month; adding a premium classic film collection costs USD 10.99 per month.",
+          "About 500 films at launch, 200 of them from a well-known classic film label.",
+          "Run by a classic movie cable channel owned by a large media company.",
+          "A competing arthouse streaming site charges USD 4.99 per month."
+        ]
+      }
+    },
+    {
+      "id": "consumer_tablet_only_daily_newspaper",
+      "name": "Tablet-Only Daily News Publication",
+      "market": "United States",
+      "launch": "2011-02-02",
+      "cutoff": "2011-02-01",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Daily newspaper published only as a tablet app",
+        "targetUsers": "US tablet owners who read news daily.",
+        "coreOffer": "A paid daily news publication made only for tablets, with a new edition each day.",
+        "currentWorkaround": "Free news websites, print newspapers and newspaper apps.",
+        "region": "United States",
+        "facts": [
+          "Owned by a large newspaper and media group.",
+          "Available only on one tablet platform at launch.",
+          "Paid subscription with a dedicated newsroom producing original content.",
+          "Launch event held at a museum in New York."
+        ]
+      }
+    },
+    {
+      "id": "consumer_cloud_antenna_tv_streaming",
+      "name": "Cloud Antenna Live Broadcast TV Streaming",
+      "market": "United States",
+      "launch": "2012-03",
+      "cutoff": "2012-02-29",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Live broadcast TV streamed over the internet from rented remote antennas",
+        "targetUsers": "New York City area residents who want to cut cable TV.",
+        "coreOffer": "Each subscriber leases a tiny remote antenna and cloud DVR in a warehouse and watches and records local broadcast channels on internet devices.",
+        "currentWorkaround": "Cable or satellite subscriptions, or a home antenna with no recording or mobile viewing.",
+        "region": "New York City area",
+        "facts": [
+          "Monthly subscription.",
+          "Raised a USD 20.5 million Series A led by a large internet media company.",
+          "Does not pay broadcasters retransmission fees; relies on giving each user an individual antenna.",
+          "Works only inside the local broadcast area; available first in the New York City area.",
+          "Offers all major broadcast channels."
+        ]
+      }
+    },
+    {
+      "id": "consumer_canada_telco_svod",
+      "name": "Canadian Telecom-Owned Streaming Video Service",
+      "market": "Canada",
+      "launch": "2014-11-04",
+      "cutoff": "2014-11-03",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Canadian subscription streaming service from two cable companies",
+        "targetUsers": "Canadian households who pay for internet or TV from the two owners.",
+        "coreOffer": "A streaming service of films and TV series with hand-curated categories, available online and through set-top boxes.",
+        "currentWorkaround": "A global streaming service, cable TV, DVDs.",
+        "region": "Canada",
+        "facts": [
+          "Price is CAD 8.99 per month.",
+          "At launch only customers of the two owning cable and internet companies can subscribe.",
+          "Library of about 1,200 films and 11,000 hours of TV at launch.",
+          "Jointly owned by two large Canadian telecom and cable companies.",
+          "A large global streaming service is already available in Canada."
+        ]
+      }
+    },
+    {
+      "id": "consumer_mass_market_music_streaming_uk",
+      "name": "Mass-Market Music Streaming for Non-Digital Listeners",
+      "market": "United Kingdom",
+      "launch": "2011-12-13",
+      "cutoff": "2011-12-12",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Simple ad-free music streaming aimed at people new to digital music",
+        "targetUsers": "UK adults who have not yet adopted digital music services.",
+        "coreOffer": "An ad-free, on-demand music streaming service with a simple interface aimed at mainstream listeners.",
+        "currentWorkaround": "CDs, radio, download stores and existing streaming services.",
+        "region": "United Kingdom",
+        "facts": [
+          "Paid subscription with no free ad-supported tier.",
+          "Catalogue of about 10 million tracks licensed from the major labels.",
+          "Built on a white-label music platform company's technology.",
+          "Competes with established download stores and a fast-growing music streaming service."
+        ]
+      }
+    },
+    {
+      "id": "consumer_music_streaming_blog_network",
+      "name": "Music Streaming Subscription with Blog Network",
+      "market": "United States",
+      "launch": "2009-12",
+      "cutoff": "2009-11-30",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Unlimited on-demand music streaming subscription with music editorial",
+        "targetUsers": "US music fans who read music blogs.",
+        "coreOffer": "A subscription that streams any song in a large catalogue in the browser, alongside music blog content.",
+        "currentWorkaround": "Buying downloads, internet radio, existing subscription music services.",
+        "region": "United States",
+        "facts": [
+          "Monthly subscription for unlimited streaming.",
+          "The company already runs a music social network and a music blog advertising network.",
+          "Investors include two major record labels.",
+          "Browser only at launch; no mobile apps yet."
+        ]
+      }
+    },
+    {
+      "id": "consumer_kiosk_bundled_streaming",
+      "name": "Streaming Plus Kiosk Disc Rental Bundle",
+      "market": "United States",
+      "launch": "2013-03-14",
+      "cutoff": "2013-03-13",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Movie streaming subscription bundled with monthly kiosk DVD rentals",
+        "targetUsers": "US households who rent DVDs from self-service kiosks.",
+        "coreOffer": "Unlimited streaming of a film catalogue plus four disc rentals a month from a nationwide kiosk network.",
+        "currentWorkaround": "Paying per rental at kiosks, mail DVD services, a leading streaming service.",
+        "region": "United States",
+        "facts": [
+          "Price is USD 8 per month including four kiosk disc rentals; Blu-ray costs USD 1 more.",
+          "Free one-month trial.",
+          "About 4,600 titles from several studios at launch.",
+          "Joint venture of a large kiosk rental company and a large mobile carrier.",
+          "A dominant streaming service already serves the US market."
+        ]
+      }
+    },
+    {
+      "id": "consumer_console_live_tv_streaming",
+      "name": "Games-Console Live TV Streaming Service",
+      "market": "United States",
+      "launch": "2015-03-18",
+      "cutoff": "2015-03-17",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Internet live TV bundle of cable channels with cloud DVR",
+        "targetUsers": "US cord-cutters and game-console owners who want cable channels without a cable contract.",
+        "coreOffer": "A monthly internet TV service with live cable channels, on-demand video and cloud DVR, starting on game consoles.",
+        "currentWorkaround": "Cable or satellite TV subscriptions with contracts and set-top boxes.",
+        "region": "United States, starting in Chicago, New York and Philadelphia",
+        "facts": [
+          "Monthly subscription with tiered channel packages and no long-term contract.",
+          "Launched by a large consumer electronics and games company.",
+          "Must license cable channels from TV networks.",
+          "Initial rollout in three major cities."
+        ]
+      }
+    },
+    {
+      "id": "consumer_cloud_game_streaming_premium",
+      "name": "Cloud Game Streaming Subscription",
+      "market": "United States / Europe",
+      "launch": "2019-11-19",
+      "cutoff": "2019-11-18",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Console-quality games streamed from data centres to any screen",
+        "targetUsers": "Gamers who want to play high-end games without buying a console or gaming PC.",
+        "coreOffer": "Games run in the provider's data centres and stream to a TV, browser or phone at up to 4K, with a subscription tier and games bought from its store.",
+        "currentWorkaround": "Buying a game console or gaming PC and buying games for it.",
+        "region": "United States and Europe",
+        "facts": [
+          "Launch bundle costs USD 129 and includes a streaming stick, a controller and three months of the paid tier.",
+          "At launch only the paid tier is available; games are also bought individually.",
+          "Needs a fast, stable home internet connection.",
+          "Run by a large internet company with its own data centres.",
+          "Other cloud gaming services from console and graphics-chip makers exist."
+        ]
+      }
+    },
+    {
+      "id": "consumer_cloud_gaming_service_2010",
+      "name": "Early Cloud Video Game Streaming Service",
+      "market": "United States",
+      "launch": "2010-06-17",
+      "cutoff": "2010-06-16",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Subscription service streaming video games from remote servers",
+        "targetUsers": "PC and Mac users who want to play recent games without powerful hardware.",
+        "coreOffer": "Games run on the company's servers and stream as video to the user's computer, so users can rent, buy or demo games without installing them.",
+        "currentWorkaround": "Buying game discs or downloads and a capable console or PC.",
+        "region": "United States",
+        "facts": [
+          "Monthly service fee announced at USD 14.95, with games bought or rented on top.",
+          "Quality depends on the user's broadband connection.",
+          "Founded by a well-known Silicon Valley inventor.",
+          "Requires deals with game publishers to carry titles."
+        ]
+      }
+    },
+    {
+      "id": "consumer_photo_backup_organizer",
+      "name": "Automatic Photo Backup and Organizing Service",
+      "market": "United States",
+      "launch": "2013-03",
+      "cutoff": "2013-02-28",
+      "domain": "consumer-subscriptions",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Cloud photo library that backs up and sorts all your photos",
+        "targetUsers": "Smartphone and camera owners with large, scattered photo collections.",
+        "coreOffer": "A service that uploads all photos from phone and computer, organises them automatically and emails daily photos from the same day in past years.",
+        "currentWorkaround": "Photos left on phones and hard drives, manual backups, general cloud storage.",
+        "region": "United States",
+        "facts": [
+          "Free tier shows the past year of photos; unlimited storage costs USD 4.99 per month or USD 49 per year.",
+          "Photos are stored on a third-party cloud hosting provider, paid per use.",
+          "Small team based in San Francisco.",
+          "Large tech companies offer photo backup features."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+    "n":  49,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "thin"
+               },
+    "why":  {
+                "buyer":  "Households buy.",
+                "pricePerMonth":  "Pay only for $3 goods, so 0.",
+                "free":  "No fee beyond goods.",
+                "frequency":  "Groceries are weekly.",
+                "pain":  "Cheap goods are widely available.",
+                "switching":  "Ordering online needs nothing moved.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Ordinary checkout only.",
+                "competition":  "Supermarket store brands and large online retailers already sell cheap goods.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Below-cost pricing not stated.",
+                "unitEconomics":  "Shipping is a large share of each low-priced order."
+            }
+}

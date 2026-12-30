@@ -1,0 +1,16 @@
+{
+  "n": 6,
+  "market": "United Kingdom",
+  "launchYear": "2014",
+  "idea": "UK Photo Messaging App That Sends to Random Strangers",
+  "targetUsers": "Young smartphone users who want to meet and chat with new people around the world.",
+  "coreOffer": "A mobile app that sends a photo or message to about 50 random users worldwide; recipients can reply by chat or photo.",
+  "currentWorkaround": "Use photo messaging apps with existing friends, or random video chat websites.",
+  "facts": [
+    "Free to use; no revenue model at launch.",
+    "Made by a London startup that previously ran a social network for UK students.",
+    "Popular photo messaging apps already exist among friends.",
+    "Content is sent to strangers, so moderation of explicit material is a risk.",
+    "Plans heavy marketing, including promotional tours."
+  ]
+}

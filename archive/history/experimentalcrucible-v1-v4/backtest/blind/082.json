@@ -1,0 +1,15 @@
+{
+  "n": 82,
+  "market": "United States",
+  "launchYear": "2015",
+  "idea": "Manhattan meal delivery service that sources, cooks and delivers its own food",
+  "targetUsers": "Office workers and residents in Manhattan who want a good lunch or dinner delivered.",
+  "coreOffer": "An app with a menu of meals the company prepares in its own kitchens and delivers with its own delivery team.",
+  "currentWorkaround": "Order from restaurants through delivery portals or pick up takeaway.",
+  "facts": [
+    "The company owns the whole chain: sourcing ingredients, cooking and delivery.",
+    "It serves only New York City at launch.",
+    "Price and how it charges are not stated.",
+    "Competitors include restaurant ordering portals and other startups that cook and deliver their own meals."
+  ]
+}

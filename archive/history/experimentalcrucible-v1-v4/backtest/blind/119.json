@@ -1,0 +1,16 @@
+{
+  "n": 119,
+  "market": "Canada",
+  "launchYear": "2014",
+  "idea": "Canadian subscription streaming service from two cable companies",
+  "targetUsers": "Canadian households who pay for internet or TV from the two owners.",
+  "coreOffer": "A streaming service of films and TV series with hand-curated categories, available online and through set-top boxes.",
+  "currentWorkaround": "A global streaming service, cable TV, DVDs.",
+  "facts": [
+    "Price is CAD 8.99 per month.",
+    "At launch only customers of the two owning cable and internet companies can subscribe.",
+    "Library of about 1,200 films and 11,000 hours of TV at launch.",
+    "Jointly owned by two large Canadian telecom and cable companies.",
+    "A large global streaming service is already available in Canada."
+  ]
+}

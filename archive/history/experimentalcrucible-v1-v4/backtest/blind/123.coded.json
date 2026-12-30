@@ -1,0 +1,33 @@
+{
+    "n":  123,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "daily",
+                   "pain":  "medium",
+                   "switching":  "hard",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "home"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Homeowners buy the device.",
+                "pricePerMonth":  "One-time hardware purchase with no price stated.",
+                "free":  "The homeowner pays for the hardware.",
+                "frequency":  "The thermostat runs heating and cooling every day.",
+                "pain":  "Wasted energy costs money, but the existing thermostat works and there is no safety cost.",
+                "switching":  "It replaces the wall thermostat, so hardware must be installed.",
+                "channel":  "Not stated.",
+                "trustKinds":  "The device is installed in and controls the home.",
+                "competition":  "Established thermostat makers already sell programmable models through stores and installers.",
+                "regulation":  "No licence or permits are needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

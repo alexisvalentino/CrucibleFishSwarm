@@ -1,0 +1,33 @@
+{
+    "n":  56,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "rarely",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Travellers book.",
+                "pricePerMonth":  "Room payments go to hotels, no fee, so 0.",
+                "free":  "No service fee documented.",
+                "frequency":  "Travel is rare.",
+                "pain":  "Uneven quality is a cost but alternatives work, so medium.",
+                "switching":  "Booking a room needs nothing moved.",
+                "channel":  "A booking partner is distribution but no user channel stated; not stated.",
+                "trustKinds":  "No listed trust kind.",
+                "competition":  "Independent hotels and OTAs with uneven quality.",
+                "regulation":  "Hotels need permits.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

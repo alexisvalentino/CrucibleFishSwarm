@@ -1,0 +1,12 @@
+{
+  "n": 149,
+  "market": "Malaysia",
+  "launchYear": "2018",
+  "idea": "Malaysia Mobile E-Wallet App",
+  "targetUsers": "Malaysian smartphone users, including existing holders of the stored-value toll and transit card, who pay for small everyday purchases, bills and top-ups.",
+  "coreOffer": "A stored-value mobile wallet, built as a joint venture between the toll/transit card operator and Alipay's parent, that lets users reload by bank or credit/debit card, pay merchants by QR code, transfer money to other users, and pay prepaid top-ups, bills and travel tickets.",
+  "currentWorkaround": "Cash, debit and credit cards, online banking, and the physical stored-value card reloaded at counters and kiosks for tolls, transit and parking.",
+  "facts": [
+    "Price at launch: No recurring service fee for users was documented at launch; payments made through the wallet are not a service fee, so 0 with priceKnown false."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "n": 50,
+  "market": "United States",
+  "launchYear": "2008",
+  "idea": "Private Company Microblogging Network",
+  "targetUsers": "Employees of companies who want short status updates shared inside the company.",
+  "coreOffer": "A private short-message feed for each company, joinable only by people with that company's email domain.",
+  "currentWorkaround": "Internal email, intranet pages and meetings.",
+  "facts": [
+    "Free for employees to join; the company pays per user for admin and security controls.",
+    "Access to a network is limited to verified company email addresses.",
+    "Alternatives at launch are internal email, intranet portals and public microblogging services.",
+    "Plans to launch at a startup conference competition to reach first users."
+  ]
+}

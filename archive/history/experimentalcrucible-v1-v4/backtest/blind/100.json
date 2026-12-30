@@ -1,0 +1,16 @@
+{
+  "n": 100,
+  "market": "United States",
+  "launchYear": "2012",
+  "idea": "Hosted IRC-Based Business Chat",
+  "targetUsers": "Software and tech teams that use IRC-style group chat at work.",
+  "coreOffer": "Private hosted group chat for companies, built on the IRC protocol so existing IRC clients still work.",
+  "currentWorkaround": "Run a private IRC server or use other hosted team chat services.",
+  "facts": [
+    "Charges companies a monthly subscription for private chat.",
+    "Business teams pay.",
+    "Competitors at launch include Campfire and HipChat.",
+    "Built by a small team pivoting from a public topic-based chat site.",
+    "Plans to reach first users among existing users of its earlier chat product."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+    "n":  119,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  8.14,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "warm",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Households subscribe.",
+                "pricePerMonth":  "CAD 8.99 at about 0.905 USD per CAD in 2014.",
+                "free":  "A monthly fee is charged.",
+                "frequency":  "Video is coded weekly.",
+                "pain":  "Entertainment with a global service available.",
+                "switching":  "Sign up as an existing customer with nothing to move.",
+                "channel":  "Sold only to existing customers of the two owners.",
+                "trustKinds":  "None of the trust kinds apply.",
+                "competition":  "A large global streaming service already serves Canada.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

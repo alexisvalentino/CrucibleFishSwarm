@@ -1,0 +1,33 @@
+{
+    "n":  122,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  16.45,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "UK adults pay the subscription.",
+                "pricePerMonth":  "GBP 9.99 per month at about 1.647 USD per GBP (2014 average).",
+                "free":  "Users pay a monthly fee.",
+                "frequency":  "Reading magazines is coded like video, weekly.",
+                "pain":  "Magazines are entertainment with cheap alternatives.",
+                "switching":  "Installing the app and reading takes minutes with nothing to move.",
+                "channel":  "Not stated.",
+                "trustKinds":  "No money, home, children, health or sensitive data is involved.",
+                "competition":  "Alternatives are print copies and per-title subscriptions; no dominant same-job product is named.",
+                "regulation":  "No licence or permits are needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Publishers are paid from a pool by reading, but no margin is stated."
+            }
+}

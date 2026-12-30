@@ -1,0 +1,33 @@
+{
+    "n":  149,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "some",
+                   "channel":  "warm",
+                   "trustKinds":  [
+                                      "money"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "heavy",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Smartphone users adopt it.",
+                "pricePerMonth":  "No recurring fee.",
+                "free":  "Users pay no service fee.",
+                "frequency":  "Payments are weekly.",
+                "pain":  "Not stated; default medium.",
+                "switching":  "Must load money and change payment habits; some.",
+                "channel":  "Built by the transit card operator for its existing cardholders.",
+                "trustKinds":  "Holds and moves users money.",
+                "competition":  "Cash, cards and online banking are dominant.",
+                "regulation":  "Stored-value e-money needs a licence.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

@@ -1,0 +1,12 @@
+{
+  "n": 51,
+  "market": "Indonesia",
+  "launchYear": "2014",
+  "idea": "Indonesia Online Tutor Matching Marketplace",
+  "targetUsers": "Indonesian school students and their parents looking for private tutors, and teachers offering tutoring.",
+  "coreOffer": "An online platform where students find and book private tutors for school subjects and exam preparation, with the platform taking a share of each lesson payment.",
+  "currentWorkaround": "Offline tutoring centres (bimbel), tutors found through school or word of mouth.",
+  "facts": [
+    "Price at launch: Lesson fees are paid to tutors through the platform (which takes about 20%), so they are not a service fee; no recurring fee is documented, so 0 with priceKnown false and no currency conversion needed."
+  ]
+}

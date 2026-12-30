@@ -1,0 +1,33 @@
+{
+    "n":  157,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Urban shoppers buy.",
+                "pricePerMonth":  "No service fee.",
+                "free":  "Shoppers pay for goods only.",
+                "frequency":  "Online shopping for gadgets; monthly.",
+                "pain":  "Not stated; default medium.",
+                "switching":  "Browse and buy in minutes.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Ordinary checkout, no trust kinds.",
+                "competition":  "Malls and local marketplaces exist but no dominant one named.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

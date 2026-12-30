@@ -1,0 +1,16 @@
+{
+  "n": 21,
+  "market": "United States",
+  "launchYear": "2020",
+  "idea": "One-click login and checkout button for any online store",
+  "targetUsers": "Online merchants who lose sales at checkout, and the shoppers who buy from them.",
+  "coreOffer": "A button that merchants add to their sites; a shopper enters email, name, phone, address and card once, and can then log in and pay with one click on any store using the button.",
+  "currentWorkaround": "Store-by-store accounts and checkout forms, guest checkout, or wallets and logins tied to large tech and payment companies.",
+  "facts": [
+    "Founded in 2019 by a serial entrepreneur and a former ride-hailing executive.",
+    "Earns money on the spread between the payment fee it charges merchants and what it pays its card processor.",
+    "Becomes more useful to shoppers the more stores carry the button, so it needs wide merchant adoption.",
+    "Competes with logins and wallets from large tech platforms and payment companies.",
+    "Raised a seed round led by a large venture firm in late 2019."
+  ]
+}

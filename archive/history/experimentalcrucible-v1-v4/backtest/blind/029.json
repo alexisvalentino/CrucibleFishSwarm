@@ -1,0 +1,15 @@
+{
+  "n": 29,
+  "market": "Global",
+  "launchYear": "2010",
+  "idea": "Global online marketplace for small fixed-price digital services",
+  "targetUsers": "Small businesses and individuals who need a small digital task done, such as a logo, a short text or a translation.",
+  "coreOffer": "A website where freelancers post small services at one fixed price and buyers order them directly, without bidding or negotiating.",
+  "currentWorkaround": "Post a project on a bidding-based freelance site, hire a local agency, or ask friends.",
+  "facts": [
+    "Every service is priced at USD 5.",
+    "The buyer pays; how the platform takes its share is not stated.",
+    "Typical services are writing, translation, graphic design, video editing and programming.",
+    "Existing freelance sites have buyers post projects and freelancers bid on them."
+  ]
+}

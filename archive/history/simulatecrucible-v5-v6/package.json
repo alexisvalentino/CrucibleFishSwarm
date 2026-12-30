@@ -1,0 +1,50 @@
+{
+  "name": "cruciblefish",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Crucible Fish research platform for idea and customer simulations, driven from the DeepSeek Harness chat over MCP.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist-electron/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "build:ui": "vite build",
+    "build:main": "node scripts/build-main.mjs",
+    "build": "tsc --noEmit && npm run build:ui && npm run build:main",
+    "start": "npm run build && node scripts/launch.mjs",
+    "electron": "node scripts/launch.mjs",
+    "seed": "node scripts/build-main.mjs && node dist-electron/seed.cjs",
+    "sync:harness": "node scripts/sync-harness-skill.mjs",
+    "mcp": "node scripts/build-main.mjs && node dist-electron/mcp-standalone.cjs",
+    "test": "vitest run",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/chakra-petch": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/share-tech-mono": "^5.3.1",
+    "@fontsource/space-grotesk": "^5.3.1",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "cheerio": "^1.2.0",
+    "d3": "^7.9.2",
+    "d3-hexbin": "^0.2.2",
+    "d3-sankey": "^0.12.3",
+    "echarts": "^6.1.0",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/d3": "^7.4.3",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "electron": "^45.7.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

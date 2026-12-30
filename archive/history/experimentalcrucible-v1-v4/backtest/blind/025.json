@@ -1,0 +1,15 @@
+{
+  "n": 25,
+  "market": "Australia",
+  "launchYear": "2020",
+  "idea": "Smartphone-only bank with transaction and savings accounts in Australia",
+  "targetUsers": "Australian adults who want a simple app-based bank instead of the four big banks.",
+  "coreOffer": "Transaction and savings accounts opened and run entirely in a phone app.",
+  "currentWorkaround": "Accounts at the four major banks or their online offshoots.",
+  "facts": [
+    "Holds a full banking licence from the prudential regulator, granted in September 2019.",
+    "Earlier offered a prepaid card and money-management app to build a user base.",
+    "Raised money from retail investors through equity crowdfunding in 2018.",
+    "Competes with the big four banks and other newly licensed digital banks."
+  ]
+}

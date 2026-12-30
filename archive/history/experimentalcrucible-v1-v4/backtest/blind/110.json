@@ -1,0 +1,15 @@
+{
+  "n": 110,
+  "market": "United States",
+  "launchYear": "2012",
+  "idea": "Smartwatch with an e-paper screen that shows phone messages and runs apps",
+  "targetUsers": "iPhone and Android owners who want to see messages and notifications without taking out their phone.",
+  "coreOffer": "A watch with a low-power e-paper display that connects to the phone, shows messages and notifications, and runs downloadable watch faces and apps.",
+  "currentWorkaround": "Checking the phone for every notification, or ordinary and sports watches with no phone link.",
+  "facts": [
+    "Sold as pre-orders on a crowdfunding site: USD 115 for backers (USD 99 for the first 200), against a planned USD 150 retail price.",
+    "Crowdfunding goal is USD 100,000 after traditional investors declined to fund the hardware.",
+    "The team went through a startup accelerator, raised USD 375,000 from angels, and had already sold an earlier smartwatch for BlackBerry phones.",
+    "Few phone-connected watches exist; most are niche products from phone makers."
+  ]
+}

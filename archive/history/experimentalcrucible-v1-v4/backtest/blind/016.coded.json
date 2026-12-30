@@ -1,0 +1,33 @@
+{
+    "n":  16,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  62.5,
+                   "free":  false,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "home"
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "thin"
+               },
+    "why":  {
+                "pricePerMonth":  "About USD 25 an hour, assumed 2.5 hours once a month.",
+                "frequency":  "House cleaning is periodic, coded monthly.",
+                "unitEconomics":  "Cleaner labour is most of each order.",
+                "switching":  "Not stated; default some.",
+                "subsidy":  "Not stated.",
+                "buyer":  "Urban households pay.",
+                "regulation":  "None needed.",
+                "competition":  "Local maid agencies and word-of-mouth cleaners.",
+                "free":  "Per-cleaning fee.",
+                "channel":  "Not stated.",
+                "trustKinds":  "A cleaner enters the home.",
+                "pain":  "Not stated as clearly bad; default medium."
+            }
+}

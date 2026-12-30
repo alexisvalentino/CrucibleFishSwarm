@@ -1,0 +1,33 @@
+{
+    "n":  6,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "daily",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "paid",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "pricePerMonth":  "Free to use.",
+                "frequency":  "Messaging is coded daily.",
+                "unitEconomics":  "Not stated; no revenue model.",
+                "switching":  "Install and send in under 5 minutes; no friends needed.",
+                "subsidy":  "Not stated.",
+                "buyer":  "Young smartphone users.",
+                "regulation":  "Moderation risk but no permit or licence needed.",
+                "competition":  "Popular photo messaging apps already exist.",
+                "free":  "No fee.",
+                "channel":  "Plans heavy marketing and promotional tours.",
+                "trustKinds":  "None of the trust kinds apply.",
+                "pain":  "Entertainment with good free options."
+            }
+}

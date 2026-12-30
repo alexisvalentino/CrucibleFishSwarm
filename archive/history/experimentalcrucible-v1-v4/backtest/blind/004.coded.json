@@ -1,0 +1,33 @@
+{
+    "n":  4,
+    "inputs":  {
+                   "buyer":  "smb",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "daily",
+                   "pain":  "medium",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "data"
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "pricePerMonth":  "No fee stated.",
+                "frequency":  "Email is used daily.",
+                "unitEconomics":  "Not stated.",
+                "switching":  "Connects to existing business email; not stated otherwise, default some.",
+                "subsidy":  "Not stated.",
+                "buyer":  "Salespeople decide on their own phone tools.",
+                "regulation":  "None needed.",
+                "competition":  "Several startups and desktop plug-ins exist but none stated as dominant.",
+                "free":  "Not stated as free.",
+                "channel":  "Private beta with invite codes; how users are reached is not stated.",
+                "trustKinds":  "Reads the user\u0027s business email and attachments.",
+                "pain":  "Not stated as clearly costly; default medium."
+            }
+}

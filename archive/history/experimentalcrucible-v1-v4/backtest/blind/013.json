@@ -1,0 +1,15 @@
+{
+  "n": 13,
+  "market": "France",
+  "launchYear": "2007",
+  "idea": "Free legal on-demand music streaming website",
+  "targetUsers": "French internet users who want to listen to any song on demand.",
+  "coreOffer": "A website that streams music on demand for free, paying rights holders from advertising revenue.",
+  "currentWorkaround": "Pirated downloads and peer-to-peer file sharing, paid download stores, radio.",
+  "facts": [
+    "Free to listeners; funded by advertising shared with rights holders.",
+    "Earns a commission when listeners click through to buy tracks in a download store.",
+    "Relaunches a founder's earlier streaming project that was pulled over copyright problems.",
+    "Has not yet signed deals with all major record labels, so the catalogue is limited."
+  ]
+}

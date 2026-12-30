@@ -1,0 +1,16 @@
+{
+  "n": 129,
+  "market": "United States",
+  "launchYear": "2013",
+  "idea": "New consumer-friendly health insurer selling individual plans on the new public exchanges",
+  "targetUsers": "Individuals in New York who buy their own health insurance, including people newly required to have coverage.",
+  "coreOffer": "Individual health plans with a simple website and app, clear prices and free doctor phone consultations.",
+  "currentWorkaround": "Buy individual plans from large incumbent health insurers, or go uninsured.",
+  "facts": [
+    "Members pay monthly premiums; many qualify for federal subsidies when buying on the state exchange.",
+    "New federal health law opens state insurance exchanges on October 1, 2013 for 2014 coverage, with an individual mandate.",
+    "Competes with large incumbent insurers and new nonprofit co-op insurers on the New York exchange.",
+    "Founded in 2012 by three business school classmates and backed by venture capital.",
+    "Must be licensed and capitalised as a health insurer by New York regulators."
+  ]
+}

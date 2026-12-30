@@ -1,0 +1,33 @@
+{
+    "n":  30,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  2.96,
+                   "free":  false,
+                   "frequency":  "daily",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "warm",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Listeners subscribe.",
+                "pricePerMonth":  "USD 2.96/month on Android.",
+                "free":  "Subscription, no free tier.",
+                "frequency":  "Music is daily.",
+                "pain":  "Good free options like Spotify free and YouTube.",
+                "switching":  "Link account with nothing to move.",
+                "channel":  "Reaches users of the linked short-video app.",
+                "trustKinds":  "No trust kinds.",
+                "competition":  "Spotify, YouTube Music, Joox.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

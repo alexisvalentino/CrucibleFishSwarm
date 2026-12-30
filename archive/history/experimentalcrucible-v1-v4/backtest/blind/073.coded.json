@@ -1,0 +1,33 @@
+{
+    "n":  73,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "hard",
+                   "channel":  "community",
+                   "trustKinds":  [
+                                      "money"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "some",
+                   "subsidy":  true,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Students pay for themselves.",
+                "pricePerMonth":  "No fee stated.",
+                "free":  "Not stated.",
+                "frequency":  "Payments are weekly.",
+                "pain":  "Cards, cash and P2P apps work well.",
+                "switching":  "Paying friends ties the habit to other people.",
+                "channel":  "Launches on college campuses with a waitlist.",
+                "trustKinds":  "Prepaid card holds the user money.",
+                "competition":  "A popular P2P payment app and cards.",
+                "regulation":  "Card compliance but no licence stated.",
+                "subsidy":  "Rewards and treats on payments to win users.",
+                "unitEconomics":  "Not stated."
+            }
+}

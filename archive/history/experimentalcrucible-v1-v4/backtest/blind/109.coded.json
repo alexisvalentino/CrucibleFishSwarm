@@ -1,0 +1,33 @@
+{
+    "n":  109,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "rarely",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Individual women buy clothing.",
+                "pricePerMonth":  "Customers pay for clothing only, no service fee.",
+                "free":  "No fee beyond goods.",
+                "frequency":  "Clothing purchases are coded rarely, a few times a year.",
+                "pain":  "Price and access matter but the workaround of markets works.",
+                "switching":  "Shop online with nothing to move.",
+                "channel":  "Not stated.",
+                "trustKinds":  "None of the trust kinds apply.",
+                "competition":  "Alternatives are local markets and social media resellers.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

@@ -1,0 +1,364 @@
+{
+  "outcomes": [
+    {
+      "caseId": "consumer_mena_music_streaming",
+      "direction": "positive",
+      "summary": "About six years after launch the service reported over 21 million monthly active users and 1 million paying subscribers.",
+      "source": {
+        "title": "Anghami now has over 21 million MAUs, 1 million paying subscribers and it's not afraid of competition from Spotify or Deezer",
+        "publishedAt": "2019-03-07",
+        "url": "https://www.menabytes.com/anghami-21-million-mau/"
+      },
+      "brand": "Anghami",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_uk_magazine_subscription_app",
+      "direction": "positive",
+      "summary": "The digital magazine subscription service listed its shares on the Stockholm stock exchange in September 2020 and rose on its debut.",
+      "source": {
+        "title": "Positiv börsdebut för omskakat Readly",
+        "publishedAt": "2020-09-18",
+        "url": "https://www.smp.se/2020-09-18/positiv-borsdebut-for-omskakat-readly-aTzo5/"
+      },
+      "brand": "Readly",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_community_language_learning_site",
+      "direction": "positive",
+      "summary": "In November 2021 Chegg announced it would acquire the language learning platform for about USD 436 million.",
+      "source": {
+        "title": "Busuu - Wikipedia (citing Chegg press release of 29 November 2021)",
+        "publishedAt": "2026-12-04",
+        "url": "https://en.wikipedia.org/wiki/Busuu"
+      },
+      "brand": "Busuu",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_web_calorie_tracker",
+      "direction": "positive",
+      "summary": "Under Armour acquired the calorie-tracking service for USD 475 million in February 2015.",
+      "source": {
+        "title": "Under Armour spent half a billion dollars on two fitness apps",
+        "publishedAt": "2015-02-04",
+        "url": "https://www.engadget.com/2015-02-04-under-armour-acquires-endomondo-myfitnesspal.html"
+      },
+      "brand": "MyFitnessPal",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_austria_gps_fitness_apps",
+      "direction": "positive",
+      "summary": "Adidas acquired the fitness app maker for about USD 240 million in August 2015 and kept its apps running.",
+      "source": {
+        "title": "Runtastic Acquired By Adidas For $240M",
+        "publishedAt": "2015-08-05",
+        "url": "https://techcrunch.com/2015/08/05/runtastic-acquired-by-adidas-for-240m/"
+      },
+      "brand": "Runtastic",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_us_webcomics_platform",
+      "direction": "positive",
+      "summary": "In May 2021 Kakao Entertainment agreed to acquire the webcomics platform at a valuation of about USD 510 million.",
+      "source": {
+        "title": "Tapas (website) - Wikipedia (citing the May 2021 Kakao Entertainment acquisition)",
+        "publishedAt": "2026-11-25",
+        "url": "https://en.wikipedia.org/wiki/Tapas_(website)"
+      },
+      "brand": "Tapas (Tapastic)",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_indoor_cycling_virtual_world",
+      "direction": "positive",
+      "summary": "Nearly five years after its paid launch the indoor training app raised a USD 450 million investment led by KKR.",
+      "source": {
+        "title": "Zwift, maker of a popular indoor training app, just landed a whopping $450 million in funding led by KKR",
+        "publishedAt": "2020-09-16",
+        "url": "https://techcrunch.com/2020/09/16/zwift-maker-of-a-popular-indoor-training-app-just-landed-a-whopping-450-million-in-funding-led-by-kkr/"
+      },
+      "brand": "Zwift",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_social_gps_ride_tracker",
+      "direction": "positive",
+      "summary": "Eleven years after launching in 2009 the fitness app passed 50 million users, adding about a million new users a month.",
+      "source": {
+        "title": "Strava now has 50 million users",
+        "publishedAt": "2020-02-11",
+        "url": "https://www.cyclist.co.uk/go/7730"
+      },
+      "brand": "Strava",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_meditation_sleep_app_us",
+      "direction": "positive",
+      "summary": "The meditation app made USD 22 million revenue in 2017 and was valued at USD 1 billion in February 2019.",
+      "source": {
+        "title": "Calm (company) - Wikipedia (citing Bloomberg, 6 February 2019)",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Calm_(company)"
+      },
+      "brand": "Calm",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_mindfulness_app_uk",
+      "direction": "positive",
+      "summary": "In August 2021 the meditation app merged with Ginger to form a combined company valued at about USD 3 billion.",
+      "source": {
+        "title": "Headspace and Ginger are merging to form Headspace Health",
+        "publishedAt": "2021-08-25",
+        "url": "https://techcrunch.com/2021/08/25/headspace-and-ginger-are-merging-to-form-headspace-health/"
+      },
+      "brand": "Headspace",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_free_gamified_language_app",
+      "direction": "positive",
+      "summary": "The language learning app filed for and completed an initial public offering on Nasdaq in 2021.",
+      "source": {
+        "title": "Duolingo - Wikipedia (citing MarketWatch, 28 June 2021)",
+        "publishedAt": "2026-12-13",
+        "url": "https://en.wikipedia.org/wiki/Duolingo"
+      },
+      "brand": "Duolingo",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_connected_spin_bike_classes",
+      "direction": "positive",
+      "summary": "The connected fitness company priced its IPO in September 2019 at a valuation of USD 8.1 billion.",
+      "source": {
+        "title": "Peloton prices IPO on high-end, valuing company at $8.1 billion",
+        "publishedAt": "2019-09-25",
+        "url": "https://www.cnbc.com/2019/09/25/peloton-prices-ipo-at-29-per-share.html"
+      },
+      "brand": "Peloton",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_swedish_audiobook_streaming",
+      "direction": "positive",
+      "summary": "The audiobook streaming company, by then expanded internationally, agreed to buy Audiobooks.com for USD 135 million in November 2021.",
+      "source": {
+        "title": "Storytel extends into English language market with $135m Audiobooks deal",
+        "publishedAt": "2021-11-12",
+        "url": "https://www.thebookseller.com/news/storytel-extends-global-reach-audiobookcom-acquisition-1289297"
+      },
+      "brand": "Storytel",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_french_free_music_streaming",
+      "direction": "positive",
+      "summary": "The music streaming service began public trading on Euronext Paris in July 2022.",
+      "source": {
+        "title": "Deezer Stock Falls 29% on First Day of Public Trading",
+        "publishedAt": "2022-07-05",
+        "url": "https://www.billboard.com/pro/deezer-stock-falls-first-day-public-trading/"
+      },
+      "brand": "Deezer",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_china_licensed_video_site",
+      "direction": "positive",
+      "summary": "The video service held a US initial public offering in March 2018 that raised USD 2.25 billion.",
+      "source": {
+        "title": "iQIYI - Wikipedia (citing Bloomberg, 29 March 2018)",
+        "publishedAt": "2026-12-06",
+        "url": "https://en.wikipedia.org/wiki/IQIYI"
+      },
+      "brand": "iQIYI (Qiyi)",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_mobile_short_form_premium_video",
+      "direction": "negative",
+      "summary": "The mobile streaming service announced it would shut down on or around 1 December 2020, about eight months after launch.",
+      "source": {
+        "title": "Quibi will shut down 'on or around' December 1st",
+        "publishedAt": "2020-10-22",
+        "url": "https://www.theverge.com/2020/10/22/21529392/quibi-shut-down-date-december-tv-shows-movies-streaming"
+      },
+      "brand": "Quibi",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_ebook_unlimited_subscription",
+      "direction": "negative",
+      "summary": "The e-book subscription service announced it would shut down, with most of its team moving to Google and Google taking some of its IP.",
+      "source": {
+        "title": "Oyster shuts down, founders to lead Google Books New York",
+        "publishedAt": "2015-09-22",
+        "url": "https://fortune.com/2015/09/22/oyster-shuts-down-founders-to-lead-google-books-new-york/"
+      },
+      "brand": "Oyster",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_comedy_streaming_service",
+      "direction": "negative",
+      "summary": "The comedy streaming service announced in August 2017 that it would close and shut down on 8 November 2017.",
+      "source": {
+        "title": "Seeso - Wikipedia (citing Seeso's shutdown announcement)",
+        "publishedAt": "2026-11-17",
+        "url": "https://en.wikipedia.org/wiki/Seeso"
+      },
+      "brand": "Seeso (NBCUniversal)",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_early_access_creator_video",
+      "direction": "negative",
+      "summary": "Verizon acquired the subscription video service in October 2016 and shut it down on 31 October.",
+      "source": {
+        "title": "Verizon acquires subscription video service Vessel, will shut it down on Oct. 31",
+        "publishedAt": "2016-10-26",
+        "url": "https://techcrunch.com/2016/10/26/verizon-acquires-vessel/"
+      },
+      "brand": "Vessel",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_arthouse_film_streaming",
+      "direction": "negative",
+      "summary": "The film streaming service, which debuted in November 2016, ceased operations on 29 November 2018.",
+      "source": {
+        "title": "FilmStruck Movie-Streaming Service to Shut Down",
+        "publishedAt": "2018-10-26",
+        "url": "https://variety.com/2018/digital/news/filmstruck-shutdown-warnermedia-turner-1202998364/"
+      },
+      "brand": "FilmStruck (Turner)",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_tablet_only_daily_newspaper",
+      "direction": "negative",
+      "summary": "The tablet-only newspaper shut down on 15 December 2012, less than two years after launch.",
+      "source": {
+        "title": "First iPad-only newspaper 'The Daily' shutting down on December 15th",
+        "publishedAt": "2012-12-03",
+        "url": "https://www.theverge.com/2012/12/3/3721544/the-daily-ipad-news-mag-shutdown-december-15th"
+      },
+      "brand": "The Daily (News Corp)",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_cloud_antenna_tv_streaming",
+      "direction": "negative",
+      "summary": "After losing at the US Supreme Court, the service suspended operations on 28 June 2014.",
+      "source": {
+        "title": "Aereo to suspend service at 11:30 EST today",
+        "publishedAt": "2014-06-28",
+        "url": "https://www.theverge.com/2014/6/28/5852116/aereo-to-suspend-service-at-11-30-est-today"
+      },
+      "brand": "Aereo",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_canada_telco_svod",
+      "direction": "negative",
+      "summary": "The streaming service announced in September 2016 that it would shut down at the end of November, two years after launch.",
+      "source": {
+        "title": "Web streaming service Shomi to shut down as of Nov. 30",
+        "publishedAt": "2016-09-26",
+        "url": "https://www.cbc.ca/news/entertainment/shomi-shut-down-1.3779675"
+      },
+      "brand": "Shomi (Rogers and Shaw)",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_mass_market_music_streaming_uk",
+      "direction": "negative",
+      "summary": "The music streaming service stopped taking subscribers in early 2015 and shut down on 29 March 2015.",
+      "source": {
+        "title": "Rara (service) - Wikipedia (citing Music Business Worldwide, 13 March 2015)",
+        "publishedAt": "2026-09-28",
+        "url": "https://en.wikipedia.org/wiki/Rara_(service)"
+      },
+      "brand": "rara.com",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_music_streaming_blog_network",
+      "direction": "negative",
+      "summary": "After buying the service, Beats announced it would shut down MOG music in 2014 in favour of its own service.",
+      "source": {
+        "title": "Beats Will Shut Down MOG Music April 15; MOG Founder Joins Stealth Mobile Startup Chosen",
+        "publishedAt": "2014-01-20",
+        "url": "https://techcrunch.com/2014/01/20/beats-mog-hyman-chosenfm/"
+      },
+      "brand": "MOG",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_kiosk_bundled_streaming",
+      "direction": "negative",
+      "summary": "The joint streaming service shut down on 7 October 2014, about 19 months after launch.",
+      "source": {
+        "title": "Redbox Instant is shutting down October 7",
+        "publishedAt": "2014-10-04",
+        "url": "https://web.archive.org/web/2014/https://gigaom.com/2014/10/04/redbox-instant-is-shutting-down-october-7/"
+      },
+      "brand": "Redbox Instant by Verizon",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_console_live_tv_streaming",
+      "direction": "negative",
+      "summary": "Sony announced it would shut down the live TV streaming service on 30 January 2020 after it failed to make the economics work.",
+      "source": {
+        "title": "Sony is shutting down its live TV service PlayStation Vue in January 2020",
+        "publishedAt": "2019-10-29",
+        "url": "https://www.theverge.com/2019/10/29/20938533/sony-playstation-vue-live-tv-streaming-shutdown"
+      },
+      "brand": "PlayStation Vue",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_cloud_game_streaming_premium",
+      "direction": "negative",
+      "summary": "Google announced it would shut down its cloud gaming service in January 2023 and refund hardware and game purchases.",
+      "source": {
+        "title": "Google is shutting down Stadia in January 2023",
+        "publishedAt": "2022-09-29",
+        "url": "https://www.theverge.com/2022/9/29/23378713/google-stadia-shutting-down-game-streaming-january-2023"
+      },
+      "brand": "Google Stadia",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_cloud_gaming_service_2010",
+      "direction": "negative",
+      "summary": "About two years after launch the cloud gaming company laid off all its staff and its assets were sold to a new company.",
+      "source": {
+        "title": "OnLive lays off all employees, assets sold to new company",
+        "publishedAt": "2012-08-17",
+        "url": "https://www.gamedeveloper.com/business/onlive-lays-off-all-employees-assets-sold-to-new-company"
+      },
+      "brand": "OnLive",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "consumer_photo_backup_organizer",
+      "direction": "negative",
+      "summary": "The photo service announced it was going out of business in November 2013, months after its full launch, with 6,800 paying subscribers.",
+      "source": {
+        "title": "Out of the picture: why the world's best photo startup is going out of business",
+        "publishedAt": "2013-11-05",
+        "url": "https://www.theverge.com/2013/11/5/5039216/everpix-life-and-death-inside-the-worlds-best-photo-startup"
+      },
+      "brand": "Everpix",
+      "addedIn": "batch-3"
+    }
+  ]
+}

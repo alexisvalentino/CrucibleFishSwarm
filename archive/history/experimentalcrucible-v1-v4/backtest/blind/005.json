@@ -1,0 +1,16 @@
+{
+  "n": 5,
+  "market": "Sweden",
+  "launchYear": "2011",
+  "idea": "Smartphone card reader and app that lets small merchants accept chip cards",
+  "targetUsers": "Small Swedish merchants, sole traders and market sellers who take few card payments.",
+  "coreOffer": "A small chip card reader that connects to an iPhone, with an app that processes card payments and records sales.",
+  "currentWorkaround": "Rent a bank card terminal on a monthly contract, or accept only cash and bank transfers.",
+  "facts": [
+    "Merchants pay a fee on each card transaction rather than renting a terminal.",
+    "Sweden's card market is dominated by chip cards, so readers that only swipe magnetic stripes do not fit local demand.",
+    "A US smartphone card reader launched in 2009 swipes magnetic stripes and is not offered in Sweden.",
+    "The reader works with chip and signature, and the app runs on iOS only at launch.",
+    "Readers are first released in limited numbers."
+  ]
+}

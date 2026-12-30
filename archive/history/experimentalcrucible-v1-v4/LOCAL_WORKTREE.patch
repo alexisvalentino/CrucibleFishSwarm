@@ -1,0 +1,39 @@
+﻿diff --git a/README.md b/README.md
+index 7c7f312..6fce31a 100644
+--- a/README.md
++++ b/README.md
+@@ -14,6 +14,34 @@ It is also a place to play. Change any input and the chart follows within a mome
+ <br /><sub>The workbench after a run: the idea check and next step on top, the 30-day chart, and the plan in the side panel</sub>
+ </td></tr></table>
+ 
++## Two answers that can disagree
++
++CrucibleFish gives two separate results. They come from different methods and answer different questions, so read each one on its own terms.
++
++| Output | Question it answers | How it works | What it is not |
++| --- | --- | --- | --- |
++| **Simulation** | "Under these assumptions, how do modeled buyers behave?" | Seeded, rule-based customer transitions | Not observed behaviour |
++| **Idea check** | "How does this input profile rank against past launches?" | A separate statistical model fitted on historical launches | Not a probability of success |
++
++The two can disagree without either calculation being broken. For example, the simulation may show weak day-30 activity while the idea check says *Promising*. Neither result overrides the other.
++
++How to read a disagreement:
++
++- **Low simulated use is not poor value.** Some products are used rarely by nature, such as appliance support, so low day-30 activity does not by itself mean dissatisfaction.
++- **A good historical ranking is not proof the product works.** The idea check compares input profiles with past launches. It does not show that a specific problem, such as support resolution, gets solved.
++- **Check how comparable the history is.** If few past launches resemble your idea, treat the idea check as weaker evidence.
++
++The next step comes after both results: **what to test next**. It names the uncertainty that matters most, says why the two results agree or disagree, and proposes the cheapest useful real-world test, with the result that would support continuing or revising. Real-world results are kept separate from the simulation and are only compared on matching metrics. They never rewrite the original run.
++
++Example:
++
++> **Simulation:** Low modeled day-30 activity. Appliance support is infrequent, so this does not automatically mean poor service value.
++> **Idea check:** Promising relative to historical input profiles, with few directly comparable support products.
++> **Interpretation:** These answer different questions. The historical ranking does not establish support resolution, and low daily use does not establish dissatisfaction.
++> **Next test:** Measure successful resolution and safe escalation during actual support episodes.
++
++The fictional customer stories are an optional way to explore the run. They are not a third verdict.
++
+ ## How it works, in one picture
+ 
+ ```mermaid

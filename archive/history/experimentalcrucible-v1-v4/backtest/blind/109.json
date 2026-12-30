@@ -1,0 +1,12 @@
+{
+  "n": 109,
+  "market": "Indonesia",
+  "launchYear": "2014",
+  "idea": "Indonesia Affordable Women's Fashion Mobile Store",
+  "targetUsers": "Price-conscious Indonesian women, including those outside major cities, who buy everyday clothing.",
+  "coreOffer": "A mobile-first store selling low-priced clothing directly to consumers, cutting out intermediaries to keep prices down, with delivery across Indonesia.",
+  "currentWorkaround": "Buying clothes at local markets, malls and shops, or from resellers on social media and chat apps.",
+  "facts": [
+    "Price at launch: Customers pay for clothing only; no recurring service fee is documented, so 0 with priceKnown false (no currency conversion needed)."
+  ]
+}

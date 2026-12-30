@@ -1,0 +1,33 @@
+{
+    "n":  78,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "daily",
+                   "pain":  "medium",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "money"
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Residents ride for themselves.",
+                "pricePerMonth":  "Per-ride charges, no recurring fee documented.",
+                "free":  "Users pay per ride to the operator.",
+                "frequency":  "First and last mile commuting is daily.",
+                "pain":  "Not stated.",
+                "switching":  "Requires a deposit and app signup.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Operator holds a refundable deposit.",
+                "competition":  "Alternatives are walking, buses and own bikes.",
+                "regulation":  "Parking bikes in public needs rules compliance.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

@@ -1,0 +1,33 @@
+{
+    "n":  81,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "weekly",
+                   "pain":  "high",
+                   "switching":  "hard",
+                   "channel":  "paid",
+                   "trustKinds":  [
+                                      "money"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "heavy",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Consumers open the account.",
+                "pricePerMonth":  "Free to the user; revenue is interchange.",
+                "free":  "No user fee.",
+                "frequency":  "Card payments are weekly.",
+                "pain":  "Bank fees cost low-income users money each time and the workaround is clearly bad.",
+                "switching":  "Changing bank means moving money and direct deposits.",
+                "channel":  "First users reached through a national TV feature, coded as mass media.",
+                "trustKinds":  "Holds the user\u0027s deposits.",
+                "competition":  "Large banks and prepaid cards already do the job.",
+                "regulation":  "Banking runs through a licensed partner bank.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Interchange is named as revenue but no margin is stated."
+            }
+}

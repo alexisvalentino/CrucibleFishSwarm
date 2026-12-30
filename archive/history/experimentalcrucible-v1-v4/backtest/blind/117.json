@@ -1,0 +1,16 @@
+{
+  "n": 117,
+  "market": "United States",
+  "launchYear": "2013",
+  "idea": "Distributed ACID Key-Value Database",
+  "targetUsers": "Developers and companies needing a scalable database with full transactions.",
+  "coreOffer": "A distributed ordered key-value store with multi-key ACID transactions and data models added as layers.",
+  "currentWorkaround": "Use NoSQL databases without transactions or scale up relational databases.",
+  "facts": [
+    "Free to download for smaller clusters; paid commercial licence for larger production deployments.",
+    "Companies running it in production pay.",
+    "Competitors at launch include Cassandra, MongoDB, Riak and relational databases.",
+    "An alpha programme ran from January 2012 and a public beta from March 2013.",
+    "Founded in 2009 by former executives of an analytics software company."
+  ]
+}

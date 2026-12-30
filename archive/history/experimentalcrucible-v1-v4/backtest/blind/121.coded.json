@@ -1,0 +1,33 @@
+{
+    "n":  121,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "weekly",
+                   "pain":  "high",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "money"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "heavy",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Brazilian adults apply for and use the card.",
+                "pricePerMonth":  "No annual fee is charged.",
+                "free":  "The main user pays no fee to the product.",
+                "frequency":  "Card payments are a weekly task.",
+                "pain":  "High bank fees and branch visits cost users money and time each time and the workaround is clearly bad.",
+                "switching":  "Applying for a new card takes more than 5 minutes but needs no data move, hardware or contract-bound habit.",
+                "channel":  "Not stated.",
+                "trustKinds":  "A credit card holds and moves the user\u0027s money.",
+                "competition":  "A few large dominant banks already issue credit cards in Brazil.",
+                "regulation":  "Card issuing falls under central bank authorisation rules for payment institutions.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Interchange and interest are named as revenue but no margin is stated."
+            }
+}

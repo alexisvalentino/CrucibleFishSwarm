@@ -1,0 +1,16 @@
+{
+  "n": 74,
+  "market": "United States (college campuses)",
+  "launchYear": "2014",
+  "idea": "Mobile wallet and prepaid card for US college students with payment rewards",
+  "targetUsers": "US college students who pay friends back and buy at shops near campus.",
+  "coreOffer": "An app linked to a prepaid debit card that lets students pay friends and stores, and gives a reward to send to a friend after every seventh payment.",
+  "currentWorkaround": "Cash, bank debit cards and existing peer-to-peer payment apps.",
+  "facts": [
+    "Free app; the company plans to give merchants customer data for targeted promotions.",
+    "Raised USD 25 million in a 2013 seed round from well-known investors.",
+    "Over 100,000 students joined a campus waitlist in 2013 before the product was shown.",
+    "Competes with an existing peer-to-peer payment app popular with young users.",
+    "Reaching first users through college campuses and nearby merchants."
+  ]
+}

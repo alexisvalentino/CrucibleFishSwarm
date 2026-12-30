@@ -1,0 +1,310 @@
+{
+  "ranAt": "2026-12-13T12:17:38.459Z",
+  "customers": 300,
+  "exportDay": 14,
+  "hiddenDay": 30,
+  "summary": {
+    "cases": 9,
+    "meanAbsErrorPts": {
+      "customerData": 8.592592592592592,
+      "naive": 4.7407407407407405,
+      "baselineReached": 17.999008444476956
+    },
+    "meanSignedErrorPts": {
+      "customerData": 2.592592592592593,
+      "naive": -4.296296296296295,
+      "baselineReached": 8.367395703801233
+    },
+    "bandCoverage": 0.4444444444444444
+  },
+  "rows": [
+    {
+      "idea": "homeswarm",
+      "world": "strong",
+      "rows": 300,
+      "day14Active": 0.38333333333333336,
+      "hiddenDay30Active": 0.48333333333333334,
+      "customerData": {
+        "p10": 0.28,
+        "p50": 0.37,
+        "p90": 0.414,
+        "start": 0.35,
+        "action": "PROTOTYPE"
+      },
+      "baseline": {
+        "reachedP50": 0.22580645161290322,
+        "p50": 0.19,
+        "action": "WAIT BEFORE PIVOT"
+      },
+      "errorPts": {
+        "customerData": -11.333333333333334,
+        "naive": -9.999999999999998,
+        "baselineReached": -25.752688172043015
+      },
+      "inBand": false,
+      "cleaned": {
+        "duplicateEvents": 11,
+        "testAccounts": 4,
+        "futureEvents": 141,
+        "usageWithoutEmail": 65,
+        "refunds": 3
+      }
+    },
+    {
+      "idea": "homeswarm",
+      "world": "middling",
+      "rows": 300,
+      "day14Active": 0.18666666666666668,
+      "hiddenDay30Active": 0.18666666666666668,
+      "customerData": {
+        "p10": 0.164,
+        "p50": 0.19,
+        "p90": 0.226,
+        "start": 0.13,
+        "action": "HOLD"
+      },
+      "baseline": {
+        "reachedP50": 0.22580645161290322,
+        "p50": 0.19,
+        "action": "WAIT BEFORE PIVOT"
+      },
+      "errorPts": {
+        "customerData": 0.3333333333333327,
+        "naive": 0,
+        "baselineReached": 3.913978494623654
+      },
+      "inBand": true,
+      "cleaned": {
+        "duplicateEvents": 23,
+        "testAccounts": 4,
+        "futureEvents": 149,
+        "usageWithoutEmail": 23,
+        "refunds": 0
+      }
+    },
+    {
+      "idea": "homeswarm",
+      "world": "weak",
+      "rows": 300,
+      "day14Active": 0.05,
+      "hiddenDay30Active": 0.04666666666666667,
+      "customerData": {
+        "p10": 0.094,
+        "p50": 0.17,
+        "p90": 0.216,
+        "start": 0.03,
+        "action": "WAIT BEFORE PIVOT"
+      },
+      "baseline": {
+        "reachedP50": 0.22580645161290322,
+        "p50": 0.19,
+        "action": "WAIT BEFORE PIVOT"
+      },
+      "errorPts": {
+        "customerData": 12.333333333333336,
+        "naive": 0.33333333333333337,
+        "baselineReached": 17.913978494623656
+      },
+      "inBand": false,
+      "cleaned": {
+        "duplicateEvents": 31,
+        "testAccounts": 4,
+        "futureEvents": 170,
+        "usageWithoutEmail": 8,
+        "refunds": 0
+      }
+    },
+    {
+      "idea": "b2b-saas",
+      "world": "strong",
+      "rows": 300,
+      "day14Active": 0.35333333333333333,
+      "hiddenDay30Active": 0.44,
+      "customerData": {
+        "p10": 0.33,
+        "p50": 0.4,
+        "p90": 0.47,
+        "start": 0.33,
+        "action": "PROTOTYPE"
+      },
+      "baseline": {
+        "reachedP50": 0.3163265306122449,
+        "p50": 0.29,
+        "action": "PROTOTYPE"
+      },
+      "errorPts": {
+        "customerData": -3.9999999999999982,
+        "naive": -8.666666666666668,
+        "baselineReached": -12.367346938775508
+      },
+      "inBand": true,
+      "cleaned": {
+        "duplicateEvents": 25,
+        "testAccounts": 4,
+        "futureEvents": 186,
+        "usageWithoutEmail": 50,
+        "refunds": 3
+      }
+    },
+    {
+      "idea": "b2b-saas",
+      "world": "middling",
+      "rows": 300,
+      "day14Active": 0.18333333333333332,
+      "hiddenDay30Active": 0.2,
+      "customerData": {
+        "p10": 0.16,
+        "p50": 0.24,
+        "p90": 0.322,
+        "start": 0.1,
+        "action": "PROTOTYPE"
+      },
+      "baseline": {
+        "reachedP50": 0.3163265306122449,
+        "p50": 0.29,
+        "action": "PROTOTYPE"
+      },
+      "errorPts": {
+        "customerData": 3.9999999999999982,
+        "naive": -1.6666666666666692,
+        "baselineReached": 11.63265306122449
+      },
+      "inBand": true,
+      "cleaned": {
+        "duplicateEvents": 15,
+        "testAccounts": 4,
+        "futureEvents": 156,
+        "usageWithoutEmail": 28,
+        "refunds": 1
+      }
+    },
+    {
+      "idea": "b2b-saas",
+      "world": "weak",
+      "rows": 300,
+      "day14Active": 0.07666666666666666,
+      "hiddenDay30Active": 0.07333333333333333,
+      "customerData": {
+        "p10": 0.12,
+        "p50": 0.18,
+        "p90": 0.23600000000000002,
+        "start": 0.04,
+        "action": "HOLD"
+      },
+      "baseline": {
+        "reachedP50": 0.3163265306122449,
+        "p50": 0.29,
+        "action": "PROTOTYPE"
+      },
+      "errorPts": {
+        "customerData": 10.666666666666666,
+        "naive": 0.3333333333333327,
+        "baselineReached": 24.29931972789116
+      },
+      "inBand": false,
+      "cleaned": {
+        "duplicateEvents": 22,
+        "testAccounts": 4,
+        "futureEvents": 178,
+        "usageWithoutEmail": 7,
+        "refunds": 0
+      }
+    },
+    {
+      "idea": "cheap-consumer",
+      "world": "strong",
+      "rows": 300,
+      "day14Active": 0.34,
+      "hiddenDay30Active": 0.49666666666666665,
+      "customerData": {
+        "p10": 0.332,
+        "p50": 0.38,
+        "p90": 0.456,
+        "start": 0.32,
+        "action": "PROTOTYPE"
+      },
+      "baseline": {
+        "reachedP50": 0.4444444444444444,
+        "p50": 0.44,
+        "action": "PROTOTYPE"
+      },
+      "errorPts": {
+        "customerData": -11.666666666666664,
+        "naive": -15.666666666666663,
+        "baselineReached": -5.222222222222222
+      },
+      "inBand": false,
+      "cleaned": {
+        "duplicateEvents": 20,
+        "testAccounts": 4,
+        "futureEvents": 134,
+        "usageWithoutEmail": 50,
+        "refunds": 1
+      }
+    },
+    {
+      "idea": "cheap-consumer",
+      "world": "middling",
+      "rows": 300,
+      "day14Active": 0.19333333333333333,
+      "hiddenDay30Active": 0.24,
+      "customerData": {
+        "p10": 0.224,
+        "p50": 0.3,
+        "p90": 0.356,
+        "start": 0.14,
+        "action": "HOLD"
+      },
+      "baseline": {
+        "reachedP50": 0.4444444444444444,
+        "p50": 0.44,
+        "action": "PROTOTYPE"
+      },
+      "errorPts": {
+        "customerData": 6,
+        "naive": -4.666666666666666,
+        "baselineReached": 20.444444444444443
+      },
+      "inBand": true,
+      "cleaned": {
+        "duplicateEvents": 18,
+        "testAccounts": 4,
+        "futureEvents": 135,
+        "usageWithoutEmail": 20,
+        "refunds": 2
+      }
+    },
+    {
+      "idea": "cheap-consumer",
+      "world": "weak",
+      "rows": 300,
+      "day14Active": 0.05333333333333334,
+      "hiddenDay30Active": 0.04,
+      "customerData": {
+        "p10": 0.186,
+        "p50": 0.21,
+        "p90": 0.274,
+        "start": 0.04,
+        "action": "HOLD"
+      },
+      "baseline": {
+        "reachedP50": 0.4444444444444444,
+        "p50": 0.44,
+        "action": "PROTOTYPE"
+      },
+      "errorPts": {
+        "customerData": 17,
+        "naive": 1.3333333333333335,
+        "baselineReached": 40.44444444444444
+      },
+      "inBand": false,
+      "cleaned": {
+        "duplicateEvents": 22,
+        "testAccounts": 4,
+        "futureEvents": 149,
+        "usageWithoutEmail": 8,
+        "refunds": 1
+      }
+    }
+  ]
+}

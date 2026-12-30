@@ -1,0 +1,33 @@
+{
+    "n":  20,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "data"
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "pricePerMonth":  "Core tracking is free.",
+                "frequency":  "Rides and runs are roughly weekly.",
+                "unitEconomics":  "Not stated.",
+                "switching":  "Uploads from existing GPS devices, nothing to move.",
+                "subsidy":  "Not stated.",
+                "buyer":  "Amateur athletes.",
+                "regulation":  "None needed.",
+                "competition":  "Device desktop software and club rides are poor substitutes.",
+                "free":  "Freemium core free.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Stores GPS location tracks.",
+                "pain":  "Nice-to-have comparison; club rides work."
+            }
+}

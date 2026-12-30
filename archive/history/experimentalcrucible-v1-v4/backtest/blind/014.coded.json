@@ -1,0 +1,33 @@
+{
+    "n":  14,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  50,
+                   "free":  false,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "home"
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  true,
+                   "unitEconomics":  "thin"
+               },
+    "why":  {
+                "pricePerMonth":  "USD 20 an hour times 2.5 hours, about one cleaning a month.",
+                "frequency":  "House cleaning is periodic, coded monthly.",
+                "unitEconomics":  "Human labour is most of each order.",
+                "switching":  "Not stated; default some.",
+                "subsidy":  "Priced at half the usual hourly rate to win users.",
+                "buyer":  "Bay Area renters pay.",
+                "regulation":  "None needed.",
+                "competition":  "Local agencies and an errands startup.",
+                "free":  "Per-cleaning fee.",
+                "channel":  "Not stated.",
+                "trustKinds":  "A cleaner enters the home.",
+                "pain":  "Agencies are expensive but self-cleaning is a fine workaround; medium."
+            }
+}

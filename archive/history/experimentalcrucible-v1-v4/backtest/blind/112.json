@@ -1,0 +1,12 @@
+{
+  "n": 112,
+  "market": "Singapore",
+  "launchYear": "2011",
+  "idea": "Singapore Online Grocery Store",
+  "targetUsers": "Singapore households that want groceries delivered to their homes.",
+  "coreOffer": "An online grocery service that lets households order food and household products for home delivery.",
+  "currentWorkaround": "Shop at supermarkets in person or use existing supermarket ordering and delivery services.",
+  "facts": [
+    "Price at launch: Basket prices are goods, not a service fee; launch delivery charges are unknown, so coded 0."
+  ]
+}
