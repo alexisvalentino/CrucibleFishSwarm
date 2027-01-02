@@ -1,0 +1,33 @@
+{
+    "n":  132,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "thin"
+               },
+    "why":  {
+                "buyer":  "Households order the groceries.",
+                "pricePerMonth":  "Basket prices are goods; launch fees are unknown, so coded 0.",
+                "free":  "No fee to the product is stated.",
+                "frequency":  "Groceries are weekly.",
+                "pain":  "Not stated.",
+                "switching":  "Placing an order takes minutes with nothing to move.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Doorstep delivery and ordinary checkout are not a trust kind.",
+                "competition":  "Supermarket delivery exists, but no dominant same-job product is named.",
+                "regulation":  "No licence or permits are needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Shopping and delivery labour is a large share of each order and no fee is shown to cover it."
+            }
+}

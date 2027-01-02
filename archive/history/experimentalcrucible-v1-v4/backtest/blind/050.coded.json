@@ -1,0 +1,33 @@
+{
+    "n":  50,
+    "inputs":  {
+                   "buyer":  "enterprise",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "daily",
+                   "pain":  "low",
+                   "switching":  "hard",
+                   "channel":  "community",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "The company pays per user for admin controls.",
+                "pricePerMonth":  "Per-user price not stated, so 0.",
+                "free":  "Employees join free.",
+                "frequency":  "Status updates are daily messaging.",
+                "pain":  "Email and intranets already work.",
+                "switching":  "Use depends on colleagues joining, a habit tied to other people.",
+                "channel":  "Launch at a startup conference competition.",
+                "trustKinds":  "Company messages, not sensitive personal data.",
+                "competition":  "Alternatives are email, intranets and public services not built for this.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

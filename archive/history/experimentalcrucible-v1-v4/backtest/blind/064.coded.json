@@ -1,0 +1,33 @@
+{
+    "n":  64,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Individual learners.",
+                "pricePerMonth":  "Free to learners.",
+                "free":  "Free; revenue from selling translations.",
+                "frequency":  "Language practice not listed; taken as weekly.",
+                "pain":  "Paid courses are costly but this is not a per-occurrence loss.",
+                "switching":  "Web lessons with nothing to move.",
+                "channel":  "Private beta mentioned but no acquisition channel stated.",
+                "trustKinds":  "None of the listed trust kinds.",
+                "competition":  "Established paid language software and courses already do the job.",
+                "regulation":  "None.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Translation revenue planned but no margin stated."
+            }
+}

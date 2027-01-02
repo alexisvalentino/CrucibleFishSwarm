@@ -1,0 +1,16 @@
+{
+  "n": 88,
+  "market": "United States",
+  "launchYear": "2010",
+  "idea": "Online automated investing service with diversified ETF portfolios",
+  "targetUsers": "US savers who want to invest for the long term without picking funds or paying a human adviser.",
+  "coreOffer": "Users pick a goal and a stock/bond mix; the service invests their deposits in a diversified portfolio of low-cost index funds and rebalances automatically.",
+  "currentWorkaround": "Human financial advisers, mutual funds bought through a broker, or leaving savings in a bank account.",
+  "facts": [
+    "Charges a yearly fee as a percentage of assets managed instead of per-trade commissions.",
+    "Registered with the SEC as an investment adviser, with an affiliated FINRA broker-dealer holding accounts.",
+    "Competes with discount brokers, mutual fund companies and traditional human advisers.",
+    "Founded in New York by a business-school graduate and a lawyer.",
+    "Launching as a finalist at a startup conference competition in New York to reach first users through tech press."
+  ]
+}

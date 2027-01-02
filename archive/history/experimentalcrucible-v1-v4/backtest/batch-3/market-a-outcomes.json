@@ -1,0 +1,84 @@
+{
+  "outcomes": [
+    {
+      "caseId": "market_local_services_bidding_us",
+      "direction": "positive",
+      "summary": "Thumbtack kept growing as a home services marketplace, raising $275 million at a $3.2 billion valuation in 2021 and reporting about $400 million revenue in 2024.",
+      "source": { "title": "Thumbtack (company) - Wikipedia", "publishedAt": "2026-11-11", "url": "https://en.wikipedia.org/wiki/Thumbtack_(company)" },
+      "brand": "Thumbtack",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "market_home_cleaning_handyman_booking_us",
+      "direction": "positive",
+      "summary": "Handybook (later Handy) passed one million bookings in June 2015, raised a $50 million Series D in November 2015, and kept running after ANGI Homeservices acquired it in October 2018.",
+      "source": { "title": "Handy Technologies - Wikipedia", "publishedAt": "2026-11-27", "url": "https://en.wikipedia.org/wiki/Handy_Technologies" },
+      "brand": "Handybook (Handy)",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "market_neighbor_errands_us",
+      "direction": "positive",
+      "summary": "RunMyErrand, renamed TaskRabbit in 2010, raised venture rounds, expanded to multiple countries and kept running after an IKEA affiliate acquired it in 2017.",
+      "source": { "title": "Taskrabbit - Wikipedia", "publishedAt": "2026-12-11", "url": "https://en.wikipedia.org/wiki/Taskrabbit" },
+      "brand": "TaskRabbit (RunMyErrand)",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "market_home_services_matching_india",
+      "direction": "positive",
+      "summary": "UrbanClap, renamed Urban Company in 2020, expanded beyond India and listed on Indian stock exchanges in 2025.",
+      "source": { "title": "Urban Company - Wikipedia", "publishedAt": "2026-12-11", "url": "https://en.wikipedia.org/wiki/Urban_Company" },
+      "brand": "UrbanClap (Urban Company)",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "market_laundry_dry_cleaning_pickup_sf",
+      "direction": "positive",
+      "summary": "Rinse kept operating and growing, buying Washio's assets in 2016 and several rival laundry startups through 2024, and serving cities including New York, Chicago and Toronto.",
+      "source": { "title": "Rinse (company) - Wikipedia", "publishedAt": "2026-12-11", "url": "https://en.wikipedia.org/wiki/Rinse_(company)" },
+      "brand": "Rinse",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "market_cheap_maid_booking_sf",
+      "direction": "negative",
+      "summary": "Homejoy (launched as Pathjoy) shut down on July 31, 2015, citing profitability problems and worker classification lawsuits.",
+      "source": { "title": "Homejoy - Wikipedia", "publishedAt": "2026-12-11", "url": "https://en.wikipedia.org/wiki/Homejoy" },
+      "brand": "Homejoy (Pathjoy)",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "market_on_demand_laundry_app_la",
+      "direction": "negative",
+      "summary": "Washio shut down operations on August 30, 2016, and a competitor bought its assets.",
+      "source": { "title": "Washio (company) - Wikipedia", "publishedAt": "2026-12-11", "url": "https://en.wikipedia.org/wiki/Washio_(company)" },
+      "brand": "Washio",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "market_flat_rate_laundry_bag_sf",
+      "direction": "negative",
+      "summary": "Prim shut down its door-to-door laundry service in January 2014, about six months after launch.",
+      "source": { "title": "Prim Laundry Startup Throws In The Towel - TechCrunch", "publishedAt": "2014-01-06", "url": "https://techcrunch.com/2014/01/06/prim-laundry-shuts-down/" },
+      "brand": "Prim",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "market_valet_parking_app_sf",
+      "direction": "negative",
+      "summary": "ZIRX dropped its consumer valet service in February 2016 to serve businesses instead.",
+      "source": { "title": "ZIRX Drops Its Consumer Valet Service To Focus On The Enterprise - TechCrunch", "publishedAt": "2016-02-05", "url": "https://techcrunch.com/2016/02/05/zirx-is-shutting-down-its-consumer-valet-service-to-focus-on-its-enterprise-business/" },
+      "brand": "ZIRX",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "market_personal_valet_app_sf",
+      "direction": "negative",
+      "summary": "Luxe ended its valet operations in its remaining markets in April 2017, and Volvo acquired the company five months later.",
+      "source": { "title": "Luxe (company) - Wikipedia", "publishedAt": "2026-12-11", "url": "https://en.wikipedia.org/wiki/Luxe_(company)" },
+      "brand": "Luxe",
+      "addedIn": "batch-3"
+    }
+  ]
+}

@@ -1,0 +1,522 @@
+{
+  "ranAt": "2026-12-09T10:49:07.377Z",
+  "repeats": 3,
+  "results": [
+    {
+      "idea": "homeswarm",
+      "modes": {
+        "rule": {
+          "p10": 0.184,
+          "p50": 0.19,
+          "p90": 0.222,
+          "start": 0,
+          "action": "WAIT BEFORE PIVOT",
+          "topBlocker": "Onboarding Friction"
+        },
+        "ai": {
+          "p10": 0.18,
+          "p50": 0.2,
+          "p90": 0.216,
+          "start": 0,
+          "action": "WAIT BEFORE PIVOT",
+          "topBlocker": "Onboarding Friction"
+        },
+        "customer_data": {
+          "p10": 0.14800000000000002,
+          "p50": 0.16,
+          "p90": 0.176,
+          "start": 0.13,
+          "action": "HOLD",
+          "topBlocker": "Onboarding Friction"
+        }
+      },
+      "aiRepeats": [
+        {
+          "rep": 1,
+          "p50": 0.2,
+          "action": "WAIT BEFORE PIVOT",
+          "aiAddsPts": 1.0000000000000009,
+          "changed": 2,
+          "calls": 4,
+          "rationale": {
+            "Core Urban": "No transitions changed: the offer’s stated chores, current workaround, $300 spend, weekly frequency, and home-access trust risk are already counted; no additional concrete evidence supports an adjustment.",
+            "Power User": "No adjustment: the offer describes a possible replacement for cleaners and handymen, but gives no concrete evidence it can deliver those services; price, spending, frequency, and home-access risk are already counted.",
+            "Budget": "Raised adopt slightly: one booking portal bundles cleaning, laundry, and small fixes, directly consolidating the listed cleaner and handyman workarounds. No price advantage or concrete trust safeguard is given.",
+            "Late Majority": "Raised pay modestly: HomeSwarm directly offers cleaning and small chores that households currently pay cleaners and handymen to do. Other transitions unchanged; the brief gives no concrete trust mitigation or evidence of robot reliability."
+          }
+        },
+        {
+          "rep": 2,
+          "p50": 0.19,
+          "action": "WAIT BEFORE PIVOT",
+          "aiAddsPts": 0,
+          "changed": 0,
+          "calls": 4,
+          "rationale": {
+            "Core Urban": "No transitions changed. The segment and current paid workaround are specific, but the brief gives no concrete reason HomeSwarm would outperform existing cleaners and handymen; price, frequency, spending, and home-access risk are already counted.",
+            "Power User": "No changes: the stated $300 monthly spend, weekly need, and home-access trust risk are already counted. No concrete evidence establishes that the robot service reliably replaces current cleaners or handymen.",
+            "Budget": "No transitions changed. The offer’s subscription and home-service scope do not add a concrete advantage beyond the already-counted price, weekly frequency, current spend, and home-access trust risk.",
+            "Late Majority": "No transition changes: the target and paid workaround are specific, but the listed price, spending, frequency and home-access trust risk are already counted; no additional evidence or facts stand out."
+          }
+        },
+        {
+          "rep": 3,
+          "p50": 0.2,
+          "action": "WAIT BEFORE PIVOT",
+          "aiAddsPts": 1.0000000000000009,
+          "changed": 2,
+          "calls": 4,
+          "rationale": {
+            "Core Urban": "Raised try slightly: HomeSwarm directly targets the segment’s paid cleaning and handyman services with cleaning, laundry, and small-fix robots. Existing spend and home-access trust risk are already counted.",
+            "Power User": "No adjustments: the target, current spending, weekly frequency, and home-access trust risk are already counted; the brief adds no concrete evidence beyond those inputs.",
+            "Budget": "Raised adopt slightly: the offer directly covers cleaning and small fixes currently outsourced through cleaners and handyman platforms. No other transition changes; the listed price and spending are already counted.",
+            "Late Majority": "No transitions changed: existing paid cleaning and handyman services and the $300 monthly spend are already counted; the brief gives no additional concrete advantage or trust-reducing step."
+          }
+        }
+      ],
+      "audits": {
+        "rule": {
+          "namesAction": true,
+          "suggestions": [
+            "[fix] Limit the first offer to floor cleaning in homes with clear, agreed robot access.",
+            "[fix] Offer fixed weekly service windows by neighborhood instead of open-ended booking times.",
+            "[evidence] Create a short home-access checklist covering pets, stairs, clutter, and customer presence."
+          ],
+          "everySuggestionCites": true,
+          "concreteTest": false,
+          "checkFirst": 3,
+          "unmatchedNumbers": [],
+          "droppedSuggestions": 0,
+          "overclaims": null,
+          "simulatedCaveat": true,
+          "contextChars": 8141,
+          "summary": "“Keep going”: test the offer as it is, but do not build yet or change the idea yet. The run says 19% of simulated customers still using it on day 30, likely between 18.4% and 22.2%. The biggest help is how much worse today’s option is; the biggest blocker is the effort of getting started. The run found no market evidence.",
+          "take": "“Keep going” means test the offer as it is; it does not mean build the robots now. The simulated result is a bar to beat, not a forecast, and it does not show whether the service can work safely or affordably in real homes. Whether people will pay $300/month for a service you can reliably deliver is the deciding question.",
+          "blindSpots": [
+            "[legal] Check which California and San Francisco rules apply to sending self-driving vans and robots onto public roads or sidewalks.",
+            "[legal] Check what licences or permits may be needed for the small repair jobs in the offer.",
+            "[safety] Check insurance, safe entry procedures, and responsibility for damage or injury inside customers’ homes."
+          ]
+        },
+        "ai": {
+          "namesAction": true,
+          "suggestions": [
+            "[fix] Offer a small, clearly listed set of robot-suitable chores, with a human fallback for tasks robots cannot finish.",
+            "[fix] Add a household control page for service access, robot arrival windows, and stopping a visit.",
+            "[fix] Let subscribers choose a recurring weekly time and pause or reschedule visits from the booking portal."
+          ],
+          "everySuggestionCites": true,
+          "concreteTest": false,
+          "checkFirst": 3,
+          "unmatchedNumbers": [],
+          "droppedSuggestions": 0,
+          "overclaims": null,
+          "simulatedCaveat": true,
+          "contextChars": 9187,
+          "summary": "“Keep going” means test the offer as it is, without building yet or changing the idea yet. The simulation shows 20% of simulated customers still using it on day 30, likely between 18% and 21.6%. The biggest help is that today’s cleaning and handyman options may feel worse; the biggest blocker is the effort of getting started. The AI review moved the day-30 result from 19% to 20%; it found no market evidence.",
+          "take": "“Keep going” means test the offer as it is, but do not build yet. This is a simulation, not a forecast, and it does not show that real households will pay or that the service can work safely and affordably. The key question is whether households will pay $300/month for a service they trust to do the promised chores.",
+          "blindSpots": [
+            "[legal] Check California requirements for operating self-driving vans on public roads.",
+            "[safety] Check how you would handle damage, injuries, and failed or unsafe robot work inside a home.",
+            "[other] Check whether $300/month can cover the vans, depot, robots, repairs, and any human help.",
+            "[other] Check whether apartment buildings will allow the van, robots, and service team to reach residents’ homes."
+          ]
+        },
+        "customer_data": {
+          "namesAction": true,
+          "suggestions": [
+            "[fix] Offer a customer-chosen, single-room clean with a clear stop control and no saved images.",
+            "[price] Replace the all-in-one subscription pitch with a one-visit option for one chore.",
+            "[fix] Show a simple arrival plan for apartment buildings, including where the van stops and how robots reach the unit."
+          ],
+          "everySuggestionCites": true,
+          "concreteTest": false,
+          "checkFirst": 3,
+          "unmatchedNumbers": [],
+          "droppedSuggestions": 0,
+          "overclaims": null,
+          "simulatedCaveat": true,
+          "contextChars": 8104,
+          "summary": "“Fix first” means make it easier to get started before building more. The run shows 16% of simulated customers still using it on day 30, likely between 14.8% and 17.6%. The biggest help is that the offer may be better than today's options; the biggest blocker is the effort of getting started. Market evidence found nothing, so this is a simulation result, not proof of real demand.",
+          "take": "“Fix first” means simplify getting started before building more; the run shows about 16 in 100 simulated customers still using it on day 30. It cannot show real demand or whether robots can operate safely and legally in San Francisco. The key question is whether households will trust a robot inside their home for a specific chore.",
+          "blindSpots": [
+            "[legal] Check whether California or San Francisco approvals are needed for self-driving vans and robots operating on public streets.",
+            "[safety] Check what safety measures and insurance would be needed for robots entering homes and doing cleaning, laundry, or small fixes.",
+            "[other] Check what privacy obligations apply if robots collect video, audio, or other information inside customers' homes."
+          ]
+        }
+      },
+      "plans": {
+        "rule": {
+          "headline": "Don’t build more and don’t change the idea yet. First find out whether people will pay $300/month.",
+          "goAt": 6,
+          "stopBelow": 3,
+          "marksValid": true,
+          "namesWho": true,
+          "hasBlockerFix": true,
+          "priceNote": null
+        },
+        "ai": {
+          "headline": "Don’t build more and don’t change the idea yet. First find out whether people will pay $300/month.",
+          "goAt": 6,
+          "stopBelow": 3,
+          "marksValid": true,
+          "namesWho": true,
+          "hasBlockerFix": true,
+          "priceNote": null
+        },
+        "customer_data": {
+          "headline": "Don’t build more yet. Fix how hard it is to get started first, then test it with 40 people.",
+          "goAt": 9,
+          "stopBelow": 6,
+          "marksValid": true,
+          "namesWho": true,
+          "hasBlockerFix": true,
+          "priceNote": null
+        }
+      }
+    },
+    {
+      "idea": "b2b-saas",
+      "modes": {
+        "rule": {
+          "p10": 0.274,
+          "p50": 0.29,
+          "p90": 0.33399999999999996,
+          "start": 0,
+          "action": "PROTOTYPE",
+          "topBlocker": "Onboarding Friction"
+        },
+        "ai": {
+          "p10": 0.29000000000000004,
+          "p50": 0.37,
+          "p90": 0.428,
+          "start": 0,
+          "action": "PROTOTYPE",
+          "topBlocker": "Onboarding Friction"
+        },
+        "customer_data": {
+          "p10": 0.154,
+          "p50": 0.25,
+          "p90": 0.268,
+          "start": 0.1,
+          "action": "PROTOTYPE",
+          "topBlocker": "Onboarding Friction"
+        }
+      },
+      "aiRepeats": [
+        {
+          "rep": 1,
+          "p50": 0.37,
+          "action": "PROTOTYPE",
+          "aiAddsPts": 8.000000000000002,
+          "changed": 8,
+          "calls": 4,
+          "rationale": {
+            "Core Urban": "Raised try and adopt: Xero/QuickBooks integration and escalating reminders directly replace owners’ manual emails, calls and spreadsheet tracking. No separate evidence supports paying.",
+            "Power User": "Raised adopt and pay slightly: LedgerLoop directly replaces owners’ manual reminder calls/emails and spreadsheet tracking with automated reminders and an invoice dashboard.",
+            "Budget": "Raised adopt slightly: LedgerLoop replaces owners’ manual reminder emails, phone calls and spreadsheet tracking with automated reminders and an overdue-invoice dashboard.",
+            "Late Majority": "Raised try, adopt and pay: Xero/QuickBooks-linked escalating reminders and an owed-invoice dashboard directly replace owners’ manual follow-up emails, calls and spreadsheet tracking."
+          }
+        },
+        {
+          "rep": 2,
+          "p50": 0.38,
+          "action": "PROTOTYPE",
+          "aiAddsPts": 9.000000000000002,
+          "changed": 8,
+          "calls": 4,
+          "rationale": {
+            "Core Urban": "Raised adopt: connecting to accounting software and automating escalating reminders directly replaces owners’ manual emails, calls, and spreadsheet tracking.",
+            "Power User": "Raised adopt and pay slightly: LedgerLoop directly replaces owners’ manual reminder emails, calls, and spreadsheet tracking with accounting integrations and automated escalating reminders.",
+            "Budget": "Raised try, adopt, and pay slightly: LedgerLoop automates the owners’ specific manual reminder-and-spreadsheet workflow, giving these agencies a concrete reason to try it and pay for it.",
+            "Late Majority": "Raised adopt and pay modestly: LedgerLoop replaces owners’ manual reminder emails, calls, and spreadsheet tracking with accounting integrations and automated reminders, a concrete alternative to their stated workaround."
+          }
+        },
+        {
+          "rep": 3,
+          "p50": 0.39,
+          "action": "PROTOTYPE",
+          "aiAddsPts": 10.000000000000004,
+          "changed": 8,
+          "calls": 4,
+          "rationale": {
+            "Core Urban": "Raised try and adopt: LedgerLoop directly replaces owners’ manual reminder emails, calls and spreadsheet tracking. No additional evidence supports paying or changing other transitions.",
+            "Power User": "Raised try and adopt: the defined agency owners currently chase invoices through manual emails, calls, and spreadsheets, which LedgerLoop directly automates. No separate willingness-to-pay evidence beyond the counted price.",
+            "Budget": "Raised try and adopt: the offer directly replaces agency owners’ manual reminder emails, calls, and spreadsheet tracking, with Xero/QuickBooks integration. No separate payment adjustment.",
+            "Late Majority": "Raised adopt and pay: LedgerLoop replaces owners’ manual reminder emails, calls, and spreadsheet tracking with connected, escalating reminders and an invoice dashboard."
+          }
+        }
+      ],
+      "audits": {
+        "rule": {
+          "namesAction": true,
+          "suggestions": [
+            "[fix] Add a preview and approval step before each reminder is sent.",
+            "[fix] Create a reminder schedule with editable tone and pause controls for individual clients."
+          ],
+          "everySuggestionCites": true,
+          "concreteTest": false,
+          "checkFirst": 3,
+          "unmatchedNumbers": [],
+          "droppedSuggestions": 0,
+          "overclaims": null,
+          "simulatedCaveat": true,
+          "contextChars": 8048,
+          "summary": "“Build small” means build the smallest version that works, charge for it, and test it with real people. The run has 29% of simulated customers still using it on day 30, likely between 27.4% and 33.4%. The biggest help is that today's manual reminder process is worse; the biggest blocker is the effort of getting started. The run found no market evidence.",
+          "take": "“Build small” asks you to make a minimal paid version and test it with real people; the run suggests about 29 in 100 simulated customers still using it on day 30, likely about 27 to 33 in 100. Those simulated results are a bar to beat, not a forecast, and do not show real demand. The deciding question is whether agency owners will trust the service with invoice details and pay £39/month for it.",
+          "blindSpots": [
+            "[legal] Check whether your handling of client and invoice details meets UK data protection requirements, including UK GDPR.",
+            "[platform] Check the current Xero and QuickBooks rules for connected apps and automated email features."
+          ]
+        },
+        "ai": {
+          "namesAction": true,
+          "suggestions": [
+            "[fix] Add a customer approval step before the first reminder is sent.",
+            "[fix] Offer three editable reminder tones, with a preview of each escalation.",
+            "[fix] Create a one-page setup guide for connecting an accounting account and selecting invoices to follow up."
+          ],
+          "everySuggestionCites": true,
+          "concreteTest": false,
+          "checkFirst": 3,
+          "unmatchedNumbers": [],
+          "droppedSuggestions": 0,
+          "overclaims": null,
+          "simulatedCaveat": true,
+          "contextChars": 8961,
+          "summary": "“Build small” means build the smallest version that works, charge for it, and test it with real people. The run estimates that 37% of simulated customers still using it on day 30, likely between 29% and 42.8%. The biggest help is how much worse today's option is; the biggest blocker is how hard it is to get started. The AI review moved the estimate from 29% to 37%; no market evidence was found.",
+          "take": "“Build small” asks you to make the smallest working version, charge for it, and test with real people. This result is a bar to beat, not a forecast, and it does not show whether real agency owners will trust an accounting connection. The deciding question is whether owners will pay for reminders they trust enough to send to their clients.",
+          "blindSpots": [
+            "[legal] Check how UK data protection rules apply to handling invoice and contact details.",
+            "[other] Check the Xero and QuickBooks integration terms and access requirements before choosing how to connect."
+          ]
+        },
+        "customer_data": {
+          "namesAction": true,
+          "suggestions": [
+            "[fix] Add a review screen where owners can preview and approve each escalation before it reaches a client.",
+            "[evidence] Create a sample agency invoice dashboard with fictional invoices and reminder history.",
+            "[fix] Offer a setting for each agency to choose its own reminder tone and escalation timing."
+          ],
+          "everySuggestionCites": true,
+          "concreteTest": false,
+          "checkFirst": 3,
+          "unmatchedNumbers": [],
+          "droppedSuggestions": 0,
+          "overclaims": null,
+          "simulatedCaveat": true,
+          "contextChars": 8072,
+          "summary": "“Build small” asks you to make the smallest working version, charge for it, and test it with real people. The run says 25% of simulated customers still using it on day 30, likely between 15.4% and 26.8%; the biggest help is Core Value, and the biggest blocker is Onboarding Friction. The run found no market evidence, so these simulated results are a bar to beat, not a forecast.",
+          "take": "“Build small” means build the smallest working version, charge for it, and test it with real people. The result does not show real demand or prove that the product can safely connect to accounting data. Whether agency owners will trust it with client information and pay £39/month is the key question to answer.",
+          "blindSpots": [
+            "[legal] Check how UK GDPR and the Data Protection Act 2018 apply to handling client and invoice data.",
+            "[platform] Check Xero and QuickBooks integration, API, and app listing rules."
+          ]
+        }
+      },
+      "plans": {
+        "rule": {
+          "headline": "Build the smallest version that works, and check whether people will pay £39/month with 40 real people.",
+          "goAt": 6,
+          "stopBelow": 4,
+          "marksValid": true,
+          "namesWho": true,
+          "hasBlockerFix": true,
+          "priceNote": null
+        },
+        "ai": {
+          "headline": "Build the smallest version that works, and check whether people will pay £39/month with 40 real people.",
+          "goAt": 8,
+          "stopBelow": 6,
+          "marksValid": true,
+          "namesWho": true,
+          "hasBlockerFix": true,
+          "priceNote": null
+        },
+        "customer_data": {
+          "headline": "Build the smallest version that works, and check whether people will pay £39/month with 40 real people.",
+          "goAt": 10,
+          "stopBelow": 6,
+          "marksValid": true,
+          "namesWho": true,
+          "hasBlockerFix": true,
+          "priceNote": null
+        }
+      }
+    },
+    {
+      "idea": "cheap-consumer",
+      "modes": {
+        "rule": {
+          "p10": 0.388,
+          "p50": 0.44,
+          "p90": 0.586,
+          "start": 0,
+          "action": "TEST FIRST",
+          "topBlocker": "Onboarding Friction"
+        },
+        "ai": {
+          "p10": 0.386,
+          "p50": 0.43,
+          "p90": 0.49,
+          "start": 0,
+          "action": "PROTOTYPE",
+          "topBlocker": "Onboarding Friction"
+        },
+        "customer_data": {
+          "p10": 0.202,
+          "p50": 0.22,
+          "p90": 0.27799999999999997,
+          "start": 0.14,
+          "action": "HOLD",
+          "topBlocker": "Onboarding Friction"
+        }
+      },
+      "aiRepeats": [
+        {
+          "rep": 1,
+          "p50": 0.43,
+          "action": "PROTOTYPE",
+          "aiAddsPts": -1.0000000000000009,
+          "changed": 8,
+          "calls": 4,
+          "rationale": {
+            "Core Urban": "Lowered adopt and pay: free flashcard apps, YouTube, and study chats are existing alternatives, which may be good enough for students preparing for exams.",
+            "Power User": "Lowered try and adopt because free flashcard apps, YouTube, and study chats are existing alternatives. Lowered pay because the brief gives no specific reason students would pay for the paid tier.",
+            "Budget": "Lowered pay: the listed alternatives are free, and the brief gives no specific reason students would pay for StudyStreak.",
+            "Late Majority": "Lowered try because free flashcard apps, YouTube, and study chats are existing alternatives. Lowered pay because the brief gives no concrete reason students would pay over those free options."
+          }
+        },
+        {
+          "rep": 2,
+          "p50": 0.39,
+          "action": "PROTOTYPE",
+          "aiAddsPts": -4.999999999999999,
+          "changed": 6,
+          "calls": 4,
+          "rationale": {
+            "Core Urban": "No transitions changed: the brief gives no concrete evidence beyond the counted baseline that warrants an adjustment.",
+            "Power User": "Lowered adopt and pay because students already have free flashcard apps, YouTube and study chats, which may be good enough despite StudyStreak’s bundled features.",
+            "Budget": "Lowered adopt and pay: free flashcard apps, YouTube and study chats are existing alternatives, and the brief gives no specific reason students would pay for the app.",
+            "Late Majority": "Lowered try and pay because free flashcard apps, YouTube, and study chats are existing alternatives, making it harder to justify trying or paying for another study app."
+          }
+        },
+        {
+          "rep": 3,
+          "p50": 0.48,
+          "action": "TEST FIRST",
+          "aiAddsPts": 3.9999999999999982,
+          "changed": 5,
+          "calls": 4,
+          "rationale": {
+            "Core Urban": "Lowered pay: free flashcard apps, YouTube, and study group chats are existing alternatives, making payment for the app less compelling.",
+            "Power User": "Lowered pay: free flashcard apps, YouTube, and study-group chats are existing alternatives, with no specific reason given that students would pay for StudyStreak.",
+            "Budget": "Lowered try and pay: free flashcard apps, YouTube and study group chats are existing alternatives, and the brief gives no specific reason users would pay for this app.",
+            "Late Majority": "Lowered pay because free flashcard apps, YouTube, and study-group chats are existing alternatives, weakening the case for a paid plan."
+          }
+        }
+      ],
+      "audits": {
+        "rule": {
+          "namesAction": true,
+          "suggestions": [
+            "[fix] Add a short exam countdown that schedules a daily quiz from the student’s chosen notes.",
+            "[fix] Offer a sample quiz from a Malaysian university-style lecture note before asking students to upload their own.",
+            "[fix] Let students invite one study partner to answer the same short quiz and compare completion."
+          ],
+          "everySuggestionCites": true,
+          "concreteTest": false,
+          "checkFirst": 3,
+          "unmatchedNumbers": [],
+          "droppedSuggestions": 0,
+          "overclaims": null,
+          "simulatedCaveat": true,
+          "contextChars": 7893,
+          "summary": "“Unclear” means test with real people before building anything. Simulated customers still using it on day 30 are 44%, likely between 38.8% and 58.6%; the biggest help is how much worse today’s option is, and the biggest blocker is how hard it is to get started. Market evidence found nothing. The results are simulated, not a forecast.",
+          "take": "“Unclear” asks you to test with real people before building; 44% simulated customers still using it on day 30 is a bar to beat, not a forecast. The simulation does not show real student demand or whether its rules match how students study. Whether students return to quizzes made from their own notes is the key thing to learn.",
+          "blindSpots": [
+            "[legal] Check Malaysia’s Personal Data Protection Act requirements if the app collects or stores students’ names, notes, or study activity.",
+            "[platform] Check the app store rules that would apply to uploaded notes and quiz content before relying on those features.",
+            "[advertising] Check whether the ad channels you plan to use allow the intended targeting and claims."
+          ]
+        },
+        "ai": {
+          "namesAction": true,
+          "suggestions": [
+            "[fix] Add a short exam-mode quiz that turns pasted notes into five practice questions, separate from the daily streak.",
+            "[fix] Offer a small-group study challenge where friends compare quiz completion, not scores or uploaded notes."
+          ],
+          "everySuggestionCites": true,
+          "concreteTest": false,
+          "checkFirst": 3,
+          "unmatchedNumbers": [],
+          "droppedSuggestions": 0,
+          "overclaims": null,
+          "simulatedCaveat": true,
+          "contextChars": 8805,
+          "summary": "“Build small” asks you to make the smallest working version, charge for it, and test it with real people. The run says 43% of simulated customers still using it on day 30, likely between 38.6% and 49%. The biggest help was how much worse today’s options are; the biggest blocker was the effort of getting started. The AI review changed the day-30 result from 44% to 43%, mainly because free alternatives may be good enough and the reason to pay is unclear; it found no market evidence.",
+          "take": "“Build small” means make the smallest working version, charge for it, and test it with real people; the run says about 43 in 100 simulated customers still using it on day 30, likely about 39 to 49 in 100. That is a bar to beat, not a forecast, and it does not show real demand or whether students will pay. The key question is whether the quiz and friend streak offer a clear reason to leave free study tools and pay.",
+          "blindSpots": [
+            "[legal] Check whether Malaysia’s Personal Data Protection Act applies to how the app collects or handles student information.",
+            "[other] Check that students have permission to upload and use the notes they turn into quizzes.",
+            "[platform] Check the current app store rules for subscriptions and in-app payments before choosing how to sell the paid plan.",
+            "[advertising] Check whether the ad platform you plan to use allows your student targeting and ad wording."
+          ]
+        },
+        "customer_data": {
+          "namesAction": true,
+          "suggestions": [
+            "[fix] Offer a seven-day exam countdown with one short quiz scheduled each day.",
+            "[fix] Add a private, invite-only streak group for a student’s existing study friends.",
+            "[evidence] Show a sample quiz in Malay and English using fictional lecture notes."
+          ],
+          "everySuggestionCites": true,
+          "concreteTest": false,
+          "checkFirst": 3,
+          "unmatchedNumbers": [],
+          "droppedSuggestions": 0,
+          "overclaims": null,
+          "simulatedCaveat": true,
+          "contextChars": 7927,
+          "summary": "“Fix first” asks you not to build more yet, but to make getting started easier before testing the offer. The run has 22% of simulated customers still using it on day 30, likely between 20.2% and 27.8%; the biggest help is Core Value and Habit Formation, tied, and the biggest blocker is Onboarding Friction, or how hard it is to get started. It found no market evidence, so these results are not evidence of real demand.",
+          "take": "“Fix first” means simplify getting started before building more; the run shows about 22 in 100 simulated customers still using it on day 30, not a forecast of real use. It cannot show whether Malaysian students will return during exam preparation or whether handling their notes is acceptable. The deciding question is whether students keep using the quizzes once starting is easy.",
+          "blindSpots": [
+            "[legal] Check how Malaysia’s Personal Data Protection Act applies to collecting, storing, and using students’ notes and account details.",
+            "[legal] Check whether students have permission to upload and use their notes, especially when notes include material created by lecturers or other people.",
+            "[platform] Check the app store rules that would apply to user-uploaded content, privacy disclosures, and paid subscriptions."
+          ]
+        }
+      },
+      "plans": {
+        "rule": {
+          "headline": "The simulation can’t call this one. Test it with 40 real people before building anything.",
+          "goAt": 8,
+          "stopBelow": 4,
+          "marksValid": true,
+          "namesWho": true,
+          "hasBlockerFix": true,
+          "priceNote": "Your price works out well below a typical consumer price each month. You may be leaving money on the table. Run “Check 7 prices”."
+        },
+        "ai": {
+          "headline": "Build the smallest version that works, and check whether people will pay free tier, paid plan 4.9 MYR/month with 40 real people.",
+          "goAt": 8,
+          "stopBelow": 4,
+          "marksValid": true,
+          "namesWho": true,
+          "hasBlockerFix": true,
+          "priceNote": "Your price works out well below a typical consumer price each month. You may be leaving money on the table. Run “Check 7 prices”."
+        },
+        "customer_data": {
+          "headline": "Don’t build more yet. Fix how hard it is to get started first, then test it with 40 people.",
+          "goAt": 12,
+          "stopBelow": 9,
+          "marksValid": true,
+          "namesWho": true,
+          "hasBlockerFix": true,
+          "priceNote": "Your price works out well below a typical consumer price each month. You may be leaving money on the table. Run “Check 7 prices”."
+        }
+      }
+    }
+  ]
+}

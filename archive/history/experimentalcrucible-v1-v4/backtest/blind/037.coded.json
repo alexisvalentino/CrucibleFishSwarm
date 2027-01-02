@@ -1,0 +1,33 @@
+{
+    "n":  37,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "daily",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "community",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Students.",
+                "pricePerMonth":  "Free.",
+                "free":  "Free.",
+                "frequency":  "Social is daily.",
+                "pain":  "Entertainment with free options.",
+                "switching":  "No account needed.",
+                "channel":  "Grows campus by campus via student sharing.",
+                "trustKinds":  "Anonymous; no sensitive data.",
+                "competition":  "Forums, confession pages and group chats.",
+                "regulation":  "No licence.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

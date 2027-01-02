@@ -1,0 +1,16 @@
+{
+  "n": 122,
+  "market": "United Kingdom",
+  "launchYear": "2014",
+  "idea": "UK all-you-can-read digital magazine subscription app",
+  "targetUsers": "UK adults who buy or browse several consumer magazines.",
+  "coreOffer": "A tablet and phone app giving unlimited access to the current and back issues of many magazines for one monthly fee.",
+  "currentWorkaround": "Buying single print copies at newsagents, holding separate print or digital subscriptions per title.",
+  "facts": [
+    "Price is GBP 9.99 per month for unlimited reading.",
+    "More than 120 magazine titles from UK publishers are signed for launch.",
+    "Publishers are paid from the subscription pool according to reading.",
+    "The same service already runs in its Swedish home market.",
+    "Pitched as a music-streaming-style model applied to magazines."
+  ]
+}

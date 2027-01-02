@@ -1,0 +1,33 @@
+{
+    "n":  54,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "daily",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "paid",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Gamers play.",
+                "pricePerMonth":  "Free to download.",
+                "free":  "Optional purchases only.",
+                "frequency":  "Played daily.",
+                "pain":  "Entertainment with many free options.",
+                "switching":  "Download and play in minutes.",
+                "channel":  "App store featuring and paid user acquisition.",
+                "trustKinds":  "No listed trust kind.",
+                "competition":  "Many free-to-play games compete.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

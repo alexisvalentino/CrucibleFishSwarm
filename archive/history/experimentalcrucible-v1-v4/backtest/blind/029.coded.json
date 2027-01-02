@@ -1,0 +1,33 @@
+{
+    "n":  29,
+    "inputs":  {
+                   "buyer":  "smb",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Demand side is small businesses and individuals.",
+                "pricePerMonth":  "The USD 5 goes to freelancers; platform fee not stated.",
+                "free":  "Price passed to sellers is not a fee; no fee stated.",
+                "frequency":  "Marketplace buying is monthly.",
+                "pain":  "Bidding sites and agencies work; medium.",
+                "switching":  "Order a gig with nothing to move.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Ordinary checkout.",
+                "competition":  "Established bidding freelance sites do the same job.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

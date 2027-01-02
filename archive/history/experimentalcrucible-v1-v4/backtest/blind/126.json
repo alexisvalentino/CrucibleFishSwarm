@@ -1,0 +1,12 @@
+{
+  "n": 126,
+  "market": "Southeast Asia",
+  "launchYear": "2015",
+  "idea": "Southeast Asia Mobile Marketplace",
+  "targetUsers": "Mobile shoppers and small independent sellers in Southeast Asia.",
+  "coreOffer": "A mobile-first marketplace where consumers browse, chat with sellers, and buy products across Southeast Asian markets.",
+  "currentWorkaround": "General classifieds websites, social media groups, and other online marketplaces.",
+  "facts": [
+    "Price at launch: Free to download; item prices vary by seller and launch fees are unknown, so coded 0."
+  ]
+}

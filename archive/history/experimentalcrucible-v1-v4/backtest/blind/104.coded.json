@@ -1,0 +1,33 @@
+{
+    "n":  104,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "money"
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Individual coin holders deposit.",
+                "pricePerMonth":  "No user fee documented.",
+                "free":  "Earns on the lending spread, no user fee.",
+                "frequency":  "Investing or earning interest is coded monthly.",
+                "pain":  "Idle coins earn nothing but this is not a recurring loss.",
+                "switching":  "Users must move coins onto the platform.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Holds and lends out user deposits.",
+                "competition":  "Only overseas lending platforms are named as alternatives.",
+                "regulation":  "Not stated as licensed; lending deposits needs rules compliance.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Spread mentioned but no margin stated."
+            }
+}

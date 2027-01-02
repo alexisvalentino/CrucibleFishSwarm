@@ -1,0 +1,41 @@
+{
+  "ranAt": "2026-12-08T07:32:04.162Z",
+  "rows": 300,
+  "cleaned": {
+    "duplicateEvents": 23,
+    "testAccounts": 4,
+    "futureEvents": 149,
+    "usageWithoutEmail": 23,
+    "refunds": 0
+  },
+  "results": [
+    {
+      "name": "Enter HomeSwarm with its market inputs",
+      "ok": true
+    },
+    {
+      "name": "Baseline shows the engine result",
+      "ok": true,
+      "note": "19.0%, WAIT BEFORE PIVOT"
+    },
+    {
+      "name": "AI-Assisted shows its baseline and the AI effect",
+      "ok": true,
+      "note": "20.0%, WAIT BEFORE PIVOT, baseline 19.0%, AI +1.0 pts"
+    },
+    {
+      "name": "Customer Data upload from Stripe and usage logs: PII removed, counts shown",
+      "ok": true,
+      "note": "Customer data 3-way joint counts · PII stripped (n≥5) homeswarm-stripe-export.csv · 300 rows → 7 cells · 24 rows in small groups rolled into Other Removed before simulation: email, notes, plan status*"
+    },
+    {
+      "name": "Customer Data shows the engine result",
+      "ok": true,
+      "note": "16.0%, HOLD"
+    },
+    {
+      "name": "No browser console errors",
+      "ok": true
+    }
+  ]
+}

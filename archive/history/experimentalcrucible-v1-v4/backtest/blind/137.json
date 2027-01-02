@@ -1,0 +1,12 @@
+{
+  "n": 137,
+  "market": "Malaysia",
+  "launchYear": "2018",
+  "idea": "Malaysia Consumer E-Wallet",
+  "targetUsers": "Young Malaysian consumers who want to pay digitally at participating merchants.",
+  "coreOffer": "A mobile wallet that lets consumers store value and make digital payments in a network of partner merchants.",
+  "currentWorkaround": "Cash, bank cards, and other mobile wallets.",
+  "facts": [
+    "Price at launch: No consumer subscription; transaction fees unknown and the sign-up credit is not a price, so coded 0."
+  ]
+}

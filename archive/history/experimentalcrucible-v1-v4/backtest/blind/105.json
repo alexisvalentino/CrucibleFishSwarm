@@ -1,0 +1,15 @@
+{
+  "n": 105,
+  "market": "Global",
+  "launchYear": "2015",
+  "idea": "Online multiplayer virtual world for indoor bike training",
+  "targetUsers": "Road cyclists and triathletes who train indoors on a bike trainer.",
+  "coreOffer": "Software that connects to the rider's indoor trainer and puts them in a 3D virtual world where they ride, train and race with other riders live.",
+  "currentWorkaround": "Riding a turbo trainer alone while watching TV or training videos.",
+  "facts": [
+    "Price is USD 10 per month.",
+    "Riders need their own bike and an indoor trainer, ideally one that sends power data.",
+    "An invite-only beta from September 2014 drew more than 13,000 applications for 1,000 places.",
+    "The beta was launched at cycling clothing clubhouses in London, New York and San Francisco."
+  ]
+}

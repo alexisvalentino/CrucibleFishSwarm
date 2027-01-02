@@ -1,0 +1,33 @@
+{
+    "n":  116,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "rarely",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "paid",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "thin"
+               },
+    "why":  {
+                "buyer":  "Individual shoppers buy shoes.",
+                "pricePerMonth":  "Revenue is retail margin; no fee to the customer.",
+                "free":  "Delivery and returns are free and no fee is charged.",
+                "frequency":  "Shoes bought several times a year, coded rarely.",
+                "pain":  "High-street shops and catalogues work.",
+                "switching":  "Order online with nothing to move.",
+                "channel":  "Plans heavy TV and online advertising.",
+                "trustKinds":  "None of the trust kinds apply.",
+                "competition":  "Large established mail-order catalogue retailers already sell shoes remotely.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Free delivery is the offer but the brief does not say pricing below cost.",
+                "unitEconomics":  "Free returns add large logistics cost per order with no fee to cover it."
+            }
+}

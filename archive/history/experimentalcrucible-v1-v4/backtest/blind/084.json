@@ -1,0 +1,16 @@
+{
+  "n": 84,
+  "market": "United States",
+  "launchYear": "2013",
+  "idea": "Private Cloud Controller Appliance",
+  "targetUsers": "Enterprise IT departments that want cloud-style infrastructure in their own data centres.",
+  "coreOffer": "A hardware controller plus software that turns racks of commodity servers into a private cloud based on OpenStack.",
+  "currentWorkaround": "Build OpenStack in-house, license virtualization software, or rent public cloud.",
+  "facts": [
+    "Sold to enterprises as a hardware appliance bundled with its software.",
+    "Enterprise IT budgets pay.",
+    "Competitors at launch include VMware, public cloud providers and other OpenStack distributions.",
+    "Raised USD 25 million in a Series B round in 2012 before launch.",
+    "Team includes engineers who wrote parts of OpenStack."
+  ]
+}

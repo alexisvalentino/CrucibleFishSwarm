@@ -1,0 +1,15 @@
+{
+  "n": 10,
+  "market": "United Kingdom and international",
+  "launchYear": "2014",
+  "idea": "Palm-sized phone-controlled drone with an HD camera for aerial selfies",
+  "targetUsers": "Consumers who want aerial photos and video of themselves without buying or learning to fly a large drone.",
+  "coreOffer": "A small quadcopter with a high-definition camera, controlled from a smartphone, that can hover and take aerial photos and video.",
+  "currentWorkaround": "Selfie sticks, action cameras, or larger and more expensive consumer drones.",
+  "facts": [
+    "Sold as pre-orders through a crowdfunding campaign with a goal of GBP 125,000.",
+    "One-time device purchase paid by the consumer.",
+    "Built by a small UK engineering firm making its first consumer product.",
+    "Competes with larger consumer camera drones and toy drones."
+  ]
+}

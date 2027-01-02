@@ -1,0 +1,100 @@
+{
+  "outcomes": [
+    {
+      "caseId": "commerce_clothing_resale_site_lt",
+      "direction": "positive",
+      "summary": "The Lithuanian site grew into Vinted, described as the leading second-hand fashion marketplace in Europe.",
+      "source": {
+        "title": "Vinted - Wikipedia",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Vinted"
+      },
+      "brand": "Vinted",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "commerce_flea_market_app_jp",
+      "direction": "positive",
+      "summary": "The marketplace app launched in Japan in July 2013 and grew to become Japan's largest community-powered marketplace, used by 94% of Japanese users of such apps.",
+      "source": {
+        "title": "Mercari - Wikipedia",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Mercari"
+      },
+      "brand": "Mercari",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "commerce_online_beauty_retailer_in",
+      "direction": "positive",
+      "summary": "The online beauty retailer founded in 2012 went public in a 2021 IPO and is listed on India's NSE and BSE.",
+      "source": {
+        "title": "Nykaa - Wikipedia",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Nykaa"
+      },
+      "brand": "Nykaa",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "commerce_flash_sale_kids_us",
+      "direction": "positive",
+      "summary": "The flash-sale site for mothers went public in 2013 and was acquired by Liberty Interactive (QVC) for USD 2.4 billion in 2015.",
+      "source": {
+        "title": "Zulily - Wikipedia",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Zulily"
+      },
+      "brand": "Zulily",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "commerce_mobile_strategy_game_fi",
+      "direction": "positive",
+      "summary": "Supercell's game, released on iOS on 2 August 2012, became a commercial success and the foundation of the company's live-service mobile games.",
+      "source": {
+        "title": "Clash of Clans - Wikipedia",
+        "publishedAt": "2026-11-27",
+        "url": "https://en.wikipedia.org/wiki/Clash_of_Clans"
+      },
+      "brand": "Clash of Clans",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "commerce_mobile_messenger_kr",
+      "direction": "positive",
+      "summary": "Since its March 2010 debut the messenger has captured around 90 percent of the South Korean market and grown into a super-app.",
+      "source": {
+        "title": "KakaoTalk - Wikipedia",
+        "publishedAt": "2026-12-10",
+        "url": "https://en.wikipedia.org/wiki/KakaoTalk"
+      },
+      "brand": "KakaoTalk",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "commerce_gamer_voice_chat_us",
+      "direction": "positive",
+      "summary": "The chat platform released on 13 May 2015 had 200 million monthly active users as of 2025.",
+      "source": {
+        "title": "Discord - Wikipedia",
+        "publishedAt": "2026-12-08",
+        "url": "https://en.wikipedia.org/wiki/Discord"
+      },
+      "brand": "Discord",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "commerce_connected_juicer_us",
+      "direction": "negative",
+      "summary": "After launching its press in March 2016 and cutting the price because of slow sales, the company ceased operations in 2017.",
+      "source": {
+        "title": "Juicero - Wikipedia",
+        "publishedAt": "2026-12-09",
+        "url": "https://en.wikipedia.org/wiki/Juicero"
+      },
+      "brand": "Juicero",
+      "addedIn": "batch-3"
+    }
+  ]
+}

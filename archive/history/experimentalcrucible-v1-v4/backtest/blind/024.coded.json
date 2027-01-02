@@ -1,0 +1,33 @@
+{
+    "n":  24,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "daily",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "money"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "some",
+                   "subsidy":  true,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Social app users.",
+                "pricePerMonth":  "Free to use.",
+                "free":  "No fee.",
+                "frequency":  "Social is daily.",
+                "pain":  "Entertainment with good free options.",
+                "switching":  "Install and post with nothing to move.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Holds spendable credits users send each other.",
+                "competition":  "Facebook, Instagram, Twitter, TikTok dominate.",
+                "regulation":  "Stored-value credits need rules compliance.",
+                "subsidy":  "Pays users credits for activity with no stated revenue.",
+                "unitEconomics":  "Not stated."
+            }
+}

@@ -1,0 +1,16 @@
+{
+  "n": 136,
+  "market": "Global, from Canada",
+  "launchYear": "2009",
+  "idea": "Calendar-sharing meeting scheduler that works across companies",
+  "targetUsers": "Professionals, assistants and managers who schedule many meetings with people at other organisations.",
+  "coreOffer": "A service that connects to the user's calendar and shows a shareable page of their free time, so invitees inside or outside the company can pick a slot that fits everyone.",
+  "currentWorkaround": "Back-and-forth emails, phone calls, or group polling sites where organisers list candidate times.",
+  "facts": [
+    "Based in Montreal; raised CAD 1.5 million from two Canadian venture investors in 2007.",
+    "Started as a plug-in for a widely used desktop email and calendar client and syncs with popular web calendars.",
+    "Free to use, with no paid tier yet.",
+    "Invitees do not need to install anything; they use a web page that shows the organiser's availability.",
+    "Competes with another collaborative meeting scheduler and with group date-polling sites."
+  ]
+}

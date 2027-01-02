@@ -1,0 +1,33 @@
+{
+    "n":  129,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "rarely",
+                   "pain":  "medium",
+                   "switching":  "hard",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "health"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "heavy",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Individuals buy their own plans.",
+                "pricePerMonth":  "Monthly premiums are charged but the amount is not stated.",
+                "free":  "Members pay premiums.",
+                "frequency":  "Insurance is coded rarely.",
+                "pain":  "Not stated.",
+                "switching":  "Buying insurance means signing a contract.",
+                "channel":  "Not stated; the state exchange is not one of the channel values.",
+                "trustKinds":  "The offer is health insurance with doctor consultations.",
+                "competition":  "Large incumbent insurers and co-ops compete on the exchange.",
+                "regulation":  "Must be licensed and capitalised as a health insurer.",
+                "subsidy":  "Federal subsidies go to buyers; no below-cost pricing by the product is stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

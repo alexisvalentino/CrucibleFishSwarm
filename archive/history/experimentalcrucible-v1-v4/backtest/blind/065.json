@@ -1,0 +1,12 @@
+{
+  "n": 65,
+  "market": "Malaysia",
+  "launchYear": "2015",
+  "idea": "Malaysia Freemium Music Streaming App",
+  "targetUsers": "Malaysian smartphone users who listen to Malay, Chinese and international music, many of them already using the operator's chat app.",
+  "coreOffer": "A free, ad-supported music streaming app with local curators and separate Malay, Chinese and international sections, sharing to chat and social apps, and a premium tier with a wider catalogue, offline downloads, no ads and HD audio.",
+  "currentWorkaround": "Other streaming apps already in the market (Spotify, Deezer, a local pay-TV operator's music app), radio, YouTube, and pirated downloads.",
+  "facts": [
+    "Price at launch: Premium was RM14.90/month at launch; converted at the 2015 average of about MYR 3.91 per USD, giving about USD 3.81 (the base tier was free)."
+  ]
+}

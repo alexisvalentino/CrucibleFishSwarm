@@ -1,0 +1,33 @@
+{
+    "n":  75,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "community",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Buyers are the demand side.",
+                "pricePerMonth":  "Take rate not stated; buyer pays item and shipping only.",
+                "free":  "Buyer pays no fee to the product.",
+                "frequency":  "Brief says about monthly.",
+                "pain":  "Not stated.",
+                "switching":  "Install an app.",
+                "channel":  "Users sharing listings and virtual shopping parties.",
+                "trustKinds":  "Ordinary checkout is not money.",
+                "competition":  "A dominant auction marketplace already supports clothing resale.",
+                "regulation":  "None.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "A cut is planned but its size is not stated."
+            }
+}

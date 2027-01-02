@@ -1,0 +1,33 @@
+{
+    "n":  46,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Urban shoppers buy.",
+                "pricePerMonth":  "Shoppers pay only for goods, so 0.",
+                "free":  "Shoppers pay only for goods passed to merchants, which is not a fee.",
+                "frequency":  "Marketplace buying is monthly.",
+                "pain":  "Physical malls are a workable alternative, so medium.",
+                "switching":  "Browsing and buying needs nothing moved.",
+                "channel":  "Conglomerate backing is not a stated channel; not stated.",
+                "trustKinds":  "Ordinary checkout and delivery only.",
+                "competition":  "Alternatives are C2C forums and physical malls, not a dominant B2C mall.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

@@ -1,0 +1,33 @@
+{
+    "n":  61,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  43,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "hard",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Gamers are consumers paying themselves.",
+                "pricePerMonth":  "USD 129 bundle covers three months of the paid tier, about USD 43 a month.",
+                "free":  "Only a paid tier at launch.",
+                "frequency":  "Gaming is entertainment, coded like video at weekly.",
+                "pain":  "Entertainment with good alternatives in consoles and PCs.",
+                "switching":  "Needs a streaming stick (hardware), fast internet and rebuying games.",
+                "channel":  "Not stated.",
+                "trustKinds":  "No money, home, children, health or sensitive data in the core offer.",
+                "competition":  "Brief names other cloud gaming services from console and chip makers.",
+                "regulation":  "No licence or permits stated.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

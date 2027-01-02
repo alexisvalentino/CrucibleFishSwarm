@@ -1,0 +1,33 @@
+{
+    "n":  126,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Coded by the demand side: mobile shoppers.",
+                "pricePerMonth":  "Free to download; launch fees are unknown, so coded 0.",
+                "free":  "Shoppers pay no stated fee to the product.",
+                "frequency":  "Marketplace buying is monthly.",
+                "pain":  "Not stated.",
+                "switching":  "Downloading an app and browsing takes minutes.",
+                "channel":  "Not stated.",
+                "trustKinds":  "An ordinary checkout is not money.",
+                "competition":  "Classifieds, social groups and other marketplaces exist, but none is named as dominant.",
+                "regulation":  "No licence or permits are needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

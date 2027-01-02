@@ -1,0 +1,100 @@
+{
+  "outcomes": [
+    {
+      "caseId": "commerce_three_dollar_goods_us",
+      "direction": "negative",
+      "summary": "Brandless launched in July 2017 and confirmed on February 10, 2020 that it would cease operations; its assets were later bought by other investors.",
+      "source": {
+        "title": "Brandless - Wikipedia (citing CNBC, 10 February 2020)",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Brandless"
+      },
+      "brand": "Brandless",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "commerce_anonymous_friends_app_us",
+      "direction": "negative",
+      "summary": "Secret was released in January 2014 and its founder announced the shutdown of the app and the company on April 29, 2015.",
+      "source": {
+        "title": "Secret (app) - Wikipedia",
+        "publishedAt": "2026-12-13",
+        "url": "https://en.wikipedia.org/wiki/Secret_(app)"
+      },
+      "brand": "Secret",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "commerce_live_stream_app_us",
+      "direction": "negative",
+      "summary": "Meerkat launched in February 2015 and was withdrawn from the app stores and shut down on October 4, 2016.",
+      "source": {
+        "title": "Meerkat (app) - Wikipedia (citing BBC News, 4 October 2016)",
+        "publishedAt": "2026-11-28",
+        "url": "https://en.wikipedia.org/wiki/Meerkat_(app)"
+      },
+      "brand": "Meerkat",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "commerce_proximity_photo_app_us",
+      "direction": "negative",
+      "summary": "Color launched in March 2011, its staff were reportedly sold to Apple for USD 2-7 million, and the app was shut down at the end of 2012.",
+      "source": {
+        "title": "Color Labs - Wikipedia",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Color_Labs"
+      },
+      "brand": "Color",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "commerce_campus_anonymous_feed_us",
+      "direction": "negative",
+      "summary": "Yik Yak launched in 2013 and announced its closure in April 2017, when Square paid USD 1 million for its intellectual property and hired some of its engineers.",
+      "source": {
+        "title": "Yik Yak - Wikipedia (citing The Verge, 28 April 2017)",
+        "publishedAt": "2026-11-29",
+        "url": "https://en.wikipedia.org/wiki/Yik_Yak"
+      },
+      "brand": "Yik Yak",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "commerce_random_photo_messenger_uk",
+      "direction": "negative",
+      "summary": "Fling launched in July 2014, its parent company Unii went bankrupt, and the app was taken offline in August 2016.",
+      "source": {
+        "title": "Fling (social network) - Wikipedia (citing Business Insider, 8 February 2017)",
+        "publishedAt": "2026-09-22",
+        "url": "https://en.wikipedia.org/wiki/Fling_(social_network)"
+      },
+      "brand": "Fling",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "commerce_android_microconsole_us",
+      "direction": "negative",
+      "summary": "The Ouya console was released to the public in June 2013 and discontinued on July 27, 2015, after selling about 200,000 units.",
+      "source": {
+        "title": "Ouya - Wikipedia",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Ouya"
+      },
+      "brand": "Ouya",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "commerce_on_demand_shipping_us",
+      "direction": "negative",
+      "summary": "Shyp, which picked up, packed and shipped items in San Francisco and other cities, scaled back in 2017 and was dissolved on March 27, 2018.",
+      "source": {
+        "title": "Shyp - Wikipedia (citing Fast Company, 27 March 2018)",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Shyp"
+      },
+      "brand": "Shyp",
+      "addedIn": "batch-3"
+    }
+  ]
+}

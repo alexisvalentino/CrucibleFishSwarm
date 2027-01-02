@@ -1,0 +1,33 @@
+{
+    "n":  39,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "money"
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Individual investors.",
+                "pricePerMonth":  "Fee not stated.",
+                "free":  "No fee stated.",
+                "frequency":  "Investing is monthly.",
+                "pain":  "Picking loans is work but doable; medium.",
+                "switching":  "Moving savings into a new account.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Holds and invests users\u0027 money.",
+                "competition":  "Individual P2P platforms are manual alternatives.",
+                "regulation":  "Not FCA regulated; rules compliance only.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

@@ -1,0 +1,33 @@
+{
+    "n":  17,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "daily",
+                   "pain":  "medium",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "data"
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "pricePerMonth":  "One-time price not stated.",
+                "frequency":  "Worn all day and night.",
+                "unitEconomics":  "Not stated.",
+                "switching":  "Wear a device but nothing to move; default some.",
+                "subsidy":  "Not stated.",
+                "buyer":  "Consumers pay for the device.",
+                "regulation":  "None needed.",
+                "competition":  "Cheap pedometers and athlete heart-rate watches are poor substitutes.",
+                "free":  "Consumer buys the device.",
+                "channel":  "Shown at a launch conference; channel to buyers not stated.",
+                "trustKinds":  "Uploads personal activity and sleep data.",
+                "pain":  "Not stated as costly; default medium."
+            }
+}

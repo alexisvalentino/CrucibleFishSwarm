@@ -1,0 +1,12 @@
+{
+  "n": 99,
+  "market": "Malaysia",
+  "launchYear": "2012",
+  "idea": "Malaysia GPS Taxi Dispatch",
+  "targetUsers": "Passengers in major Malaysian cities who need a licensed taxi.",
+  "coreOffer": "A mobile app that uses GPS to help passengers request a nearby licensed taxi instead of calling a dispatcher or waiting at a taxi queue.",
+  "currentWorkaround": "Call a taxi dispatcher, wait at a taxi stand, or hail a taxi on the street.",
+  "facts": [
+    "Price at launch: Fare is metered and paid to the driver; no launch booking fee is documented, so coded 0 (free to use)."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+    "n":  103,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  5,
+                   "free":  false,
+                   "frequency":  "rarely",
+                   "pain":  "medium",
+                   "switching":  "hard",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "money",
+                                      "data"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "heavy",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Renters and homeowners buy their own policies.",
+                "pricePerMonth":  "Renters policies start at USD 5 a month.",
+                "free":  "Policyholders pay premiums.",
+                "frequency":  "Insurance is coded rarely.",
+                "pain":  "Insurance is a need but the workaround works; not stated as clearly bad.",
+                "switching":  "Switching means signing a new insurance contract.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Collects premiums and pays claims, using personal data.",
+                "competition":  "Large incumbent insurers already sell the same policies.",
+                "regulation":  "Holds an insurance licence and must be licensed state by state.",
+                "subsidy":  "Prices are low but the brief does not say below cost.",
+                "unitEconomics":  "No margin stated."
+            }
+}

@@ -1,0 +1,12 @@
+{
+  "n": 66,
+  "market": "Singapore",
+  "launchYear": "2019",
+  "idea": "Singapore Multimodal Transit App",
+  "targetUsers": "Commuters in Singapore who combine public transit with other transport services.",
+  "coreOffer": "A mobile service that compares travel times and prices across public transit and other transport modes, with booking and payment in one place.",
+  "currentWorkaround": "Use public transport and separate apps for taxis, bicycles, and other transport.",
+  "facts": [
+    "Price at launch: Fares vary by mode and no launch subscription price was verified, so coded 0."
+  ]
+}

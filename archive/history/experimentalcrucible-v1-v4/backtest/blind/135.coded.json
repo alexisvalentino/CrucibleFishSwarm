@@ -1,0 +1,33 @@
+{
+    "n":  135,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  65,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "high",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "thin"
+               },
+    "why":  {
+                "buyer":  "Drivers pay per use.",
+                "pricePerMonth":  "USD 15 per use at a weekly frequency is about USD 65 per month.",
+                "free":  "Drivers pay per use.",
+                "frequency":  "Parking downtown is coded weekly like commuting trips.",
+                "pain":  "Searching for parking costs time, money and tickets each time.",
+                "switching":  "Installing the app and booking takes minutes with nothing to move.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Handing over a car is not one of the trust kinds.",
+                "competition":  "Garages and street parking are local manual alternatives.",
+                "regulation":  "Valet parking and garage use need local permits and rules compliance.",
+                "subsidy":  "The price is at or below garage rates, but the plan is not stated to depend on below-cost pricing.",
+                "unitEconomics":  "A valet\u0027s labour plus the garage fee is a large share of a USD 15 order."
+            }
+}

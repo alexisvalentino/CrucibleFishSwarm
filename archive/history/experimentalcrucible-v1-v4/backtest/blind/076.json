@@ -1,0 +1,15 @@
+{
+  "n": 76,
+  "market": "United States",
+  "launchYear": "2015",
+  "idea": "Bedside device and pillow clip that track sleep and the bedroom environment",
+  "targetUsers": "Adults who want to understand and improve their sleep without wearing a device in bed.",
+  "coreOffer": "A bedside sensor that tracks temperature, light, sound and air particles, plus a small clip on the pillow that tracks movement; an app gives a nightly sleep score and a smart alarm wakes the user at a light point in the sleep cycle.",
+  "currentWorkaround": "Wrist fitness trackers with sleep modes, phone sleep apps, or nothing.",
+  "facts": [
+    "One-time hardware purchase paid by the consumer; the app is included.",
+    "The team chose a bedside device over a wearable, expecting people to keep using it longer.",
+    "Took pre-orders through a 2014 crowdfunding campaign that raised about USD 2.4 million, plus about USD 10.5 million in venture funding.",
+    "Competes with wrist activity trackers that already track sleep and with free phone apps."
+  ]
+}

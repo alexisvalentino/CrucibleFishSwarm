@@ -1,0 +1,16 @@
+{
+  "n": 155,
+  "market": "Global, via a large social network",
+  "launchYear": "2009",
+  "idea": "Storefront app that lets any seller run a shop inside a social network",
+  "targetUsers": "Small retailers and individual sellers who want to sell to fans on their social network pages.",
+  "coreOffer": "An app that lets a seller set up products, categories, photos, shipping and terms as a store tab on their social network page, with a shopping cart shared across all stores using it.",
+  "currentWorkaround": "Sending fans to a separate e-commerce site, or custom storefront apps that only large retailers can afford.",
+  "facts": [
+    "Free for retailers at launch.",
+    "Payments run through a large online payment company's new adaptive payments API, as part of its pilot programme.",
+    "Checkout happens on a separate page off the social network because the network has no e-commerce security options yet.",
+    "Grew out of a web service that adds a shopping cart to any site with one line of code.",
+    "A few large retailers already run their own storefronts on the social network."
+  ]
+}

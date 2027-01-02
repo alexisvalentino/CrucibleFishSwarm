@@ -1,0 +1,12 @@
+{
+  "n": 30,
+  "market": "Indonesia",
+  "launchYear": "2023",
+  "idea": "Indonesia Subscription Music Streaming App",
+  "targetUsers": "Indonesian users of a large short-video app who discover songs there and want to listen to the full tracks.",
+  "coreOffer": "A subscription-only music streaming app linked to the user's short-video account, with full versions of viral songs, major-label catalogues, personalised recommendations, real-time lyrics, collaborative playlists, song identification and offline downloads; one-month free trial and no free tier.",
+  "currentWorkaround": "Spotify (including its free tier), YouTube and YouTube Music, Joox, and the operator's earlier music app, which this one replaced.",
+  "facts": [
+    "Price at launch: TechCrunch reported USD 2.96/month for Android users in Indonesia for the first year (USD 3.25 on iOS); the Android price is used because most Indonesian users are on Android, already in USD."
+  ]
+}

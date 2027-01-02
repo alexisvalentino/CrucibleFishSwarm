@@ -1,0 +1,33 @@
+{
+    "n":  85,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "home"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Customers book; demand side codes the marketplace.",
+                "pricePerMonth":  "No fee stated; payment goes for pros\u0027 work.",
+                "free":  "No fee to the product stated.",
+                "frequency":  "Recurring cleaning is about weekly.",
+                "pain":  "Not stated; phoning agencies is a workable workaround.",
+                "switching":  "Booking online takes minutes.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Cleaners and handymen enter the home.",
+                "competition":  "Funded errand marketplaces and cleaning agencies already serve the market.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

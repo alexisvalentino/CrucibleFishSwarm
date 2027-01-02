@@ -1,0 +1,33 @@
+{
+    "n":  27,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "thin"
+               },
+    "why":  {
+                "buyer":  "Diners order food.",
+                "pricePerMonth":  "Delivery fee amount not stated.",
+                "free":  "Customer pays a delivery fee.",
+                "frequency":  "Food delivery is weekly.",
+                "pain":  "Takeaway in person works; medium.",
+                "switching":  "Order online with nothing to move.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Ordinary checkout.",
+                "competition":  "Big portal lists only self-delivering takeaways; quality restaurants do not deliver.",
+                "regulation":  "Food handling rules, no licence.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Courier delivery is a large share of each order."
+            }
+}

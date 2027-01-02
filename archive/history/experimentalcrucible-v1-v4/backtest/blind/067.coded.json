@@ -1,0 +1,33 @@
+{
+    "n":  67,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Readers are the demand side.",
+                "pricePerMonth":  "No fee stated.",
+                "free":  "Not stated.",
+                "frequency":  "Episodic comics, coded like video at weekly.",
+                "pain":  "Entertainment with free webcomic sites.",
+                "switching":  "Open a site, nothing to move.",
+                "channel":  "Not stated.",
+                "trustKinds":  "None.",
+                "competition":  "Alternatives are scattered individual sites; the strong model is in South Korea, not the launch market.",
+                "regulation":  "None.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

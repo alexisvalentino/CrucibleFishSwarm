@@ -1,0 +1,33 @@
+{
+    "n":  105,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  10,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "some",
+                   "channel":  "community",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Individual cyclists pay.",
+                "pricePerMonth":  "USD 10 per month.",
+                "free":  "Monthly fee charged.",
+                "frequency":  "Indoor training sessions happen several times a week.",
+                "pain":  "Makes indoor training less dull; TV and videos are free options.",
+                "switching":  "Needs an existing trainer connected to the software, more than 5 minutes but no install.",
+                "channel":  "Beta launched at cycling clubhouses and drew applications from riders.",
+                "trustKinds":  "None of the trust kinds apply.",
+                "competition":  "Alternatives are TV and training videos, not a live virtual world.",
+                "regulation":  "No licence or permits needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

@@ -1,0 +1,34 @@
+{
+    "n":  108,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "daily",
+                   "pain":  "medium",
+                   "switching":  "hard",
+                   "channel":  "community",
+                   "trustKinds":  [
+                                      "home",
+                                      "data"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Homeowners buy the device.",
+                "pricePerMonth":  "One-time device purchase, price not stated.",
+                "free":  "The homeowner pays for the device.",
+                "frequency":  "Visitors ring the doorbell on most days.",
+                "pain":  "Missing visitors is a recurring nuisance but not a clear money or safety loss each time.",
+                "switching":  "Requires installing hardware in place of the existing doorbell.",
+                "channel":  "Pre-orders came through crowdfunding backers.",
+                "trustKinds":  "Watches the home entrance and handles video of it.",
+                "competition":  "Professionally installed security systems and cameras already do the job.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

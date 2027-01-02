@@ -1,0 +1,33 @@
+{
+    "n":  76,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "daily",
+                   "pain":  "low",
+                   "switching":  "hard",
+                   "channel":  "community",
+                   "trustKinds":  [
+                                      "data"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Consumers buy it.",
+                "pricePerMonth":  "Hardware price not stated.",
+                "free":  "One-time purchase.",
+                "frequency":  "Nightly use.",
+                "pain":  "Nice-to-have with free phone apps.",
+                "switching":  "Requires setting up hardware.",
+                "channel":  "Crowdfunding pre-orders.",
+                "trustKinds":  "Senses sound and activity in the bedroom.",
+                "competition":  "Wrist trackers with sleep tracking.",
+                "regulation":  "None.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

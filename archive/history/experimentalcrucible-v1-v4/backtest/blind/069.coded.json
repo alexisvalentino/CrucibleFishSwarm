@@ -1,0 +1,33 @@
+{
+    "n":  69,
+    "inputs":  {
+                   "buyer":  "smb",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "daily",
+                   "pain":  "high",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "data"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Professionals and salespeople deciding for themselves.",
+                "pricePerMonth":  "Free version at launch.",
+                "free":  "Free for individual users.",
+                "frequency":  "Salespeople book many meetings.",
+                "pain":  "Each meeting costs time in back-and-forth email.",
+                "switching":  "Connect calendar and share a link in minutes.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Reads the user calendar.",
+                "competition":  "Free calendar apps from large tech companies and polling tools.",
+                "regulation":  "None.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

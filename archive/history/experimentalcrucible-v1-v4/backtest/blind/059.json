@@ -1,0 +1,15 @@
+{
+  "n": 59,
+  "market": "United States",
+  "launchYear": "2008",
+  "idea": "Real-Time Collaborative Web Text Editor",
+  "targetUsers": "Teams and individuals who write documents or code notes together.",
+  "coreOffer": "A web document that several people edit at once, seeing each keystroke live, with a chat sidebar and history slider.",
+  "currentWorkaround": "Email documents back and forth, use wikis, or use web editors that only sync every few seconds.",
+  "facts": [
+    "Anyone can create a document with its own URL without an account.",
+    "Existing web editors at launch only achieve near-real-time sync; true real-time editing exists only in desktop apps.",
+    "Built in JavaScript on the founders' own web application platform.",
+    "Founded by a small team that includes former Google employees."
+  ]
+}

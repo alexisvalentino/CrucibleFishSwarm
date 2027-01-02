@@ -1,0 +1,16 @@
+{
+  "n": 18,
+  "market": "United States",
+  "launchYear": "2013",
+  "idea": "Movie streaming subscription bundled with monthly kiosk DVD rentals",
+  "targetUsers": "US households who rent DVDs from self-service kiosks.",
+  "coreOffer": "Unlimited streaming of a film catalogue plus four disc rentals a month from a nationwide kiosk network.",
+  "currentWorkaround": "Paying per rental at kiosks, mail DVD services, a leading streaming service.",
+  "facts": [
+    "Price is USD 8 per month including four kiosk disc rentals; Blu-ray costs USD 1 more.",
+    "Free one-month trial.",
+    "About 4,600 titles from several studios at launch.",
+    "Joint venture of a large kiosk rental company and a large mobile carrier.",
+    "A dominant streaming service already serves the US market."
+  ]
+}

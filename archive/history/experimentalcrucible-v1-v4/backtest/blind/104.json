@@ -1,0 +1,12 @@
+{
+  "n": 104,
+  "market": "Singapore",
+  "launchYear": "2019",
+  "idea": "Singapore Crypto Interest Account App",
+  "targetUsers": "Individual holders of bitcoin, ether and stablecoins who want to earn a return on coins they plan to hold.",
+  "coreOffer": "A platform where users deposit cryptocurrency and earn interest, with the deposits lent to margin traders and institutions.",
+  "currentWorkaround": "Holding coins idle in a personal wallet or on an exchange, or using overseas crypto lending platforms.",
+  "facts": [
+    "Price at launch: No user-facing service fee was documented; the platform earned on the lending spread, so 0 with priceKnown false."
+  ]
+}

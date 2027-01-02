@@ -1,0 +1,33 @@
+{
+    "n":  99,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Passengers book.",
+                "pricePerMonth":  "Fare goes to the driver; no booking fee.",
+                "free":  "Free to use.",
+                "frequency":  "Taxis are weekly.",
+                "pain":  "Not stated.",
+                "switching":  "Try in minutes.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Paying a driver is not money.",
+                "competition":  "Alternatives are phone dispatch and street hailing.",
+                "regulation":  "Works with licensed taxis under transport rules but needs no licence itself.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

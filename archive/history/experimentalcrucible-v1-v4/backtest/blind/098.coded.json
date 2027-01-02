@@ -1,0 +1,33 @@
+{
+    "n":  98,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "some",
+                   "channel":  "paid",
+                   "trustKinds":  [
+                                      "data"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Individual adults use it.",
+                "pricePerMonth":  "Free for users.",
+                "free":  "Free.",
+                "frequency":  "Budgeting is monthly.",
+                "pain":  "Not stated.",
+                "switching":  "Connecting accounts takes setup but nothing must be migrated.",
+                "channel":  "Conference launch to reach users via tech press, coded as mass media.",
+                "trustKinds":  "Holds bank login and transaction data.",
+                "competition":  "Established paid desktop finance programs dominate.",
+                "regulation":  "A licensed aggregator handles connections, so no licence of its own.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

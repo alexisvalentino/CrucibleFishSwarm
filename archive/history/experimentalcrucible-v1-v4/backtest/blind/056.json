@@ -1,0 +1,12 @@
+{
+  "n": 56,
+  "market": "Indonesia",
+  "launchYear": "2015",
+  "idea": "Indonesia Budget Hotel Network Booking",
+  "targetUsers": "Budget domestic travellers in Indonesia who want a predictable, low-cost hotel room.",
+  "coreOffer": "A network of partner budget hotels run to a common standard under one brand, bookable online and through a travel booking partner.",
+  "currentWorkaround": "Booking independent budget hotels or guesthouses directly, by phone, walk-in, or through online travel agents with uneven quality.",
+  "facts": [
+    "Price at launch: Users pay for room bookings, which are paid to the provider and are not a service fee; no recurring fee is documented, so 0 with priceKnown false and no currency conversion needed."
+  ]
+}

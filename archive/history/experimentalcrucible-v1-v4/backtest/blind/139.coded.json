@@ -1,0 +1,33 @@
+{
+    "n":  139,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  4.99,
+                   "free":  false,
+                   "frequency":  "daily",
+                   "pain":  "medium",
+                   "switching":  "hard",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "data"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Photo owners pay for storage.",
+                "pricePerMonth":  "Unlimited storage is USD 4.99 per month.",
+                "free":  "Full use needs the paid tier.",
+                "frequency":  "Taking and viewing photos is daily.",
+                "pain":  "Scattered photos risk loss, but manual backups work.",
+                "switching":  "Users must upload their whole photo library.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Personal photo libraries are sensitive personal data.",
+                "competition":  "Large tech companies already offer photo backup.",
+                "regulation":  "No licence or permits are needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Hosting is paid per use, but no margin is stated."
+            }
+}

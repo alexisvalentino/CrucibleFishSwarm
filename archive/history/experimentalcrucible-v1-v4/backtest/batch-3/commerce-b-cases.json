@@ -1,0 +1,190 @@
+{
+  "cases": [
+    {
+      "id": "commerce_clothing_resale_site_lt",
+      "name": "Lithuania Peer-to-Peer Second-Hand Clothing Website",
+      "market": "Lithuania",
+      "launch": "2008",
+      "cutoff": "2007-12-31",
+      "domain": "commerce-social",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Lithuania Peer-to-Peer Second-Hand Clothing Website",
+        "targetUsers": "Women in Lithuania who want to sell or swap clothes they no longer wear and buy cheap second-hand items.",
+        "coreOffer": "A website where people list their used clothing and trade or sell it to other users.",
+        "currentWorkaround": "Give clothes away, take them to second-hand shops, or sell through general classifieds.",
+        "region": "Lithuania",
+        "facts": [
+          "The idea came from a founder who was moving house and wanted a way to get rid of clothes.",
+          "Built by two co-founders; one built the website for the other.",
+          "Lithuania is a small market of about three million people.",
+          "How the site would make money is not stated at launch.",
+          "Plans to grow through word of mouth among friends."
+        ]
+      }
+    },
+    {
+      "id": "commerce_flea_market_app_jp",
+      "name": "Japan Smartphone Flea Market App",
+      "market": "Japan",
+      "launch": "2013-07",
+      "cutoff": "2013-06-30",
+      "domain": "commerce-social",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Japan Smartphone Flea Market App",
+        "targetUsers": "Japanese smartphone users, especially young women, who want to sell unused belongings quickly and buy cheap second-hand goods.",
+        "coreOffer": "A smartphone app where users photograph and list an item in minutes, and buyers pay through the app, which holds payment until the item arrives.",
+        "currentWorkaround": "Sell on a PC-based online auction site, take items to second-hand shops, or throw them away.",
+        "region": "Japan",
+        "facts": [
+          "Plans to be free at launch, with a fee on sales to be introduced later.",
+          "A large PC-era online auction site already dominates Japanese consumer resale.",
+          "The founder is a serial entrepreneur who previously sold an internet company.",
+          "Buying or selling on a marketplace is a monthly activity for typical users.",
+          "Plans to promote the app with television advertising after launch."
+        ]
+      }
+    },
+    {
+      "id": "commerce_online_beauty_retailer_in",
+      "name": "India Online Beauty and Cosmetics Retailer",
+      "market": "India",
+      "launch": "2012",
+      "cutoff": "2011-12-31",
+      "domain": "commerce-social",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "India Online Beauty and Cosmetics Retailer",
+        "targetUsers": "Urban Indian women who buy cosmetics and skincare and struggle to find a wide range of genuine brands locally.",
+        "coreOffer": "An online store selling a wide range of authentic beauty and personal care brands with home delivery, plus content explaining how to use products.",
+        "currentWorkaround": "Buy from local chemists, department store counters or general stores with limited ranges and a risk of fakes.",
+        "region": "India",
+        "facts": [
+          "Holds its own inventory and earns the retail margin on products.",
+          "Cash on delivery is the common payment method for Indian online shoppers at launch.",
+          "General online marketplaces in India also sell cosmetics, with concerns about counterfeit goods.",
+          "Founded by a former investment banker using her own savings.",
+          "Beauty products are a repeat purchase roughly monthly."
+        ]
+      }
+    },
+    {
+      "id": "commerce_flash_sale_kids_us",
+      "name": "US Daily Flash-Sale Site for Moms and Kids",
+      "market": "United States",
+      "launch": "2010-01-27",
+      "cutoff": "2010-01-26",
+      "domain": "commerce-social",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "US Daily Flash-Sale Site for Moms and Kids",
+        "targetUsers": "US mothers of young children who buy children's clothing and baby gear.",
+        "coreOffer": "A members-only website with new limited-time discounted sales on branded children's products every day, each lasting about three days.",
+        "currentWorkaround": "Shop at big-box stores, department stores or general online retailers for children's products.",
+        "region": "United States",
+        "facts": [
+          "Earns the retail margin on goods sold at a discount.",
+          "Plans to hold little inventory: it orders from suppliers only after customers have bought, so delivery is slower.",
+          "Plans to announce new sales through early-morning emails to members.",
+          "Founded by two former executives of a successful online jewellery retailer.",
+          "Other flash-sale sites already run limited-time sales on fashion brands."
+        ]
+      }
+    },
+    {
+      "id": "commerce_mobile_strategy_game_fi",
+      "name": "Finland Free-to-Play Mobile Village-Building Strategy Game",
+      "market": "Global",
+      "launch": "2012-08-02",
+      "cutoff": "2012-08-01",
+      "domain": "commerce-social",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Finland Free-to-Play Mobile Village-Building Strategy Game",
+        "targetUsers": "Smartphone and tablet gamers who like strategy and base-building games.",
+        "coreOffer": "A free mobile game where players build a village, train troops, attack other players' villages and join clans of up to 50 players.",
+        "currentWorkaround": "Play other free mobile games, browser strategy games or paid console games.",
+        "region": "Global (iOS first)",
+        "facts": [
+          "Free to download; revenue comes from optional in-game purchases of premium currency that speeds up progress.",
+          "Released first on iOS only.",
+          "Made by a small Finnish game studio founded in 2010.",
+          "Many free-to-play mobile games already compete for players' time.",
+          "Players typically play daily in short sessions.",
+          "Plans to reach players through app store featuring and paid user acquisition."
+        ]
+      }
+    },
+    {
+      "id": "commerce_mobile_messenger_kr",
+      "name": "South Korea Free Smartphone Messaging App",
+      "market": "South Korea",
+      "launch": "2010-03",
+      "cutoff": "2010-02-28",
+      "domain": "commerce-social",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "South Korea Free Smartphone Messaging App",
+        "targetUsers": "South Korean smartphone owners who send many text messages to friends and family.",
+        "coreOffer": "A free messaging app that uses the phone's contact list to connect users with friends and lets them send unlimited messages and photos and chat in groups over the internet.",
+        "currentWorkaround": "Send SMS text messages billed by the mobile carrier, or use PC instant messengers.",
+        "region": "South Korea",
+        "facts": [
+          "Free to users; no monetisation plan is stated at launch.",
+          "Smartphones are just starting to spread in South Korea after the first iPhone went on sale there in late 2009.",
+          "Carriers charge per SMS message.",
+          "Messaging is a daily habit, and the app's value depends on friends also installing it.",
+          "Made by a Korean startup founded by a former executive of a large internet company."
+        ]
+      }
+    },
+    {
+      "id": "commerce_gamer_voice_chat_us",
+      "name": "US Free Voice and Text Chat App for Gamers",
+      "market": "Global",
+      "launch": "2015-05-13",
+      "cutoff": "2015-05-12",
+      "domain": "commerce-social",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "US Free Voice and Text Chat App for Gamers",
+        "targetUsers": "PC gamers who play online multiplayer games with friends and need to talk while playing.",
+        "coreOffer": "A free app that lets groups create persistent servers with text channels and low-latency voice channels, with minimal impact on game performance.",
+        "currentWorkaround": "Use general calling apps or self-hosted voice server software that someone has to rent and set up.",
+        "region": "Global",
+        "facts": [
+          "Free to use; no paid tier at launch.",
+          "Existing voice tools for gamers require hosting a server or have clunky interfaces.",
+          "Built by a small game studio whose first mobile game did not succeed commercially.",
+          "The lead founder previously sold a mobile social gaming network for about $104 million.",
+          "Backed before launch by venture investors.",
+          "Plans to reach first users through gaming communities on online forums."
+        ]
+      }
+    },
+    {
+      "id": "commerce_connected_juicer_us",
+      "name": "US Wi-Fi Juice Press With Produce Pack Subscription",
+      "market": "United States",
+      "launch": "2016-03",
+      "cutoff": "2016-02-29",
+      "domain": "commerce-social",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "US Wi-Fi Juice Press With Produce Pack Subscription",
+        "targetUsers": "Health-conscious US households who drink cold-pressed juice regularly.",
+        "coreOffer": "A countertop press connected to Wi-Fi that squeezes single-serving packs of pre-chopped fruit and vegetables, delivered by subscription.",
+        "currentWorkaround": "Buy bottled cold-pressed juice at shops or juice bars, or make juice with a home juicer.",
+        "region": "United States",
+        "facts": [
+          "The press costs $699 up front.",
+          "Produce packs cost about $5 to $7 each, are sold only by the company and last about eight days.",
+          "Each pack carries a code the machine scans online before pressing.",
+          "Home juicers and bottled cold-pressed juice are widely available.",
+          "Raised large venture funding before launch."
+        ]
+      }
+    }
+  ]
+}

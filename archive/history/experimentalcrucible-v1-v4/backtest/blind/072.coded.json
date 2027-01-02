@@ -1,0 +1,33 @@
+{
+    "n":  72,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "thin"
+               },
+    "why":  {
+                "buyer":  "Bay Area residents.",
+                "pricePerMonth":  "Meals under USD 10; no separate fee stated.",
+                "free":  "Users pay for meals.",
+                "frequency":  "Food delivery is weekly.",
+                "pain":  "Not stated beyond cost and speed.",
+                "switching":  "Order in minutes.",
+                "channel":  "Not stated.",
+                "trustKinds":  "None.",
+                "competition":  "Traditional restaurant delivery and home cooking.",
+                "regulation":  "Food preparation needs permits.",
+                "subsidy":  "Not stated that prices are below cost.",
+                "unitEconomics":  "Cooking plus drivers is a large share of cheap meals."
+            }
+}

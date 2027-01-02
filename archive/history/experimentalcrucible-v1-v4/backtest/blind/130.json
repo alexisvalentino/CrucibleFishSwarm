@@ -1,0 +1,12 @@
+{
+  "n": 130,
+  "market": "Philippines",
+  "launchYear": "2015",
+  "idea": "Philippines Subscription Video Service",
+  "targetUsers": "Globe subscribers in the Philippines seeking local and international movies and television series.",
+  "coreOffer": "A video streaming service with local and international movies and series that subscribers can stream or download on their devices.",
+  "currentWorkaround": "Watch broadcast television, buy or rent a movie, or use available online video services.",
+  "facts": [
+    "Price at launch: PHP 199/month at about PHP 45.5 per USD (2015 average) = USD 4.37."
+  ]
+}

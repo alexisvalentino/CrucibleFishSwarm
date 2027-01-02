@@ -1,0 +1,33 @@
+{
+    "n":  11,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "pricePerMonth":  "Buyers pay for goods only.",
+                "frequency":  "Marketplace buying is coded monthly.",
+                "unitEconomics":  "Not stated.",
+                "switching":  "Search and order on a website in minutes.",
+                "subsidy":  "Not stated.",
+                "buyer":  "Coded by demand side, Indonesian shoppers.",
+                "regulation":  "None needed.",
+                "competition":  "Alternatives are forums, social media and local shops.",
+                "free":  "No buyer service fee.",
+                "channel":  "Not stated.",
+                "trustKinds":  "No escrow or money holding stated.",
+                "pain":  "Workarounds exist; default medium."
+            }
+}

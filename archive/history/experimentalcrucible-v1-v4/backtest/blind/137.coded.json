@@ -1,0 +1,33 @@
+{
+    "n":  137,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "money"
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "heavy",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Young consumers use the wallet.",
+                "pricePerMonth":  "No consumer subscription; fees unknown, so coded 0.",
+                "free":  "Consumers pay no stated fee.",
+                "frequency":  "Payments are weekly.",
+                "pain":  "Not stated.",
+                "switching":  "Installing a wallet takes minutes with nothing to move.",
+                "channel":  "Not stated.",
+                "trustKinds":  "The wallet stores and moves the user\u0027s money.",
+                "competition":  "Other mobile wallets exist, but none is named as dominant.",
+                "regulation":  "A stored-value wallet needs an e-money licence.",
+                "subsidy":  "The sign-up credit is mentioned, but the plan is not said to depend on it.",
+                "unitEconomics":  "Not stated."
+            }
+}

@@ -1,0 +1,16 @@
+{
+  "n": 4,
+  "market": "United States",
+  "launchYear": "2014",
+  "idea": "Mobile-first email client for closing sales deals",
+  "targetUsers": "Salespeople who manage prospects and clients from their phones.",
+  "coreOffer": "A mobile email app that tracks email opens and link clicks, indexes all attachments, and lets reps send files from cloud storage quickly.",
+  "currentWorkaround": "Standard phone mail apps, desktop CRM tools, and desktop email tracking plug-ins.",
+  "facts": [
+    "Founded by former executives of a large enterprise CRM company.",
+    "Raised USD 3.25 million in seed funding from venture firms and angels.",
+    "Works with one large provider's business email at launch, with other email systems and Android planned.",
+    "Competes with several sales productivity and email tracking startups.",
+    "Launches as a private beta with invite codes."
+  ]
+}

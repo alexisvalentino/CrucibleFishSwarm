@@ -1,0 +1,33 @@
+{
+    "n":  144,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "daily",
+                   "pain":  "medium",
+                   "switching":  "hard",
+                   "channel":  "community",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Individual PC gamers decide.",
+                "pricePerMonth":  "Free, no paid tier.",
+                "free":  "No fee at launch.",
+                "frequency":  "Messaging is coded daily.",
+                "pain":  "Workarounds are clunky or need rented servers, but not clearly costly each time; medium.",
+                "switching":  "Habit tied to other people: the whole friend group must move.",
+                "channel":  "Plans to reach users through gaming communities on forums.",
+                "trustKinds":  "No trust kinds.",
+                "competition":  "Existing tools are clunky or self-hosted.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

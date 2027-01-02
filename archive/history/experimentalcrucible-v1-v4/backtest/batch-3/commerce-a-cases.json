@@ -1,0 +1,195 @@
+{
+  "cases": [
+    {
+      "id": "commerce_razor_subscription_us",
+      "name": "US Razor Blade Mail Subscription",
+      "market": "United States",
+      "launch": "2012-03-06",
+      "cutoff": "2012-03-05",
+      "domain": "commerce-social",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "US Razor Blade Mail Subscription",
+        "targetUsers": "Men in the US who shave regularly and resent the price of branded cartridge refills.",
+        "coreOffer": "A monthly membership that mails a supply of razor cartridges and a handle to the member's home, priced well below big-brand cartridges sold in stores.",
+        "currentWorkaround": "Buy branded multi-blade cartridges from a drugstore or supermarket, often from a locked display case.",
+        "region": "United States",
+        "facts": [
+          "Charges a recurring monthly membership fee; members choose between tiers with different blade counts.",
+          "Blades and handles are sourced from an existing third-party manufacturer rather than made in-house.",
+          "Two large consumer goods companies dominate US razor cartridge sales through retail stores.",
+          "Founders started operations in early 2011 with their own money and backing from a startup incubator.",
+          "Plans to reach first members with a self-produced, humorous online launch video starring the founder.",
+          "Orders are packed and shipped by the company from a small warehouse at launch."
+        ]
+      }
+    },
+    {
+      "id": "commerce_online_pet_supplies_us",
+      "name": "US Online Pet Food and Supplies Store",
+      "market": "United States",
+      "launch": "2011-06",
+      "cutoff": "2011-05-31",
+      "domain": "commerce-social",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "US Online Pet Food and Supplies Store",
+        "targetUsers": "US dog and cat owners who regularly buy heavy bags of pet food and supplies.",
+        "coreOffer": "An online store selling pet food, treats and supplies with home delivery and a focus on friendly customer service.",
+        "currentWorkaround": "Drive to a big-box pet store or supermarket and carry bulky bags home, or buy from general online retailers.",
+        "region": "United States",
+        "facts": [
+          "Revenue comes from the retail margin on products; customers pay product prices and shipping terms set by the store.",
+          "Pet food is a repeat purchase that most owners make every few weeks.",
+          "Two national pet store chains and general online retailers already sell the same products.",
+          "An earlier, well-known online pet store had failed during the dot-com bust about a decade earlier.",
+          "Heavy, low-value items make shipping a large share of the cost of each order.",
+          "Founded by two young founders based in Florida."
+        ]
+      }
+    },
+    {
+      "id": "commerce_d2c_eyeglasses_us",
+      "name": "US Online Direct-to-Consumer Prescription Eyeglasses",
+      "market": "United States",
+      "launch": "2010-02",
+      "cutoff": "2010-01-31",
+      "domain": "commerce-social",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "US Online Direct-to-Consumer Prescription Eyeglasses",
+        "targetUsers": "US adults who wear prescription glasses and find designer frames at optical shops expensive.",
+        "coreOffer": "In-house designed prescription eyeglasses sold online directly to consumers at a low fixed price, with a donation of a pair for each pair sold.",
+        "currentWorkaround": "Buy frames and lenses at an optician or optical chain, where branded frames cost several hundred dollars.",
+        "region": "United States",
+        "facts": [
+          "Sells glasses as one-time purchases; customers supply their own prescription.",
+          "People typically replace prescription glasses every year or two.",
+          "Frames are designed in-house and made by contract factories, cutting out licensing and wholesale markups.",
+          "A small number of large companies control much of frame manufacturing and optical retail.",
+          "Founded by four business school students with a small seed grant from their school's venture program.",
+          "Plans to get early attention through fashion press coverage and a buy-one-give-one charity model."
+        ]
+      }
+    },
+    {
+      "id": "commerce_online_menswear_pants_us",
+      "name": "US Online-Only Better-Fitting Men's Pants Brand",
+      "market": "United States",
+      "launch": "2007",
+      "cutoff": "2006-12-31",
+      "domain": "commerce-social",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "US Online-Only Better-Fitting Men's Pants Brand",
+        "targetUsers": "Young professional men in the US who find off-the-rack khakis baggy and ill-fitting.",
+        "coreOffer": "Men's trousers with a redesigned cut sold only through the brand's own website, with home delivery.",
+        "currentWorkaround": "Buy trousers at department stores or mall chains and pay a tailor to alter them.",
+        "region": "United States",
+        "facts": [
+          "Sells garments as one-time purchases through its own website only.",
+          "In 2007, few men bought clothing online without trying it on first.",
+          "The pants design came from one founder's side project at business school.",
+          "One founder cashed in his retirement savings to build the website and raised a small angel round.",
+          "Early inventory was a few hundred pairs, picked, packed and shipped from a founder's apartment.",
+          "First customers came through friends, classmates and word of mouth."
+        ]
+      }
+    },
+    {
+      "id": "commerce_handmade_marketplace_us",
+      "name": "US Online Marketplace for Handmade Goods",
+      "market": "United States",
+      "launch": "2005-06-18",
+      "cutoff": "2005-06-17",
+      "domain": "commerce-social",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "US Online Marketplace for Handmade Goods",
+        "targetUsers": "Crafters and artists who make handmade goods, and shoppers looking for unique handmade or vintage items.",
+        "coreOffer": "A website where makers open their own storefront to list handmade items and buyers can browse and buy from many independent sellers.",
+        "currentWorkaround": "Sell at craft fairs and local shops, or list on a general auction site where handmade items get lost among mass-produced goods.",
+        "region": "United States",
+        "facts": [
+          "Plans to charge sellers small fees for listing items and on completed sales; buyers pay the seller's price.",
+          "A dominant general online auction marketplace already lets anyone sell items, including crafts.",
+          "Built in about two and a half months by a three-person web design company in Brooklyn.",
+          "Plans to reach first sellers through online craft communities and forums.",
+          "Sellers handle production and shipping themselves."
+        ]
+      }
+    },
+    {
+      "id": "commerce_online_shoe_store_de",
+      "name": "Germany Online Shoe Store With Free Delivery and Returns",
+      "market": "Germany",
+      "launch": "2008",
+      "cutoff": "2007-12-31",
+      "domain": "commerce-social",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Germany Online Shoe Store With Free Delivery and Returns",
+        "targetUsers": "German consumers, mostly women, who buy shoes several times a year.",
+        "coreOffer": "An online store selling a wide range of branded shoes with free delivery and free returns so customers can try at home.",
+        "currentWorkaround": "Buy shoes in high-street shops or from mail-order catalogues.",
+        "region": "Germany",
+        "facts": [
+          "Revenue comes from the retail margin on branded shoes; delivery and returns are free to the customer.",
+          "Modelled on a successful US online shoe retailer.",
+          "Germany has large established mail-order catalogue retailers that already sell shoes and clothing remotely.",
+          "Free returns mean a high share of shipments may come back, adding logistics cost.",
+          "Backed at founding by a well-known group of German internet investors.",
+          "Plans heavy spending on television and online advertising to win customers."
+        ]
+      }
+    },
+    {
+      "id": "commerce_social_resale_app_uk",
+      "name": "UK Social Shopping App for Second-Hand Fashion",
+      "market": "United Kingdom and Italy",
+      "launch": "2011",
+      "cutoff": "2010-12-31",
+      "domain": "commerce-social",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "UK Social Shopping App for Second-Hand Fashion",
+        "targetUsers": "Young people who want to sell clothes they no longer wear and buy second-hand, vintage and designer items.",
+        "coreOffer": "A smartphone app where anyone can photograph and list items in a feed-style shop, follow other sellers and buy directly from them.",
+        "currentWorkaround": "Sell on a general auction site or classifieds, or swap with friends; buy at vintage shops and flea markets.",
+        "region": "Europe",
+        "facts": [
+          "Plans to take a commission on each completed sale; listing is free.",
+          "Buying or selling on a marketplace is a monthly-ish activity for typical users.",
+          "Created inside an Italian startup incubator by a founder who previously ran a fashion magazine.",
+          "General online auction sites and classifieds already let people resell clothes.",
+          "The design copies the look and feel of photo-sharing social apps.",
+          "Plans to grow by word of mouth among young users."
+        ]
+      }
+    },
+    {
+      "id": "commerce_closet_resale_app_us",
+      "name": "US Social Marketplace App for Reselling Clothes",
+      "market": "United States",
+      "launch": "2011",
+      "cutoff": "2010-12-31",
+      "domain": "commerce-social",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "US Social Marketplace App for Reselling Clothes",
+        "targetUsers": "US women who want to sell clothes from their own closet and buy second-hand fashion.",
+        "coreOffer": "A mobile app where users list items from their closet, share each other's listings and buy from other users, with the platform handling payment and providing a shipping label.",
+        "currentWorkaround": "Sell on a general online auction site, through consignment stores or at garage sales.",
+        "region": "United States",
+        "facts": [
+          "Plans to take a cut of each completed sale; the buyer pays the item price plus shipping.",
+          "Users buy or sell on marketplaces about monthly.",
+          "A dominant general online auction marketplace already supports clothing resale.",
+          "The lead founder previously built and sold a social shopping website.",
+          "Started in the founder's garage in Silicon Valley.",
+          "Plans to grow through users sharing listings and hosting virtual shopping parties."
+        ]
+      }
+    }
+  ]
+}

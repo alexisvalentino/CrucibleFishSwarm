@@ -1,0 +1,15 @@
+{
+  "n": 35,
+  "market": "United States",
+  "launchYear": "2013",
+  "idea": "US Laundry and Dry Cleaning Pickup and Delivery Service",
+  "targetUsers": "Busy professionals in San Francisco who do not want to carry laundry and dry cleaning to a shop.",
+  "coreOffer": "Scheduled pickup of laundry and dry cleaning from home, cleaned and returned to the door.",
+  "currentWorkaround": "Drop clothes at a neighborhood dry cleaner or laundromat, or wash them at home.",
+  "facts": [
+    "Founded by two college friends; launching in San Francisco first.",
+    "A founder grew up helping run his parents' dry cleaning storefront.",
+    "Competitors include neighborhood dry cleaners, laundry lockers and other pickup laundry startups.",
+    "Most neighborhood cleaners already send work out to large central cleaning plants."
+  ]
+}

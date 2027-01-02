@@ -1,0 +1,16 @@
+{
+  "n": 48,
+  "market": "United States",
+  "launchYear": "2005",
+  "idea": "US Online Marketplace for Handmade Goods",
+  "targetUsers": "Crafters and artists who make handmade goods, and shoppers looking for unique handmade or vintage items.",
+  "coreOffer": "A website where makers open their own storefront to list handmade items and buyers can browse and buy from many independent sellers.",
+  "currentWorkaround": "Sell at craft fairs and local shops, or list on a general auction site where handmade items get lost among mass-produced goods.",
+  "facts": [
+    "Plans to charge sellers small fees for listing items and on completed sales; buyers pay the seller's price.",
+    "A dominant general online auction marketplace already lets anyone sell items, including crafts.",
+    "Built in about two and a half months by a three-person web design company in Brooklyn.",
+    "Plans to reach first sellers through online craft communities and forums.",
+    "Sellers handle production and shipping themselves."
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "cases": [
+    {
+      "id": "commerce_three_dollar_goods_us",
+      "name": "US Online Store With Everything at One Low Price",
+      "market": "United States",
+      "launch": "2017-07",
+      "cutoff": "2017-06-30",
+      "domain": "commerce-social",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "US Online Store With Everything at One Low Price",
+        "targetUsers": "US households who buy everyday groceries, personal care and household goods and want healthier products for less.",
+        "coreOffer": "An online store selling its own unbranded food, household and personal care products, each at a single flat price of $3.",
+        "currentWorkaround": "Buy branded products or store brands at supermarkets, discount stores or large online retailers.",
+        "region": "United States",
+        "facts": [
+          "Every item is priced at $3 and sold under the company's own label with plain packaging.",
+          "Low-priced consumables make shipping a large share of each order's cost.",
+          "Supermarket store brands and large online retailers already sell cheap everyday goods.",
+          "Raised about $50 million in venture capital before launch.",
+          "Founded by an executive with a background in online communities and a consumer products entrepreneur."
+        ]
+      }
+    },
+    {
+      "id": "commerce_anonymous_friends_app_us",
+      "name": "US Anonymous Posting App Among Friends",
+      "market": "United States",
+      "launch": "2014-01",
+      "cutoff": "2013-12-31",
+      "domain": "commerce-social",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "US Anonymous Posting App Among Friends",
+        "targetUsers": "Smartphone users, starting with tech workers in Silicon Valley, who want to share thoughts without their name attached.",
+        "coreOffer": "A mobile app that shows anonymous posts from people in your phone contacts and their friends, so you know a friend wrote it but not which one.",
+        "currentWorkaround": "Post under your real name on social networks, or use public anonymous apps and confession sites.",
+        "region": "United States",
+        "facts": [
+          "Free to use; no revenue model at launch.",
+          "Another anonymous confession app already exists.",
+          "Founded by a former payments product lead and a former product manager at a large internet company.",
+          "Raised about $1.2 million in seed funding before launch.",
+          "Released first to a small circle in Silicon Valley, relying on word of mouth."
+        ]
+      }
+    },
+    {
+      "id": "commerce_live_stream_app_us",
+      "name": "US Live Video Streaming App for Social Followers",
+      "market": "United States",
+      "launch": "2015-02",
+      "cutoff": "2015-01-31",
+      "domain": "commerce-social",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "US Live Video Streaming App for Social Followers",
+        "targetUsers": "Smartphone users active on a large microblogging network who want to broadcast live video to their followers.",
+        "coreOffer": "A mobile app that broadcasts live video from the phone and notifies the user's followers on an existing social network the moment they go live.",
+        "currentWorkaround": "Post recorded videos to video sites or social networks after the fact.",
+        "region": "United States",
+        "facts": [
+          "Free to use; no revenue model at launch.",
+          "Depends on connecting to a large third-party social network's follower graph to reach viewers.",
+          "Built on back-end technology the team developed over two years for an earlier video product.",
+          "Plans to launch through a product discovery website and a large tech and media festival."
+        ]
+      }
+    },
+    {
+      "id": "commerce_proximity_photo_app_us",
+      "name": "US Proximity-Based Group Photo Sharing App",
+      "market": "United States",
+      "launch": "2011-03-24",
+      "cutoff": "2011-03-23",
+      "domain": "commerce-social",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "US Proximity-Based Group Photo Sharing App",
+        "targetUsers": "iPhone users at events and gatherings who want to see photos other people nearby are taking.",
+        "coreOffer": "A mobile app that groups photos taken by people physically near each other into a shared stream, without needing to add friends.",
+        "currentWorkaround": "Share photos on existing social networks with friends, or email them afterwards.",
+        "region": "United States",
+        "facts": [
+          "Free to use; no revenue model at launch.",
+          "The app is only useful when other users are nearby at the same time.",
+          "Raised $41 million before launch from venture investors and venture debt.",
+          "Bought its short domain name for $350,000.",
+          "Large social networks and photo-sharing apps already exist."
+        ]
+      }
+    },
+    {
+      "id": "commerce_campus_anonymous_feed_us",
+      "name": "US Location-Based Anonymous Feed for College Campuses",
+      "market": "United States",
+      "launch": "2013-11",
+      "cutoff": "2013-10-31",
+      "domain": "commerce-social",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "US Location-Based Anonymous Feed for College Campuses",
+        "targetUsers": "US college students who want to see and post campus gossip and jokes.",
+        "coreOffer": "A mobile app showing anonymous posts from people within a few miles, with upvotes and downvotes, so each campus gets its own feed.",
+        "currentWorkaround": "Campus forums, confession pages on social networks, or group chats.",
+        "region": "United States",
+        "facts": [
+          "Free to use; no revenue model at launch.",
+          "No account or real name required.",
+          "Built by two recent college graduates who learned to code iPhone apps in a class together.",
+          "Plans to grow campus by campus through students sharing it."
+        ]
+      }
+    },
+    {
+      "id": "commerce_random_photo_messenger_uk",
+      "name": "UK Photo Messaging App That Sends to Random Strangers",
+      "market": "United Kingdom",
+      "launch": "2014",
+      "cutoff": "2013-12-31",
+      "domain": "commerce-social",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "UK Photo Messaging App That Sends to Random Strangers",
+        "targetUsers": "Young smartphone users who want to meet and chat with new people around the world.",
+        "coreOffer": "A mobile app that sends a photo or message to about 50 random users worldwide; recipients can reply by chat or photo.",
+        "currentWorkaround": "Use photo messaging apps with existing friends, or random video chat websites.",
+        "region": "Global (UK-based)",
+        "facts": [
+          "Free to use; no revenue model at launch.",
+          "Made by a London startup that previously ran a social network for UK students.",
+          "Popular photo messaging apps already exist among friends.",
+          "Content is sent to strangers, so moderation of explicit material is a risk.",
+          "Plans heavy marketing, including promotional tours."
+        ]
+      }
+    },
+    {
+      "id": "commerce_android_microconsole_us",
+      "name": "US $99 Android TV Game Console",
+      "market": "United States",
+      "launch": "2013-06-25",
+      "cutoff": "2013-06-24",
+      "domain": "commerce-social",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "US $99 Android TV Game Console",
+        "targetUsers": "Casual and indie-game players who want cheap games on their TV, and independent game developers.",
+        "coreOffer": "A small, low-cost game console running Android that plugs into a TV, where every game offers some free play and any owner can develop games without licence fees.",
+        "currentWorkaround": "Play on major home consoles, PCs, or smartphones and tablets.",
+        "region": "United States",
+        "facts": [
+          "The console sells for $99 as a one-time hardware purchase.",
+          "Games on the store must offer a free trial, free play or optional in-game purchases.",
+          "Raised about $8.5 million from backers on a crowdfunding site in 2012.",
+          "Units shipped to crowdfunding backers in March 2013, before retail release.",
+          "Competes with established home consoles and with mobile games on phones and tablets."
+        ]
+      }
+    },
+    {
+      "id": "commerce_on_demand_shipping_us",
+      "name": "US On-Demand Pickup, Packing and Shipping App",
+      "market": "United States",
+      "launch": "2014",
+      "cutoff": "2013-12-31",
+      "domain": "commerce-social",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "US On-Demand Pickup, Packing and Shipping App",
+        "targetUsers": "People in San Francisco who need to ship packages and dislike going to the post office.",
+        "coreOffer": "A smartphone app where users photograph an item, a courier picks it up within minutes, and the company packs it and ships it through the cheapest major carrier.",
+        "currentWorkaround": "Pack the item yourself and queue at a post office or a shipping store.",
+        "region": "San Francisco, United States",
+        "facts": [
+          "Plans to charge a small pickup fee on top of postage; packing is included.",
+          "Couriers and packing staff are a large share of the cost of each shipment.",
+          "Post offices and shipping stores are the main alternative.",
+          "Raised about $2.1 million in seed funding before launch.",
+          "Launches in one city first."
+        ]
+      }
+    }
+  ]
+}

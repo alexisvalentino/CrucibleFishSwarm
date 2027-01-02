@@ -1,0 +1,16 @@
+{
+  "n": 151,
+  "market": "United States",
+  "launchYear": "2006",
+  "idea": "Browser-based drag-and-drop website builder",
+  "targetUsers": "Small businesses and individuals who want a simple website without hiring a developer or learning HTML.",
+  "coreOffer": "A web app where users build multipage websites by dragging text, images, maps and other elements onto pages, then publish to hosted servers or download the files.",
+  "currentWorkaround": "Hiring a web designer, using desktop HTML editors, or basic free page creators with limited layouts.",
+  "facts": [
+    "Built by a small team of university students in their dorm.",
+    "Free to use at launch with hosting included; no paid tier yet.",
+    "Uses an Ajax interface, so editing happens in the browser with no software to install.",
+    "Competes with a free page creator from a large search company and other online site builders.",
+    "Opens as a private beta that limits new sign-ups while capacity grows."
+  ]
+}

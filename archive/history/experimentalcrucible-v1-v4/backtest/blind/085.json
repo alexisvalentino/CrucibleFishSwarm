@@ -1,0 +1,16 @@
+{
+  "n": 85,
+  "market": "United States",
+  "launchYear": "2012",
+  "idea": "US Instant Online Booking for Home Cleaners and Handymen",
+  "targetUsers": "Busy urban renters and homeowners, starting in Boston and New York, who need recurring cleaning or small household repairs.",
+  "coreOffer": "A website where customers instantly book a vetted, pre-approved cleaner or handyman for a set time at an upfront price.",
+  "currentWorkaround": "Call local cleaning agencies or independent handymen found through referrals or classified ads, and negotiate price and time by phone.",
+  "facts": [
+    "Customers book and pay online; the work is done by independent professionals.",
+    "Professionals are screened before they can take bookings.",
+    "Pitched as an instant-booking service rather than an errand marketplace where workers bid.",
+    "Existing errand marketplaces and traditional cleaning agencies already serve the market.",
+    "Incubated at a university innovation lab."
+  ]
+}

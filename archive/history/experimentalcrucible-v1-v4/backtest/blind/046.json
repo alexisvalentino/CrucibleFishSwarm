@@ -1,0 +1,12 @@
+{
+  "n": 46,
+  "market": "Indonesia",
+  "launchYear": "2011",
+  "idea": "Indonesia Brand-Merchant Online Mall",
+  "targetUsers": "Indonesian urban shoppers who want to buy branded goods online from established retailers rather than unknown individual sellers.",
+  "coreOffer": "A B2C online mall backed by a large domestic conglomerate where official brands and retailers sell electronics, gadgets, fashion and household goods with home delivery.",
+  "currentWorkaround": "Shopping in physical malls and retail chains, or buying from individual sellers on forums and C2C sites.",
+  "facts": [
+    "Price at launch: Shoppers pay only for goods; no recurring service fee is documented, so 0 with priceKnown false (no currency conversion needed)."
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "cases": [
+    {
+      "id": "saas_hosted_git_code_hosting",
+      "name": "Hosted Git Code Repository Service",
+      "market": "Global",
+      "launch": "2008-04-10",
+      "cutoff": "2008-04-09",
+      "domain": "saas",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Hosted Git Code Repository Service",
+        "targetUsers": "Software developers and small teams who use the Git version control system.",
+        "coreOffer": "A website that hosts Git repositories, with browsing, forking and social features around code.",
+        "currentWorkaround": "Run a self-hosted Git server or use older hosts built around other version control systems.",
+        "region": "Global, English-speaking developers first",
+        "facts": [
+          "Free accounts for public open-source repositories; monthly paid plans for private repositories.",
+          "Individual developers and small companies pay by card for private hosting.",
+          "Competing code hosts at launch include SourceForge and Google Code.",
+          "The founders are self-funded with no outside investment.",
+          "Has run as an invite-only beta for a few months before public launch."
+        ]
+      }
+    },
+    {
+      "id": "saas_cloud_telephony_api",
+      "name": "Cloud Telephony API for Developers",
+      "market": "United States",
+      "launch": "2008-11-20",
+      "cutoff": "2008-11-19",
+      "domain": "saas",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Cloud Telephony API for Developers",
+        "targetUsers": "Software developers who want to add phone calls to web applications.",
+        "coreOffer": "A hosted web API to make and receive phone calls from code, with no telecom hardware.",
+        "currentWorkaround": "Buy on-premise phone systems or sign contracts with telecom carriers and integrate their equipment.",
+        "region": "United States",
+        "facts": [
+          "Charges pay-as-you-go per minute of call usage, with no contracts or setup fees.",
+          "Developers and the companies they work for pay for usage.",
+          "Incumbents are telecom carriers and on-premise phone and IVR system vendors.",
+          "Plans to reach first users through developer evangelism and hackathons."
+        ]
+      }
+    },
+    {
+      "id": "saas_team_chat_searchable",
+      "name": "Searchable Team Messaging App",
+      "market": "United States",
+      "launch": "2013-08-14",
+      "cutoff": "2013-08-13",
+      "domain": "saas",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Searchable Team Messaging App",
+        "targetUsers": "Teams inside companies that coordinate work over email and chat.",
+        "coreOffer": "A hosted team chat with channels, file sharing and search across all past messages and integrations.",
+        "currentWorkaround": "Internal email threads, IRC servers or existing hosted team chat tools.",
+        "region": "United States, then global",
+        "facts": [
+          "Freemium: free tier with limited message search history; paid plans charge per user per month.",
+          "Companies pay for their teams.",
+          "Competitors at launch include HipChat, Campfire and Yammer.",
+          "The company holds venture funding raised before launch.",
+          "Has been tested in a closed preview with a small set of friendly companies."
+        ]
+      }
+    },
+    {
+      "id": "saas_enterprise_microblog",
+      "name": "Private Company Microblogging Network",
+      "market": "United States",
+      "launch": "2008-09-08",
+      "cutoff": "2008-09-07",
+      "domain": "saas",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Private Company Microblogging Network",
+        "targetUsers": "Employees of companies who want short status updates shared inside the company.",
+        "coreOffer": "A private short-message feed for each company, joinable only by people with that company's email domain.",
+        "currentWorkaround": "Internal email, intranet pages and meetings.",
+        "region": "United States, then global",
+        "facts": [
+          "Free for employees to join; the company pays per user for admin and security controls.",
+          "Access to a network is limited to verified company email addresses.",
+          "Alternatives at launch are internal email, intranet portals and public microblogging services.",
+          "Plans to launch at a startup conference competition to reach first users."
+        ]
+      }
+    },
+    {
+      "id": "saas_cloud_video_meetings",
+      "name": "Cloud Video Meeting Service",
+      "market": "United States",
+      "launch": "2013-01-25",
+      "cutoff": "2013-01-24",
+      "domain": "saas",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Cloud Video Meeting Service",
+        "targetUsers": "Businesses that run remote meetings, sales calls and training.",
+        "coreOffer": "Cloud-hosted HD video meetings with up to 25 video participants across desktop and mobile.",
+        "currentWorkaround": "Established web conferencing tools, phone bridges and consumer video chat apps.",
+        "region": "United States, then global",
+        "facts": [
+          "Free plan plus paid subscription plans for meeting hosts.",
+          "Businesses pay per host account.",
+          "Competitors at launch include WebEx, GoToMeeting, Skype and Google Hangouts.",
+          "A beta allowing up to 15 video participants has run since August 2012.",
+          "Is closing a USD 6 million Series A round at launch."
+        ]
+      }
+    },
+    {
+      "id": "saas_realtime_collab_text_editor",
+      "name": "Real-Time Collaborative Web Text Editor",
+      "market": "United States",
+      "launch": "2008-11-19",
+      "cutoff": "2008-11-18",
+      "domain": "saas",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Real-Time Collaborative Web Text Editor",
+        "targetUsers": "Teams and individuals who write documents or code notes together.",
+        "coreOffer": "A web document that several people edit at once, seeing each keystroke live, with a chat sidebar and history slider.",
+        "currentWorkaround": "Email documents back and forth, use wikis, or use web editors that only sync every few seconds.",
+        "region": "United States, then global",
+        "facts": [
+          "Anyone can create a document with its own URL without an account.",
+          "Existing web editors at launch only achieve near-real-time sync; true real-time editing exists only in desktop apps.",
+          "Built in JavaScript on the founders' own web application platform.",
+          "Founded by a small team that includes former Google employees."
+        ]
+      }
+    },
+    {
+      "id": "saas_realtime_json_database",
+      "name": "Open-Source Real-Time JSON Database",
+      "market": "Global",
+      "launch": "2012-11-09",
+      "cutoff": "2012-11-08",
+      "domain": "saas",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Open-Source Real-Time JSON Database",
+        "targetUsers": "Application developers who store JSON documents and want a distributed database.",
+        "coreOffer": "A distributed document database storing JSON with an embedded query language, joins and a web admin console.",
+        "currentWorkaround": "Use other document databases or relational databases.",
+        "region": "Global",
+        "facts": [
+          "Software is free and open source; the company plans to earn from commercial support.",
+          "Developers adopt it free; companies running it in production would pay for support.",
+          "Competitors at launch include MongoDB, CouchDB and Cassandra.",
+          "Seed funded by a startup accelerator in 2009.",
+          "Reaches developers through its open-source code on GitHub and developer forums."
+        ]
+      }
+    },
+    {
+      "id": "saas_private_cloud_appliance",
+      "name": "Private Cloud Controller Appliance",
+      "market": "United States",
+      "launch": "2013-04-02",
+      "cutoff": "2013-04-01",
+      "domain": "saas",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Private Cloud Controller Appliance",
+        "targetUsers": "Enterprise IT departments that want cloud-style infrastructure in their own data centres.",
+        "coreOffer": "A hardware controller plus software that turns racks of commodity servers into a private cloud based on OpenStack.",
+        "currentWorkaround": "Build OpenStack in-house, license virtualization software, or rent public cloud.",
+        "region": "United States",
+        "facts": [
+          "Sold to enterprises as a hardware appliance bundled with its software.",
+          "Enterprise IT budgets pay.",
+          "Competitors at launch include VMware, public cloud providers and other OpenStack distributions.",
+          "Raised USD 25 million in a Series B round in 2012 before launch.",
+          "Team includes engineers who wrote parts of OpenStack."
+        ]
+      }
+    },
+    {
+      "id": "saas_irc_business_chat",
+      "name": "Hosted IRC-Based Business Chat",
+      "market": "United States",
+      "launch": "2012-01-10",
+      "cutoff": "2012-01-09",
+      "domain": "saas",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Hosted IRC-Based Business Chat",
+        "targetUsers": "Software and tech teams that use IRC-style group chat at work.",
+        "coreOffer": "Private hosted group chat for companies, built on the IRC protocol so existing IRC clients still work.",
+        "currentWorkaround": "Run a private IRC server or use other hosted team chat services.",
+        "region": "United States",
+        "facts": [
+          "Charges companies a monthly subscription for private chat.",
+          "Business teams pay.",
+          "Competitors at launch include Campfire and HipChat.",
+          "Built by a small team pivoting from a public topic-based chat site.",
+          "Plans to reach first users among existing users of its earlier chat product."
+        ]
+      }
+    },
+    {
+      "id": "saas_acid_keyvalue_database",
+      "name": "Distributed ACID Key-Value Database",
+      "market": "United States",
+      "launch": "2013-08-20",
+      "cutoff": "2013-08-19",
+      "domain": "saas",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Distributed ACID Key-Value Database",
+        "targetUsers": "Developers and companies needing a scalable database with full transactions.",
+        "coreOffer": "A distributed ordered key-value store with multi-key ACID transactions and data models added as layers.",
+        "currentWorkaround": "Use NoSQL databases without transactions or scale up relational databases.",
+        "region": "United States, then global",
+        "facts": [
+          "Free to download for smaller clusters; paid commercial licence for larger production deployments.",
+          "Companies running it in production pay.",
+          "Competitors at launch include Cassandra, MongoDB, Riak and relational databases.",
+          "An alpha programme ran from January 2012 and a public beta from March 2013.",
+          "Founded in 2009 by former executives of an analytics software company."
+        ]
+      }
+    }
+  ]
+}

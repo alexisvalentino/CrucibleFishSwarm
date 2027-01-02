@@ -1,0 +1,12 @@
+{
+  "n": 94,
+  "market": "Singapore",
+  "launchYear": "2007",
+  "idea": "Singapore Online Property Listings Portal",
+  "targetUsers": "People in Singapore looking to buy or rent a home, and the property agents who list homes for them.",
+  "coreOffer": "A website where home seekers search property listings posted by agents, free to browse, with agents paying to list.",
+  "currentWorkaround": "Newspaper classified ads, agent networks, word of mouth and walking around estates.",
+  "facts": [
+    "Price at launch: No recurring fee for home seekers is documented in the sources fetched; agent listing fees are paid by agents, not the consumer, so 0 with priceKnown false and no currency conversion needed."
+  ]
+}

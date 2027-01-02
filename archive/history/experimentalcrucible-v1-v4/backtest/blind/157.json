@@ -1,0 +1,12 @@
+{
+  "n": 157,
+  "market": "Indonesia",
+  "launchYear": "2015",
+  "idea": "Indonesia Foreign-Backed Electronics-First Online Retailer",
+  "targetUsers": "Indonesian urban shoppers looking for genuine electronics and gadgets, including newly released devices that are hard to find locally.",
+  "coreOffer": "An online retailer, backed by a large Chinese e-commerce company, selling authentic gadgets and electronics from its own inventory with its own delivery, planning to add more categories.",
+  "currentWorkaround": "Buying at electronics malls and shops, or on existing local marketplaces and online stores where authenticity varies.",
+  "facts": [
+    "Price at launch: Shoppers pay for goods only; no recurring service fee is documented, so 0 with priceKnown false (no currency conversion needed)."
+  ]
+}

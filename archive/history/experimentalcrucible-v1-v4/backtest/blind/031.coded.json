@@ -1,0 +1,33 @@
+{
+    "n":  31,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  25,
+                   "free":  false,
+                   "frequency":  "rarely",
+                   "pain":  "medium",
+                   "switching":  "hard",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "data"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "heavy",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Drivers buy insurance.",
+                "pricePerMonth":  "About 833 miles/month at ~3 cents, base rate not stated: ~USD 25.",
+                "free":  "Premiums paid.",
+                "frequency":  "Insurance is rarely.",
+                "pain":  "Overpaying about USD 400/year, but standard insurance works; medium.",
+                "switching":  "Requires installing a device and an insurance contract.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Tracks driving data.",
+                "competition":  "Standard car insurers dominate.",
+                "regulation":  "Insurance needs state approval.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Earns a cut of premiums, rate not stated."
+            }
+}

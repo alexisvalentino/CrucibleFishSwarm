@@ -1,0 +1,33 @@
+{
+    "n":  87,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "money"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "heavy",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Retail savers invest.",
+                "pricePerMonth":  "No fee to investors stated.",
+                "free":  "No user fee stated.",
+                "frequency":  "Investing is monthly.",
+                "pain":  "Not stated.",
+                "switching":  "Not stated.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Investors\u0027 money is lent out through the platform.",
+                "competition":  "Banks and other online P2P lenders already compete.",
+                "regulation":  "Lending is a licensed financial activity.",
+                "subsidy":  "High returns are promised but below-cost pricing is not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

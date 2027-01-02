@@ -1,0 +1,35 @@
+{
+    "n":  120,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "rarely",
+                   "pain":  "medium",
+                   "switching":  "hard",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "health",
+                                      "money",
+                                      "data"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "heavy",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Mostly individuals buying their own plans.",
+                "pricePerMonth":  "Premium amount not stated.",
+                "free":  "Members pay premiums.",
+                "frequency":  "Insurance is coded rarely.",
+                "pain":  "Insurance is needed but the workaround works.",
+                "switching":  "Switching means signing a new insurance contract.",
+                "channel":  "Not stated; selling on the exchange is not described as how users are reached.",
+                "trustKinds":  "Health care coverage with premiums and personal health data.",
+                "competition":  "Large established insurers compete in the same counties.",
+                "regulation":  "Health insurer licensing applies.",
+                "subsidy":  "Low rates not stated as below cost.",
+                "unitEconomics":  "Not stated."
+            }
+}

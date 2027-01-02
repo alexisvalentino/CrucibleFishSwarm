@@ -1,0 +1,33 @@
+{
+    "n":  114,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "community",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Individual men subscribe.",
+                "pricePerMonth":  "Monthly membership amount not stated.",
+                "free":  "A recurring fee is charged.",
+                "frequency":  "A refill arrives and is used monthly.",
+                "pain":  "Branded cartridges are costly but available.",
+                "switching":  "Sign up with nothing to move.",
+                "channel":  "Plans a self-produced online launch video to spread among viewers.",
+                "trustKinds":  "None of the trust kinds apply.",
+                "competition":  "Two large companies dominate cartridge sales.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Prices are below big brands but not stated as below cost.",
+                "unitEconomics":  "Not stated."
+            }
+}

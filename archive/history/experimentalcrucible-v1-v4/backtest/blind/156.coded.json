@@ -1,0 +1,33 @@
+{
+    "n":  156,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "rarely",
+                   "pain":  "high",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "health"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Adults buying glasses.",
+                "pricePerMonth":  "Price amount not stated, coded 0.",
+                "free":  "One-time purchases.",
+                "frequency":  "Glasses replaced every year or two.",
+                "pain":  "Optical shops charge several hundred dollars each time.",
+                "switching":  "Must supply a prescription and buy online; some.",
+                "channel":  "Fashion press and charity publicity are not a listed channel; unsure.",
+                "trustKinds":  "Prescription eyewear is health care.",
+                "competition":  "A few large companies control optical retail.",
+                "regulation":  "Prescription eyewear rules, no licence stated.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Lower costs claimed but no margin stated."
+            }
+}

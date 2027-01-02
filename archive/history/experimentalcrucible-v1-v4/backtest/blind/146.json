@@ -1,0 +1,14 @@
+{
+  "n": 146,
+  "market": "United States",
+  "launchYear": "2013",
+  "idea": "US on-demand delivery from local restaurants that do not deliver",
+  "targetUsers": "Residents and students in a suburban town who want food from local restaurants delivered to their door.",
+  "coreOffer": "Order from nearby restaurants that have no delivery staff; independent drivers pick up the food and bring it to the customer.",
+  "currentWorkaround": "Pick the food up in person, or order only from the few restaurants that run their own delivery.",
+  "facts": [
+    "Started by university students as a simple website for one town.",
+    "The customer pays for the food; how the service charges is not stated.",
+    "Existing ordering sites mostly list restaurants that already deliver with their own staff."
+  ]
+}

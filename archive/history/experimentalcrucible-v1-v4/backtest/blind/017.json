@@ -1,0 +1,16 @@
+{
+  "n": 17,
+  "market": "United States",
+  "launchYear": "2009",
+  "idea": "Small wearable that tracks steps, calories and sleep and uploads the data wirelessly",
+  "targetUsers": "Adults who want to be more active, lose weight or understand their sleep without logging everything by hand.",
+  "coreOffer": "A small clip-on sensor worn all day and night that counts steps, distance, calories burned and sleep, and uploads the data to a website where users track goals over time.",
+  "currentWorkaround": "Basic pedometers, paper or spreadsheet food and exercise logs, and gym equipment readouts.",
+  "facts": [
+    "One-time purchase of the device; the companion website shows the user's data and goals.",
+    "Founded in 2007 by two engineers in San Francisco; first product, built after about two years of development.",
+    "Shown publicly at a large startup launch conference in 2008, where it placed second.",
+    "Competes with cheap mechanical and digital pedometers and with heart-rate watches aimed at serious athletes.",
+    "Sold directly to consumers who pay for the device themselves."
+  ]
+}

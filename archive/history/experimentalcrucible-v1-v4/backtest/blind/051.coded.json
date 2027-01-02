@@ -1,0 +1,33 @@
+{
+    "n":  51,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "children"
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "good"
+               },
+    "why":  {
+                "buyer":  "Parents and students pay.",
+                "pricePerMonth":  "About 20% of lesson fees, order value not stated, so 0.",
+                "free":  "Lesson payments include the platform share.",
+                "frequency":  "Lessons are weekly.",
+                "pain":  "Offline centres and word of mouth work, so medium.",
+                "switching":  "Booking a new tutor takes more than a quick try.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Tutoring school students involves children.",
+                "competition":  "Alternatives are local offline centres.",
+                "regulation":  "No licence stated.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "A 20% take rate is stated."
+            }
+}

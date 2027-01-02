@@ -1,0 +1,16 @@
+{
+  "n": 45,
+  "market": "United States",
+  "launchYear": "2013",
+  "idea": "Cloud Video Meeting Service",
+  "targetUsers": "Businesses that run remote meetings, sales calls and training.",
+  "coreOffer": "Cloud-hosted HD video meetings with up to 25 video participants across desktop and mobile.",
+  "currentWorkaround": "Established web conferencing tools, phone bridges and consumer video chat apps.",
+  "facts": [
+    "Free plan plus paid subscription plans for meeting hosts.",
+    "Businesses pay per host account.",
+    "Competitors at launch include WebEx, GoToMeeting, Skype and Google Hangouts.",
+    "A beta allowing up to 15 video participants has run since August 2012.",
+    "Is closing a USD 6 million Series A round at launch."
+  ]
+}

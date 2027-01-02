@@ -1,0 +1,33 @@
+{
+    "n":  41,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "rarely",
+                   "pain":  "medium",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "good"
+               },
+    "why":  {
+                "buyer":  "Dog owners book and pay for sitting.",
+                "pricePerMonth":  "Commission per booking but no amount stated, so 0.",
+                "free":  "Owners pay a booking that includes the platform commission.",
+                "frequency":  "Needed when owners travel, which is rare.",
+                "pain":  "Kennels and friends are workable alternatives, so medium.",
+                "switching":  "Booking a stranger to keep the dog takes more than a quick try but nothing to move.",
+                "channel":  "The pitch competition win is not a stated user channel; not stated.",
+                "trustKinds":  "Dog stays in the sitter\u0027s home and checkout is ordinary, so none apply.",
+                "competition":  "Alternatives are local kennels and friends.",
+                "regulation":  "No licence or permit stated.",
+                "subsidy":  "No below-cost pricing stated.",
+                "unitEconomics":  "A commission on each booking is stated."
+            }
+}

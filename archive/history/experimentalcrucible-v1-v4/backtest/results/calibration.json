@@ -1,0 +1,832 @@
+{
+  "scoredAt": "2026-12-13T19:21:26.918Z",
+  "n": 158,
+  "positives": 82,
+  "distinctEnginePredictions": 38,
+  "cv": {
+    "k": 5,
+    "repeats": 20,
+    "lambda": 1,
+    "seed": 20261213,
+    "bootstrap": 2000
+  },
+  "answers": {
+    "lambda": 5,
+    "cuts": [
+      0.4,
+      0.6
+    ]
+  },
+  "models": [
+    {
+      "model": "engine-raw",
+      "auc": 0.481,
+      "auc90": [
+        0.405,
+        0.558
+      ],
+      "brier": null,
+      "baseRateBrier": 0.25
+    },
+    {
+      "model": "engine-calibrated",
+      "auc": 0.424,
+      "auc90": [
+        0.204,
+        0.335
+      ],
+      "brier": 0.253,
+      "baseRateBrier": 0.25
+    },
+    {
+      "model": "inputs",
+      "auc": 0.663,
+      "auc90": [
+        0.599,
+        0.74
+      ],
+      "brier": 0.25,
+      "baseRateBrier": 0.25
+    },
+    {
+      "model": "answers",
+      "auc": 0.671,
+      "auc90": [
+        0.604,
+        0.739
+      ],
+      "brier": 0.232,
+      "baseRateBrier": 0.25
+    }
+  ],
+  "calibration": [
+    {
+      "range": "0–30%",
+      "cases": 25,
+      "meanPredicted": 0.2145305310721538,
+      "shareGood": 0.28
+    },
+    {
+      "range": "30–45%",
+      "cases": 39,
+      "meanPredicted": 0.37253262596747616,
+      "shareGood": 0.38461538461538464
+    },
+    {
+      "range": "45–55%",
+      "cases": 17,
+      "meanPredicted": 0.5006654313628504,
+      "shareGood": 0.5882352941176471
+    },
+    {
+      "range": "55–70%",
+      "cases": 48,
+      "meanPredicted": 0.627605674327341,
+      "shareGood": 0.625
+    },
+    {
+      "range": "70–100%",
+      "cases": 29,
+      "meanPredicted": 0.7986454747702934,
+      "shareGood": 0.6896551724137931
+    }
+  ],
+  "verdictBands": {
+    "weak": {
+      "cases": 51,
+      "good": 16
+    },
+    "tossup": {
+      "cases": 46,
+      "good": 27
+    },
+    "promising": {
+      "cases": 61,
+      "good": 39
+    }
+  },
+  "byDomain": {
+    "southeast-asia": {
+      "n": 10,
+      "auc": 0.68
+    },
+    "commerce": {
+      "n": 6,
+      "auc": 0
+    },
+    "fintech-media": {
+      "n": 6,
+      "auc": 0.556
+    },
+    "mobility": {
+      "n": 6,
+      "auc": 0.667
+    },
+    "services": {
+      "n": 6,
+      "auc": 0.778
+    },
+    "commerce-social": {
+      "n": 24,
+      "auc": 0.844
+    },
+    "consumer-subscriptions": {
+      "n": 30,
+      "auc": 0.747
+    },
+    "fintech": {
+      "n": 20,
+      "auc": 0.84
+    },
+    "health": {
+      "n": 10,
+      "auc": 0.8
+    },
+    "market": {
+      "n": 20,
+      "auc": 0.78
+    },
+    "saas": {
+      "n": 20,
+      "auc": 0.25
+    }
+  },
+  "gate": {
+    "model": "answers",
+    "passes": true,
+    "rule": "Show a verdict only if the held-out AUC 90% interval is above 0.5."
+  },
+  "weightsFittedOnAll": {
+    "engine": 0.291,
+    "buyer=smb": -0.102,
+    "buyer=enterprise": 0.013,
+    "buyer=developer": -0.137,
+    "frequency=daily": 0.024,
+    "frequency=monthly": 0.316,
+    "frequency=rarely": 0.131,
+    "pain=low": -0.537,
+    "pain=high": 0.569,
+    "switching=easy": 0.783,
+    "switching=hard": 0.558,
+    "channel=warm": 0.012,
+    "channel=community": 0.136,
+    "channel=paid": 0.452,
+    "channel=sales": -0.015,
+    "competition=none": -0.332,
+    "competition=strong": -0.259,
+    "regulation=some": -0.288,
+    "regulation=heavy": 0.246,
+    "unitEconomics=good": 0.819,
+    "unitEconomics=thin": -0.59,
+    "trustKinds": -0.013,
+    "free": 0.01,
+    "subsidy": -0.34
+  },
+  "answersWeights": {
+    "pain": 0.542,
+    "unitEconomics": 0.601,
+    "subsidy": -0.333,
+    "competition=strong": -0.149,
+    "buyer=smb": -0.069,
+    "buyer=enterprise": 0.03,
+    "buyer=developer": -0.055,
+    "frequency": -0.114,
+    "free": 0.169,
+    "channel=paid": 0.358,
+    "channel=sales": -0.033
+  },
+  "heldOut": {
+    "grab_mytaksi": {
+      "p": 0.661,
+      "y": 1
+    },
+    "carousell": {
+      "p": 0.689,
+      "y": 1
+    },
+    "redmart": {
+      "p": 0.603,
+      "y": 1
+    },
+    "shopee": {
+      "p": 0.698,
+      "y": 1
+    },
+    "viu_my": {
+      "p": 0.297,
+      "y": 1
+    },
+    "honestbee": {
+      "p": 0.313,
+      "y": 0
+    },
+    "qlapa": {
+      "p": 0.432,
+      "y": 0
+    },
+    "razer_pay": {
+      "p": 0.683,
+      "y": 0
+    },
+    "zipster": {
+      "p": 0.647,
+      "y": 0
+    },
+    "hooq_ph": {
+      "p": 0.378,
+      "y": 0
+    },
+    "lazada": {
+      "p": 0.693,
+      "y": 1
+    },
+    "tokopedia": {
+      "p": 0.692,
+      "y": 1
+    },
+    "blibli": {
+      "p": 0.692,
+      "y": 1
+    },
+    "sale_stock_sorabel": {
+      "p": 0.751,
+      "y": 0
+    },
+    "jd_id": {
+      "p": 0.717,
+      "y": 0
+    },
+    "rakuten_belanja_online": {
+      "p": 0.716,
+      "y": 0
+    },
+    "touch_n_go_ewallet": {
+      "p": 0.614,
+      "y": 1
+    },
+    "stashaway": {
+      "p": 0.616,
+      "y": 1
+    },
+    "joox_malaysia": {
+      "p": 0.336,
+      "y": 1
+    },
+    "hodlnaut": {
+      "p": 0.727,
+      "y": 0
+    },
+    "zipmex_thailand": {
+      "p": 0.349,
+      "y": 0
+    },
+    "tiktok_music_indonesia": {
+      "p": 0.287,
+      "y": 0
+    },
+    "gojek": {
+      "p": 0.663,
+      "y": 1
+    },
+    "line_man": {
+      "p": 0.598,
+      "y": 1
+    },
+    "xanh_sm": {
+      "p": 0.523,
+      "y": 1
+    },
+    "obike": {
+      "p": 0.591,
+      "y": 0
+    },
+    "baemin_vietnam": {
+      "p": 0.065,
+      "y": 0
+    },
+    "goviet": {
+      "p": 0.634,
+      "y": 0
+    },
+    "propertyguru": {
+      "p": 0.717,
+      "y": 1
+    },
+    "halodoc": {
+      "p": 0.868,
+      "y": 1
+    },
+    "ruangguru": {
+      "p": 0.866,
+      "y": 1
+    },
+    "airy_rooms": {
+      "p": 0.757,
+      "y": 0
+    },
+    "kaodim": {
+      "p": 0.76,
+      "y": 0
+    },
+    "lyka": {
+      "p": 0.117,
+      "y": 0
+    },
+    "commerce_razor_subscription_us": {
+      "p": 0.544,
+      "y": 1
+    },
+    "commerce_online_pet_supplies_us": {
+      "p": 0.238,
+      "y": 1
+    },
+    "commerce_d2c_eyeglasses_us": {
+      "p": 0.774,
+      "y": 1
+    },
+    "commerce_online_menswear_pants_us": {
+      "p": 0.649,
+      "y": 1
+    },
+    "commerce_handmade_marketplace_us": {
+      "p": 0.767,
+      "y": 1
+    },
+    "commerce_online_shoe_store_de": {
+      "p": 0.633,
+      "y": 1
+    },
+    "commerce_social_resale_app_uk": {
+      "p": 0.751,
+      "y": 1
+    },
+    "commerce_closet_resale_app_us": {
+      "p": 0.622,
+      "y": 1
+    },
+    "commerce_clothing_resale_site_lt": {
+      "p": 0.46,
+      "y": 1
+    },
+    "commerce_flea_market_app_jp": {
+      "p": 0.475,
+      "y": 1
+    },
+    "commerce_online_beauty_retailer_in": {
+      "p": 0.908,
+      "y": 1
+    },
+    "commerce_flash_sale_kids_us": {
+      "p": 0.478,
+      "y": 1
+    },
+    "commerce_mobile_strategy_game_fi": {
+      "p": 0.733,
+      "y": 1
+    },
+    "commerce_mobile_messenger_kr": {
+      "p": 0.642,
+      "y": 1
+    },
+    "commerce_gamer_voice_chat_us": {
+      "p": 0.641,
+      "y": 1
+    },
+    "commerce_connected_juicer_us": {
+      "p": 0.292,
+      "y": 0
+    },
+    "commerce_three_dollar_goods_us": {
+      "p": 0.134,
+      "y": 0
+    },
+    "commerce_anonymous_friends_app_us": {
+      "p": 0.439,
+      "y": 0
+    },
+    "commerce_live_stream_app_us": {
+      "p": 0.425,
+      "y": 0
+    },
+    "commerce_proximity_photo_app_us": {
+      "p": 0.405,
+      "y": 0
+    },
+    "commerce_campus_anonymous_feed_us": {
+      "p": 0.448,
+      "y": 0
+    },
+    "commerce_random_photo_messenger_uk": {
+      "p": 0.895,
+      "y": 0
+    },
+    "commerce_android_microconsole_us": {
+      "p": 0.323,
+      "y": 0
+    },
+    "commerce_on_demand_shipping_us": {
+      "p": 0.283,
+      "y": 0
+    },
+    "consumer_mena_music_streaming": {
+      "p": 0.393,
+      "y": 1
+    },
+    "consumer_uk_magazine_subscription_app": {
+      "p": 0.356,
+      "y": 1
+    },
+    "consumer_community_language_learning_site": {
+      "p": 0.67,
+      "y": 1
+    },
+    "consumer_web_calorie_tracker": {
+      "p": 0.637,
+      "y": 1
+    },
+    "consumer_austria_gps_fitness_apps": {
+      "p": 0.448,
+      "y": 1
+    },
+    "consumer_us_webcomics_platform": {
+      "p": 0.355,
+      "y": 1
+    },
+    "consumer_indoor_cycling_virtual_world": {
+      "p": 0.371,
+      "y": 1
+    },
+    "consumer_social_gps_ride_tracker": {
+      "p": 0.433,
+      "y": 1
+    },
+    "consumer_meditation_sleep_app_us": {
+      "p": 0.413,
+      "y": 1
+    },
+    "consumer_mindfulness_app_uk": {
+      "p": 0.326,
+      "y": 1
+    },
+    "consumer_free_gamified_language_app": {
+      "p": 0.597,
+      "y": 1
+    },
+    "consumer_connected_spin_bike_classes": {
+      "p": 0.23,
+      "y": 1
+    },
+    "consumer_swedish_audiobook_streaming": {
+      "p": 0.363,
+      "y": 1
+    },
+    "consumer_french_free_music_streaming": {
+      "p": 0.403,
+      "y": 1
+    },
+    "consumer_china_licensed_video_site": {
+      "p": 0.371,
+      "y": 1
+    },
+    "consumer_mobile_short_form_premium_video": {
+      "p": 0.308,
+      "y": 0
+    },
+    "consumer_ebook_unlimited_subscription": {
+      "p": 0.319,
+      "y": 0
+    },
+    "consumer_comedy_streaming_service": {
+      "p": 0.311,
+      "y": 0
+    },
+    "consumer_early_access_creator_video": {
+      "p": 0.312,
+      "y": 0
+    },
+    "consumer_arthouse_film_streaming": {
+      "p": 0.383,
+      "y": 0
+    },
+    "consumer_tablet_only_daily_newspaper": {
+      "p": 0.284,
+      "y": 0
+    },
+    "consumer_cloud_antenna_tv_streaming": {
+      "p": 0.516,
+      "y": 0
+    },
+    "consumer_canada_telco_svod": {
+      "p": 0.334,
+      "y": 0
+    },
+    "consumer_mass_market_music_streaming_uk": {
+      "p": 0.295,
+      "y": 0
+    },
+    "consumer_music_streaming_blog_network": {
+      "p": 0.292,
+      "y": 0
+    },
+    "consumer_kiosk_bundled_streaming": {
+      "p": 0.317,
+      "y": 0
+    },
+    "consumer_console_live_tv_streaming": {
+      "p": 0.539,
+      "y": 0
+    },
+    "consumer_cloud_game_streaming_premium": {
+      "p": 0.332,
+      "y": 0
+    },
+    "consumer_cloud_gaming_service_2010": {
+      "p": 0.327,
+      "y": 0
+    },
+    "consumer_photo_backup_organizer": {
+      "p": 0.543,
+      "y": 0
+    },
+    "fintech_us_free_money_aggregator": {
+      "p": 0.906,
+      "y": 1
+    },
+    "fintech_us_robo_adviser": {
+      "p": 0.861,
+      "y": 1
+    },
+    "fintech_us_free_stock_trading_app": {
+      "p": 0.798,
+      "y": 1
+    },
+    "fintech_br_app_credit_card": {
+      "p": 0.784,
+      "y": 1
+    },
+    "fintech_us_fee_free_mobile_checking": {
+      "p": 0.95,
+      "y": 1
+    },
+    "fintech_us_community_spending_tracker": {
+      "p": 0.651,
+      "y": 0
+    },
+    "fintech_us_campus_mobile_wallet": {
+      "p": 0.125,
+      "y": 0
+    },
+    "fintech_au_app_only_bank": {
+      "p": 0.408,
+      "y": 0
+    },
+    "fintech_us_european_neobank_entry": {
+      "p": 0.624,
+      "y": 0
+    },
+    "fintech_us_all_in_one_card": {
+      "p": 0.376,
+      "y": 0
+    },
+    "fintech_uk_sme_p2p_lending": {
+      "p": 0.717,
+      "y": 1
+    },
+    "fintech_nordic_mobile_card_reader": {
+      "p": 0.709,
+      "y": 1
+    },
+    "fintech_us_app_renters_insurance": {
+      "p": 0.569,
+      "y": 1
+    },
+    "fintech_us_tech_health_insurer": {
+      "p": 0.56,
+      "y": 1
+    },
+    "fintech_us_per_mile_car_insurance": {
+      "p": 0.567,
+      "y": 1
+    },
+    "fintech_ny_health_coop_insurer": {
+      "p": 0.629,
+      "y": 0
+    },
+    "fintech_ad_to_buy_mobile_checkout": {
+      "p": 0.402,
+      "y": 0
+    },
+    "fintech_cn_p2p_lending_platform": {
+      "p": 0.659,
+      "y": 0
+    },
+    "fintech_us_campus_payment_card": {
+      "p": 0.094,
+      "y": 0
+    },
+    "fintech_uk_p2p_loan_investment_manager": {
+      "p": 0.714,
+      "y": 0
+    },
+    "health_clip_activity_tracker": {
+      "p": 0.549,
+      "y": 1
+    },
+    "health_learning_thermostat": {
+      "p": 0.475,
+      "y": 1
+    },
+    "health_wifi_video_doorbell": {
+      "p": 0.476,
+      "y": 1
+    },
+    "health_bluetooth_item_finder": {
+      "p": 0.591,
+      "y": 1
+    },
+    "health_athlete_recovery_strap": {
+      "p": 0.468,
+      "y": 1
+    },
+    "health_bedside_sleep_tracker": {
+      "p": 0.292,
+      "y": 0
+    },
+    "health_epaper_smartwatch": {
+      "p": 0.358,
+      "y": 0
+    },
+    "health_autonomous_camera_drone": {
+      "p": 0.327,
+      "y": 0
+    },
+    "health_pocket_selfie_drone": {
+      "p": 0.394,
+      "y": 0
+    },
+    "health_hud_motorcycle_helmet": {
+      "p": 0.611,
+      "y": 0
+    },
+    "market_local_services_bidding_us": {
+      "p": 0.709,
+      "y": 1
+    },
+    "market_home_cleaning_handyman_booking_us": {
+      "p": 0.591,
+      "y": 1
+    },
+    "market_neighbor_errands_us": {
+      "p": 0.692,
+      "y": 1
+    },
+    "market_home_services_matching_india": {
+      "p": 0.627,
+      "y": 1
+    },
+    "market_laundry_dry_cleaning_pickup_sf": {
+      "p": 0.212,
+      "y": 1
+    },
+    "market_cheap_maid_booking_sf": {
+      "p": 0.073,
+      "y": 0
+    },
+    "market_on_demand_laundry_app_la": {
+      "p": 0.116,
+      "y": 0
+    },
+    "market_flat_rate_laundry_bag_sf": {
+      "p": 0.259,
+      "y": 0
+    },
+    "market_valet_parking_app_sf": {
+      "p": 0.475,
+      "y": 0
+    },
+    "market_personal_valet_app_sf": {
+      "p": 0.49,
+      "y": 0
+    },
+    "market_p2p_car_rental_us": {
+      "p": 0.85,
+      "y": 1
+    },
+    "market_five_dollar_gigs_global": {
+      "p": 0.567,
+      "y": 1
+    },
+    "market_dog_sitting_marketplace_us": {
+      "p": 0.893,
+      "y": 1
+    },
+    "market_restaurant_delivery_us": {
+      "p": 0.568,
+      "y": 1
+    },
+    "market_premium_food_delivery_uk": {
+      "p": 0.202,
+      "y": 1
+    },
+    "market_home_cleaning_marketplace_us": {
+      "p": 0.278,
+      "y": 0
+    },
+    "market_laundry_pickup_app_us": {
+      "p": 0.612,
+      "y": 0
+    },
+    "market_chef_meal_delivery_sf": {
+      "p": 0.598,
+      "y": 0
+    },
+    "market_cheap_meal_delivery_bay_area": {
+      "p": 0.262,
+      "y": 0
+    },
+    "market_chef_meal_delivery_nyc": {
+      "p": 0.279,
+      "y": 0
+    },
+    "saas_dragdrop_website_builder": {
+      "p": 0.566,
+      "y": 1
+    },
+    "saas_smb_cloud_payroll": {
+      "p": 0.903,
+      "y": 1
+    },
+    "saas_visual_sales_pipeline_crm": {
+      "p": 0.41,
+      "y": 1
+    },
+    "saas_cloud_retail_pos": {
+      "p": 0.496,
+      "y": 1
+    },
+    "saas_meeting_scheduling_links": {
+      "p": 0.742,
+      "y": 1
+    },
+    "saas_universal_oneclick_checkout": {
+      "p": 0.519,
+      "y": 0
+    },
+    "saas_outlook_meeting_scheduler": {
+      "p": 0.687,
+      "y": 0
+    },
+    "saas_local_business_text_feedback": {
+      "p": 0.577,
+      "y": 0
+    },
+    "saas_social_network_storefronts": {
+      "p": 0.7,
+      "y": 0
+    },
+    "saas_mobile_sales_email": {
+      "p": 0.565,
+      "y": 0
+    },
+    "saas_hosted_git_code_hosting": {
+      "p": 0.221,
+      "y": 1
+    },
+    "saas_cloud_telephony_api": {
+      "p": 0.553,
+      "y": 1
+    },
+    "saas_team_chat_searchable": {
+      "p": 0.397,
+      "y": 1
+    },
+    "saas_enterprise_microblog": {
+      "p": 0.136,
+      "y": 1
+    },
+    "saas_cloud_video_meetings": {
+      "p": 0.432,
+      "y": 1
+    },
+    "saas_realtime_collab_text_editor": {
+      "p": 0.657,
+      "y": 0
+    },
+    "saas_realtime_json_database": {
+      "p": 0.677,
+      "y": 0
+    },
+    "saas_private_cloud_appliance": {
+      "p": 0.92,
+      "y": 0
+    },
+    "saas_irc_business_chat": {
+      "p": 0.485,
+      "y": 0
+    },
+    "saas_acid_keyvalue_database": {
+      "p": 0.561,
+      "y": 0
+    }
+  }
+}

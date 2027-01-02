@@ -1,0 +1,12 @@
+{
+  "n": 142,
+  "market": "Singapore",
+  "launchYear": "2012",
+  "idea": "Singapore Photo Classifieds App",
+  "targetUsers": "People in Singapore who want to sell items they no longer use and buyers seeking second-hand goods.",
+  "coreOffer": "A mobile classifieds app that lets people photograph and list second-hand goods for nearby buyers.",
+  "currentWorkaround": "Classified websites, forums, and offline flea markets.",
+  "facts": [
+    "Price at launch: Free app with no documented transaction or subscription fee, so coded 0."
+  ]
+}

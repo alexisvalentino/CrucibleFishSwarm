@@ -1,0 +1,33 @@
+{
+    "n":  83,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Urban shoppers buy.",
+                "pricePerMonth":  "Shoppers pay only for goods and delivery.",
+                "free":  "No service fee.",
+                "frequency":  "Online shopping is coded monthly.",
+                "pain":  "Not stated; malls are an adequate workaround.",
+                "switching":  "Browse and buy with nothing to move.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Ordinary card checkout is not money.",
+                "competition":  "Alternatives are physical malls and informal forum sellers.",
+                "regulation":  "No licence needed for retail.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

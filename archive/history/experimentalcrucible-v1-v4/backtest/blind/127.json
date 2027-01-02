@@ -1,0 +1,16 @@
+{
+  "n": 127,
+  "market": "United States",
+  "launchYear": "2019",
+  "idea": "European app-only bank opening a mobile checking account in the US",
+  "targetUsers": "Smartphone-first US adults who want a no-fee checking account managed in an app.",
+  "coreOffer": "A mobile checking account with a Visa debit card, no monthly fees and in-app controls, provided through an FDIC-insured US partner bank.",
+  "currentWorkaround": "Big-bank checking accounts or existing US app-based accounts.",
+  "facts": [
+    "No monthly fee; uses a Visa debit card in the US.",
+    "Has no US banking licence; accounts are held at a US partner bank and FDIC-insured.",
+    "Already runs a licensed mobile bank in Europe and is bringing the same app to the US.",
+    "Competes with several established US app-only checking accounts and large banks.",
+    "Opening to US customers through a waiting list."
+  ]
+}

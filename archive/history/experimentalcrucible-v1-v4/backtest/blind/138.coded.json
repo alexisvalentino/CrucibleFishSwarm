@@ -1,0 +1,33 @@
+{
+    "n":  138,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "daily",
+                   "pain":  "medium",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "NYC residents pay the subscription.",
+                "pricePerMonth":  "Monthly subscription with no price stated.",
+                "free":  "Users pay a monthly fee.",
+                "frequency":  "Watching TV is coded daily.",
+                "pain":  "Cable costs money but works; no clearly bad workaround is stated.",
+                "switching":  "Cutting cable changes a household habit but moves no data or hardware.",
+                "channel":  "Not stated.",
+                "trustKinds":  "No money, home, children, health or sensitive data is involved.",
+                "competition":  "Cable and satellite providers already do the job.",
+                "regulation":  "It relies on broadcast law compliance through individual antennas but needs no licence.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

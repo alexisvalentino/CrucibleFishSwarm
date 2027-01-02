@@ -1,0 +1,12 @@
+{
+  "n": 52,
+  "market": "Vietnam",
+  "launchYear": "2018",
+  "idea": "Vietnam Motorbike Ride-Hailing App",
+  "targetUsers": "Ho Chi Minh City residents who take motorbike taxis (xe om) for everyday trips.",
+  "coreOffer": "A locally branded app run by a Vietnamese team with technology and funding from an Indonesian ride-hailing company, matching users with motorbike drivers, with car rides, food delivery and an e-wallet planned later.",
+  "currentWorkaround": "Booking motorbike rides on the established regional ride-hailing app, or hailing street xe om drivers and negotiating fares.",
+  "facts": [
+    "Price at launch: Riders pay per-trip fares and no recurring service fee is documented, so 0 with priceKnown false; no currency conversion was needed."
+  ]
+}

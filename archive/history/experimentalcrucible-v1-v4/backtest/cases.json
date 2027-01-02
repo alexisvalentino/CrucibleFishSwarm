@@ -1,0 +1,1014 @@
+{
+  "schemaVersion": 1,
+  "market": "Southeast Asian consumer app launches",
+  "selectionNote": "Purposive, balanced challenge set. Batch 1: 10 cases (5 positive, 5 negative) re-coded from the cruciblefish backtest briefs. Batch 2: 24 cases (12 positive, 12 negative), 6 each from commerce, fintech and media, mobility, and consumer services, researched in Dec 2026 with every outcome source fetched. Cases were chosen knowing their outcomes, so this is not a representative sample. Pre-launch facts only.",
+  "codingRules": {
+    "buyer": "All ten target individual consumers, so buyer is 'consumer'.",
+    "pricePerMonth": "The recurring USD fee for the service itself. Goods, groceries and fares bought through the app are not a service fee. When the brief documents no service fee, the case is coded 0 (free to use) and priceKnown is false.",
+    "frequency": "How often a typical target user does the first useful task in the brief: commuting daily, groceries/taxis/payments/video weekly, buying or selling on a marketplace monthly.",
+    "trustRisk": "True only when the core offer holds or moves the user's money (a stored-value wallet) or touches children, health, home access or sensitive personal data. Ordinary checkout or paying a driver is not counted.",
+    "currentSpend": "Left unset for every case: no brief documents what users paid for the workaround."
+  },
+  "cases": [
+    {
+      "id": "grab_mytaksi",
+      "name": "Malaysia GPS Taxi Dispatch",
+      "market": "Malaysia",
+      "launch": "2012-06",
+      "cutoff": "2012-05-31",
+      "brief": {
+        "ideaName": "Malaysia GPS Taxi Dispatch",
+        "targetUsers": "Passengers in major Malaysian cities who need a licensed taxi.",
+        "coreOffer": "A mobile app that uses GPS to help passengers request a nearby licensed taxi instead of calling a dispatcher or waiting at a taxi queue.",
+        "currentWorkaround": "Call a taxi dispatcher, wait at a taxi stand, or hail a taxi on the street.",
+        "region": "Malaysia"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "weekly",
+        "trustRisk": false
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "Individual passengers.",
+        "pricePerMonth": "Fare is metered and paid to the driver; no launch booking fee is documented, so coded 0 (free to use).",
+        "frequency": "A city passenger who takes taxis typically does so about weekly.",
+        "trustRisk": "Fare is paid to a licensed driver; the app holds no money or sensitive data beyond location.",
+        "currentSpend": "Not documented."
+      }
+    },
+    {
+      "id": "carousell",
+      "name": "Singapore Photo Classifieds App",
+      "market": "Singapore",
+      "launch": "2012-08-13",
+      "cutoff": "2012-08-12",
+      "brief": {
+        "ideaName": "Singapore Photo Classifieds App",
+        "targetUsers": "People in Singapore who want to sell items they no longer use and buyers seeking second-hand goods.",
+        "coreOffer": "A mobile classifieds app that lets people photograph and list second-hand goods for nearby buyers.",
+        "currentWorkaround": "Classified websites, forums, and offline flea markets.",
+        "region": "Singapore"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "monthly",
+        "trustRisk": false
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "Individual sellers and buyers.",
+        "pricePerMonth": "Free app with no documented transaction or subscription fee, so coded 0.",
+        "frequency": "Marketplace rule: listing or buying second-hand items is about monthly.",
+        "trustRisk": "Peer-to-peer listings; the app does not hold payments.",
+        "currentSpend": "Not documented."
+      }
+    },
+    {
+      "id": "redmart",
+      "name": "Singapore Online Grocery Store",
+      "market": "Singapore",
+      "launch": "2011",
+      "cutoff": "2010-12-31",
+      "brief": {
+        "ideaName": "Singapore Online Grocery Store",
+        "targetUsers": "Singapore households that want groceries delivered to their homes.",
+        "coreOffer": "An online grocery service that lets households order food and household products for home delivery.",
+        "currentWorkaround": "Shop at supermarkets in person or use existing supermarket ordering and delivery services.",
+        "region": "Singapore"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "weekly",
+        "trustRisk": false
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "Households.",
+        "pricePerMonth": "Basket prices are goods, not a service fee; launch delivery charges are unknown, so coded 0.",
+        "frequency": "Households buy groceries about weekly.",
+        "trustRisk": "Ordinary online checkout and doorstep delivery; no stored value or home entry.",
+        "currentSpend": "Not documented."
+      }
+    },
+    {
+      "id": "shopee",
+      "name": "Southeast Asia Mobile Marketplace",
+      "market": "Southeast Asia",
+      "launch": "2015-06",
+      "cutoff": "2015-05-31",
+      "brief": {
+        "ideaName": "Southeast Asia Mobile Marketplace",
+        "targetUsers": "Mobile shoppers and small independent sellers in Southeast Asia.",
+        "coreOffer": "A mobile-first marketplace where consumers browse, chat with sellers, and buy products across Southeast Asian markets.",
+        "currentWorkaround": "General classifieds websites, social media groups, and other online marketplaces.",
+        "region": "Southeast Asia"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "monthly",
+        "trustRisk": false
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "Mobile shoppers are the primary users; small sellers are secondary.",
+        "pricePerMonth": "Free to download; item prices vary by seller and launch fees are unknown, so coded 0.",
+        "frequency": "Marketplace rule: buying an item online is about monthly.",
+        "trustRisk": "Ordinary checkout; the app does not hold stored value.",
+        "currentSpend": "Not documented."
+      }
+    },
+    {
+      "id": "viu_my",
+      "name": "Malaysia Premium Asian Video Service",
+      "market": "Malaysia",
+      "launch": "2016-02-22",
+      "cutoff": "2016-02-21",
+      "brief": {
+        "ideaName": "Malaysia Premium Asian Video Service",
+        "targetUsers": "Viewers in Malaysia who watch Asian television and film on mobile devices.",
+        "coreOffer": "A streaming app for Asian television and films with a free tier and a premium subscription offering ad-free viewing and additional content.",
+        "currentWorkaround": "Watch broadcast television or use other video-streaming services.",
+        "region": "Malaysia"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 2.42,
+        "frequency": "weekly",
+        "trustRisk": false
+      },
+      "priceKnown": true,
+      "coding": {
+        "buyer": "Individual viewers.",
+        "pricePerMonth": "Premium tier MYR 10/month at about MYR 4.14 per USD (2016 average) = USD 2.42. The free tier is not modelled.",
+        "frequency": "Watching TV episodes is about weekly.",
+        "trustRisk": "Video subscription; no stored value or sensitive data.",
+        "currentSpend": "Not documented."
+      }
+    },
+    {
+      "id": "honestbee",
+      "name": "Singapore Grocery Concierge",
+      "market": "Singapore",
+      "launch": "2015-07",
+      "cutoff": "2015-06-30",
+      "brief": {
+        "ideaName": "Singapore Grocery Concierge",
+        "targetUsers": "Singapore households that want groceries delivered without visiting a supermarket.",
+        "coreOffer": "An on-demand grocery concierge service that shops at partner supermarkets and delivers the order to a household.",
+        "currentWorkaround": "Visit a supermarket, arrange a grocery delivery, or ask another person to shop.",
+        "region": "Singapore"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "weekly",
+        "trustRisk": false
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "Households.",
+        "pricePerMonth": "Basket prices are goods; launch delivery and service fees are unknown, so coded 0.",
+        "frequency": "Households buy groceries about weekly.",
+        "trustRisk": "Ordinary checkout and doorstep delivery; no stored value or home entry.",
+        "currentSpend": "Not documented."
+      }
+    },
+    {
+      "id": "qlapa",
+      "name": "Indonesia Handmade Marketplace",
+      "market": "Indonesia",
+      "launch": "2015-11-01",
+      "cutoff": "2015-10-31",
+      "brief": {
+        "ideaName": "Indonesia Handmade Marketplace",
+        "targetUsers": "Indonesian craft makers and consumers interested in handmade local goods.",
+        "coreOffer": "An online marketplace that connects Indonesian craft makers with buyers seeking locally made handmade products.",
+        "currentWorkaround": "Sell through social media or general marketplaces, or buy crafts from local shops and fairs.",
+        "region": "Indonesia"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "monthly",
+        "trustRisk": false
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "Consumers buying handmade goods; makers are secondary.",
+        "pricePerMonth": "Seller-set item prices; buyer fees at launch are unknown, so coded 0.",
+        "frequency": "Marketplace rule: buying an item online is about monthly (applied uniformly, not adjusted for the niche).",
+        "trustRisk": "Ordinary checkout; the app does not hold stored value.",
+        "currentSpend": "Not documented."
+      }
+    },
+    {
+      "id": "razer_pay",
+      "name": "Malaysia Consumer E-Wallet",
+      "market": "Malaysia",
+      "launch": "2018-07-04",
+      "cutoff": "2018-07-03",
+      "brief": {
+        "ideaName": "Malaysia Consumer E-Wallet",
+        "targetUsers": "Young Malaysian consumers who want to pay digitally at participating merchants.",
+        "coreOffer": "A mobile wallet that lets consumers store value and make digital payments in a network of partner merchants.",
+        "currentWorkaround": "Cash, bank cards, and other mobile wallets.",
+        "region": "Malaysia"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "weekly",
+        "trustRisk": true
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "Individual consumers.",
+        "pricePerMonth": "No consumer subscription; transaction fees unknown and the sign-up credit is not a price, so coded 0.",
+        "frequency": "Paying at a limited partner-merchant network is about weekly.",
+        "trustRisk": "The wallet stores the user's money.",
+        "currentSpend": "Not documented."
+      }
+    },
+    {
+      "id": "zipster",
+      "name": "Singapore Multimodal Transit App",
+      "market": "Singapore",
+      "launch": "2019-09-16",
+      "cutoff": "2019-09-15",
+      "brief": {
+        "ideaName": "Singapore Multimodal Transit App",
+        "targetUsers": "Commuters in Singapore who combine public transit with other transport services.",
+        "coreOffer": "A mobile service that compares travel times and prices across public transit and other transport modes, with booking and payment in one place.",
+        "currentWorkaround": "Use public transport and separate apps for taxis, bicycles, and other transport.",
+        "region": "Singapore"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "daily",
+        "trustRisk": false
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "Individual commuters.",
+        "pricePerMonth": "Fares vary by mode and no launch subscription price was verified, so coded 0.",
+        "frequency": "Commuters travel daily.",
+        "trustRisk": "Pays for trips at checkout; does not hold stored value.",
+        "currentSpend": "Not documented."
+      }
+    },
+    {
+      "id": "hooq_ph",
+      "name": "Philippines Subscription Video Service",
+      "market": "Philippines",
+      "launch": "2015-02-05",
+      "cutoff": "2015-02-04",
+      "brief": {
+        "ideaName": "Philippines Subscription Video Service",
+        "targetUsers": "Globe subscribers in the Philippines seeking local and international movies and television series.",
+        "coreOffer": "A video streaming service with local and international movies and series that subscribers can stream or download on their devices.",
+        "currentWorkaround": "Watch broadcast television, buy or rent a movie, or use available online video services.",
+        "region": "Philippines"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 4.37,
+        "frequency": "weekly",
+        "trustRisk": false
+      },
+      "priceKnown": true,
+      "coding": {
+        "buyer": "Individual viewers.",
+        "pricePerMonth": "PHP 199/month at about PHP 45.5 per USD (2015 average) = USD 4.37.",
+        "frequency": "Watching movies and series is about weekly.",
+        "trustRisk": "Video subscription; no stored value or sensitive data.",
+        "currentSpend": "Not documented."
+      }
+    },
+    {
+      "id": "lazada",
+      "name": "Southeast Asia Multi-Category Online Department Store",
+      "market": "Indonesia",
+      "launch": "2012-03",
+      "cutoff": "2012-02-29",
+      "brief": {
+        "ideaName": "Southeast Asia Multi-Category Online Department Store",
+        "targetUsers": "Urban middle-income shoppers in Indonesia, Malaysia, the Philippines, Thailand and Vietnam who buy electronics, appliances, fashion and household goods.",
+        "coreOffer": "A website selling consumer electronics, clothing and household goods from its own warehouse inventory, with home delivery.",
+        "currentWorkaround": "Buying in physical malls and electronics stores, or from individual sellers on forums, classifieds and social media with bank transfer and no buyer protection.",
+        "region": "Indonesia, Malaysia, Philippines, Thailand, Vietnam"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "monthly",
+        "trustRisk": false
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "consumer",
+        "pricePerMonth": "Shoppers pay only for the goods and delivery; no recurring service fee is documented, so 0 with priceKnown false (no currency conversion needed).",
+        "frequency": "Buying on an online marketplace or store is coded monthly per the rules.",
+        "trustRisk": "The offer is ordinary checkout for goods; it holds no stored value and does not touch children, health, home access or sensitive data.",
+        "currentSpend": "Not documented."
+      },
+      "addedIn": "batch-2",
+      "domain": "commerce"
+    },
+    {
+      "id": "tokopedia",
+      "name": "Indonesia C2C and Small-Merchant Online Marketplace",
+      "market": "Indonesia",
+      "launch": "2009-08-17",
+      "cutoff": "2009-08-16",
+      "brief": {
+        "ideaName": "Indonesia C2C and Small-Merchant Online Marketplace",
+        "targetUsers": "Indonesian shoppers outside and inside big cities who want access to goods not stocked locally, and individuals or small shops who want to sell online.",
+        "coreOffer": "A free website where individuals and small merchants open an online shop and list products, and buyers across Indonesia search and order from them.",
+        "currentWorkaround": "Buying from local shops, travelling to big cities, or trading through online forum buy-and-sell sections and social media with direct bank transfer between strangers.",
+        "region": "Indonesia"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "monthly",
+        "trustRisk": false
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "consumer",
+        "pricePerMonth": "Buyers pay for goods only; no recurring buyer service fee is documented, so 0 with priceKnown false (no currency conversion needed).",
+        "frequency": "Buying or selling on a marketplace is coded monthly per the rules.",
+        "trustRisk": "Core offer is listing and ordinary checkout, not a stored-value wallet, and it does not touch children, health, home access or sensitive data.",
+        "currentSpend": "Not documented."
+      },
+      "addedIn": "batch-2",
+      "domain": "commerce"
+    },
+    {
+      "id": "blibli",
+      "name": "Indonesia Brand-Merchant Online Mall",
+      "market": "Indonesia",
+      "launch": "2011-07-25",
+      "cutoff": "2011-07-24",
+      "brief": {
+        "ideaName": "Indonesia Brand-Merchant Online Mall",
+        "targetUsers": "Indonesian urban shoppers who want to buy branded goods online from established retailers rather than unknown individual sellers.",
+        "coreOffer": "A B2C online mall backed by a large domestic conglomerate where official brands and retailers sell electronics, gadgets, fashion and household goods with home delivery.",
+        "currentWorkaround": "Shopping in physical malls and retail chains, or buying from individual sellers on forums and C2C sites.",
+        "region": "Indonesia"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "monthly",
+        "trustRisk": false
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "consumer",
+        "pricePerMonth": "Shoppers pay only for goods; no recurring service fee is documented, so 0 with priceKnown false (no currency conversion needed).",
+        "frequency": "Buying on an online marketplace is coded monthly per the rules.",
+        "trustRisk": "Ordinary checkout for goods; no stored-value wallet and no children, health, home-access or sensitive-data exposure.",
+        "currentSpend": "Not documented."
+      },
+      "addedIn": "batch-2",
+      "domain": "commerce"
+    },
+    {
+      "id": "sale_stock_sorabel",
+      "name": "Indonesia Affordable Women's Fashion Mobile Store",
+      "market": "Indonesia",
+      "launch": "2014-12",
+      "cutoff": "2014-11-30",
+      "brief": {
+        "ideaName": "Indonesia Affordable Women's Fashion Mobile Store",
+        "targetUsers": "Price-conscious Indonesian women, including those outside major cities, who buy everyday clothing.",
+        "coreOffer": "A mobile-first store selling low-priced clothing directly to consumers, cutting out intermediaries to keep prices down, with delivery across Indonesia.",
+        "currentWorkaround": "Buying clothes at local markets, malls and shops, or from resellers on social media and chat apps.",
+        "region": "Indonesia"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "monthly",
+        "trustRisk": false
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "consumer",
+        "pricePerMonth": "Customers pay for clothing only; no recurring service fee is documented, so 0 with priceKnown false (no currency conversion needed).",
+        "frequency": "Buying from an online store is coded monthly per the rules.",
+        "trustRisk": "Ordinary checkout for clothing; no stored-value wallet and no children, health, home-access or sensitive-data exposure.",
+        "currentSpend": "Not documented."
+      },
+      "addedIn": "batch-2",
+      "domain": "commerce"
+    },
+    {
+      "id": "jd_id",
+      "name": "Indonesia Foreign-Backed Electronics-First Online Retailer",
+      "market": "Indonesia",
+      "launch": "2015-10",
+      "cutoff": "2015-09-30",
+      "brief": {
+        "ideaName": "Indonesia Foreign-Backed Electronics-First Online Retailer",
+        "targetUsers": "Indonesian urban shoppers looking for genuine electronics and gadgets, including newly released devices that are hard to find locally.",
+        "coreOffer": "An online retailer, backed by a large Chinese e-commerce company, selling authentic gadgets and electronics from its own inventory with its own delivery, planning to add more categories.",
+        "currentWorkaround": "Buying at electronics malls and shops, or on existing local marketplaces and online stores where authenticity varies.",
+        "region": "Indonesia"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "monthly",
+        "trustRisk": false
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "consumer",
+        "pricePerMonth": "Shoppers pay for goods only; no recurring service fee is documented, so 0 with priceKnown false (no currency conversion needed).",
+        "frequency": "Buying from an online store or marketplace is coded monthly per the rules.",
+        "trustRisk": "Ordinary checkout for goods; no stored-value wallet and no children, health, home-access or sensitive-data exposure.",
+        "currentSpend": "Not documented."
+      },
+      "addedIn": "batch-2",
+      "domain": "commerce"
+    },
+    {
+      "id": "rakuten_belanja_online",
+      "name": "Indonesia Japanese-Model Merchant Mall Marketplace",
+      "market": "Indonesia",
+      "launch": "2011-03",
+      "cutoff": "2011-02-28",
+      "brief": {
+        "ideaName": "Indonesia Japanese-Model Merchant Mall Marketplace",
+        "targetUsers": "Indonesian online shoppers, and local merchants who want their own branded storefront online.",
+        "coreOffer": "An online shopping mall, run as a joint venture between a large Japanese e-commerce company and a local media group, where merchants open customisable shops and consumers register free to buy electronics, fashion, household and hobby goods.",
+        "currentWorkaround": "Shopping in physical stores, or buying from individual sellers on forums, classifieds and local C2C marketplaces.",
+        "region": "Indonesia"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "monthly",
+        "trustRisk": false
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "consumer",
+        "pricePerMonth": "Consumer registration was free and buyers paid only for goods; no recurring consumer service fee is documented, so 0 with priceKnown false (no currency conversion needed).",
+        "frequency": "Buying on a marketplace is coded monthly per the rules.",
+        "trustRisk": "Ordinary checkout for goods; no stored-value wallet and no children, health, home-access or sensitive-data exposure.",
+        "currentSpend": "Not documented."
+      },
+      "addedIn": "batch-2",
+      "domain": "commerce"
+    },
+    {
+      "id": "touch_n_go_ewallet",
+      "name": "Malaysia Mobile E-Wallet App",
+      "market": "Malaysia",
+      "launch": "2018-03-21",
+      "cutoff": "2018-03-20",
+      "brief": {
+        "ideaName": "Malaysia Mobile E-Wallet App",
+        "targetUsers": "Malaysian smartphone users, including existing holders of the stored-value toll and transit card, who pay for small everyday purchases, bills and top-ups.",
+        "coreOffer": "A stored-value mobile wallet, built as a joint venture between the toll/transit card operator and Alipay's parent, that lets users reload by bank or credit/debit card, pay merchants by QR code, transfer money to other users, and pay prepaid top-ups, bills and travel tickets.",
+        "currentWorkaround": "Cash, debit and credit cards, online banking, and the physical stored-value card reloaded at counters and kiosks for tolls, transit and parking.",
+        "region": "Malaysia"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "weekly",
+        "trustRisk": true
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "consumer",
+        "pricePerMonth": "No recurring service fee for users was documented at launch; payments made through the wallet are not a service fee, so 0 with priceKnown false.",
+        "frequency": "Payments are coded weekly under the rules.",
+        "trustRisk": "The core offer is a stored-value wallet that holds the user's money.",
+        "currentSpend": "Not documented."
+      },
+      "addedIn": "batch-2",
+      "domain": "fintech-media"
+    },
+    {
+      "id": "stashaway",
+      "name": "Singapore Automated Investing App",
+      "market": "Singapore",
+      "launch": "2017-07",
+      "cutoff": "2017-06-30",
+      "brief": {
+        "ideaName": "Singapore Automated Investing App",
+        "targetUsers": "Retail savers in Singapore who keep most of their money in bank deposits and want a low-effort way to invest.",
+        "coreOffer": "A MAS-licensed digital investment manager that builds and automatically rebalances a personalised, globally diversified ETF portfolio based on the user's chosen risk level, with no minimum balance and no lock-in.",
+        "currentWorkaround": "Bank deposits, unit trusts sold through banks and financial advisers, or self-directed stock and ETF investing through a brokerage.",
+        "region": "Singapore"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "monthly",
+        "trustRisk": true
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "consumer",
+        "pricePerMonth": "The management fee is a percentage of assets and the launch fee schedule was not confirmed from a fetched source, so 0 with priceKnown false.",
+        "frequency": "A typical user deposits or reviews the portfolio roughly once a month, so monthly.",
+        "trustRisk": "The core offer is investing the user's money.",
+        "currentSpend": "Not documented."
+      },
+      "addedIn": "batch-2",
+      "domain": "fintech-media"
+    },
+    {
+      "id": "joox_malaysia",
+      "name": "Malaysia Freemium Music Streaming App",
+      "market": "Malaysia",
+      "launch": "2015-06-24",
+      "cutoff": "2015-06-23",
+      "brief": {
+        "ideaName": "Malaysia Freemium Music Streaming App",
+        "targetUsers": "Malaysian smartphone users who listen to Malay, Chinese and international music, many of them already using the operator's chat app.",
+        "coreOffer": "A free, ad-supported music streaming app with local curators and separate Malay, Chinese and international sections, sharing to chat and social apps, and a premium tier with a wider catalogue, offline downloads, no ads and HD audio.",
+        "currentWorkaround": "Other streaming apps already in the market (Spotify, Deezer, a local pay-TV operator's music app), radio, YouTube, and pirated downloads.",
+        "region": "Malaysia"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 3.81,
+        "frequency": "daily",
+        "trustRisk": false
+      },
+      "priceKnown": true,
+      "coding": {
+        "buyer": "consumer",
+        "pricePerMonth": "Premium was RM14.90/month at launch; converted at the 2015 average of about MYR 3.91 per USD, giving about USD 3.81 (the base tier was free).",
+        "frequency": "Music streaming is coded daily under the rules.",
+        "trustRisk": "The app streams music and does not hold money or touch children, health, home access or sensitive personal data.",
+        "currentSpend": "Not documented."
+      },
+      "addedIn": "batch-2",
+      "domain": "fintech-media"
+    },
+    {
+      "id": "hodlnaut",
+      "name": "Singapore Crypto Interest Account App",
+      "market": "Singapore",
+      "launch": "2019-04",
+      "cutoff": "2019-03-31",
+      "brief": {
+        "ideaName": "Singapore Crypto Interest Account App",
+        "targetUsers": "Individual holders of bitcoin, ether and stablecoins who want to earn a return on coins they plan to hold.",
+        "coreOffer": "A platform where users deposit cryptocurrency and earn interest, with the deposits lent to margin traders and institutions.",
+        "currentWorkaround": "Holding coins idle in a personal wallet or on an exchange, or using overseas crypto lending platforms.",
+        "region": "Singapore"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "monthly",
+        "trustRisk": true
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "consumer",
+        "pricePerMonth": "No user-facing service fee was documented; the platform earned on the lending spread, so 0 with priceKnown false.",
+        "frequency": "A typical user deposits or checks interest roughly monthly; this is not a payment, commute or media task.",
+        "trustRisk": "The core offer holds and lends out the user's money.",
+        "currentSpend": "Not documented."
+      },
+      "addedIn": "batch-2",
+      "domain": "fintech-media"
+    },
+    {
+      "id": "zipmex_thailand",
+      "name": "Thailand Crypto Trading App",
+      "market": "Thailand",
+      "launch": "2020-07-20",
+      "cutoff": "2020-07-19",
+      "brief": {
+        "ideaName": "Thailand Crypto Trading App",
+        "targetUsers": "Thai retail investors, including first-time investors, interested in buying bitcoin and other digital assets.",
+        "coreOffer": "A licensed digital asset exchange and broker app with a curated list of coins, fractional purchases from THB 30, zero trading commission at launch and insured custody.",
+        "currentWorkaround": "Other locally licensed crypto exchanges, overseas exchanges, or traditional stock and fund investing.",
+        "region": "Thailand"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "weekly",
+        "trustRisk": true
+      },
+      "priceKnown": true,
+      "coding": {
+        "buyer": "consumer",
+        "pricePerMonth": "The launch announcement stated zero commission and there was no subscription, so the documented service fee is 0.",
+        "frequency": "A typical retail crypto trader checks or trades about weekly.",
+        "trustRisk": "The core offer holds the user's money and digital assets for investing.",
+        "currentSpend": "Not documented."
+      },
+      "addedIn": "batch-2",
+      "domain": "fintech-media"
+    },
+    {
+      "id": "tiktok_music_indonesia",
+      "name": "Indonesia Subscription Music Streaming App",
+      "market": "Indonesia",
+      "launch": "2023-07-06",
+      "cutoff": "2023-07-05",
+      "brief": {
+        "ideaName": "Indonesia Subscription Music Streaming App",
+        "targetUsers": "Indonesian users of a large short-video app who discover songs there and want to listen to the full tracks.",
+        "coreOffer": "A subscription-only music streaming app linked to the user's short-video account, with full versions of viral songs, major-label catalogues, personalised recommendations, real-time lyrics, collaborative playlists, song identification and offline downloads; one-month free trial and no free tier.",
+        "currentWorkaround": "Spotify (including its free tier), YouTube and YouTube Music, Joox, and the operator's earlier music app, which this one replaced.",
+        "region": "Indonesia"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 2.96,
+        "frequency": "daily",
+        "trustRisk": false
+      },
+      "priceKnown": true,
+      "coding": {
+        "buyer": "consumer",
+        "pricePerMonth": "TechCrunch reported USD 2.96/month for Android users in Indonesia for the first year (USD 3.25 on iOS); the Android price is used because most Indonesian users are on Android, already in USD.",
+        "frequency": "Music streaming is coded daily under the rules.",
+        "trustRisk": "The app streams music and does not hold money or touch children, health, home access or sensitive personal data.",
+        "currentSpend": "Not documented."
+      },
+      "addedIn": "batch-2",
+      "domain": "fintech-media"
+    },
+    {
+      "id": "gojek",
+      "name": "Indonesia Motorbike Taxi and Courier App",
+      "market": "Indonesia",
+      "launch": "2015-01",
+      "cutoff": "2014-12-31",
+      "brief": {
+        "ideaName": "Indonesia Motorbike Taxi and Courier App",
+        "targetUsers": "Urban residents of Jakarta who take motorbike taxis (ojek) for short trips through traffic, and people who need small items or documents sent across the city.",
+        "coreOffer": "A smartphone app that matches users with nearby registered ojek drivers for rides and same-day courier deliveries, replacing the call centre the company had run with a small driver fleet since 2010.",
+        "currentWorkaround": "Walking to a street-corner ojek base and negotiating a fare with whichever driver is waiting, phoning the existing call centre, or taking metered taxis and buses.",
+        "region": "Indonesia"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "weekly",
+        "trustRisk": false
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "consumer",
+        "pricePerMonth": "Users pay per-trip fares to drivers and no recurring service fee is documented, so 0 with priceKnown false; no currency conversion was needed.",
+        "frequency": "A motorbike-taxi or courier booking is a taxi-type task, which the rules code as weekly.",
+        "trustRisk": "The core offer is booking rides and deliveries paid as ordinary fares; no stored-value wallet is documented as part of the launch offer.",
+        "currentSpend": "Not documented."
+      },
+      "addedIn": "batch-2",
+      "domain": "mobility"
+    },
+    {
+      "id": "line_man",
+      "name": "Thailand On-Demand Food and Errand Delivery App",
+      "market": "Thailand",
+      "launch": "2016-05",
+      "cutoff": "2016-04-30",
+      "brief": {
+        "ideaName": "Thailand On-Demand Food and Errand Delivery App",
+        "targetUsers": "Bangkok residents who already use the dominant local messaging app and want food or goods brought to them.",
+        "coreOffer": "A companion app from the messaging company that lets users order food from restaurants, including ones without their own delivery, and send motorbike messengers to pick up and drop off items.",
+        "currentWorkaround": "Calling restaurants that run their own delivery, using an existing food-delivery website or app with a limited restaurant list, hiring a motorbike messenger by phone, or going out in person.",
+        "region": "Thailand"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "weekly",
+        "trustRisk": false
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "consumer",
+        "pricePerMonth": "Users pay for the food and per-order delivery charges, and no recurring service fee is documented, so 0 with priceKnown false; no currency conversion was needed.",
+        "frequency": "Food delivery is coded weekly under the rules.",
+        "trustRisk": "The launch offer is ordinary ordering and checkout for food and errands; it does not hold user funds or touch children, health, home access or sensitive data.",
+        "currentSpend": "Not documented."
+      },
+      "addedIn": "batch-2",
+      "domain": "mobility"
+    },
+    {
+      "id": "xanh_sm",
+      "name": "Vietnam All-Electric Taxi and Ride-Hailing App",
+      "market": "Vietnam",
+      "launch": "2023-04-14",
+      "cutoff": "2023-04-13",
+      "brief": {
+        "ideaName": "Vietnam All-Electric Taxi and Ride-Hailing App",
+        "targetUsers": "Hanoi residents and visitors who take taxis or app-booked car rides.",
+        "coreOffer": "A taxi service run with a company-owned fleet of electric cars from an affiliated domestic carmaker, with salaried drivers, bookable through its own app, a hotline or street hail.",
+        "currentWorkaround": "Booking car rides through an established regional ride-hailing app or local ride-hailing apps, or using traditional petrol taxi companies.",
+        "region": "Vietnam"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "weekly",
+        "trustRisk": false
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "consumer",
+        "pricePerMonth": "Riders pay per-trip fares and no recurring service fee is documented, so 0 with priceKnown false; no currency conversion was needed.",
+        "frequency": "Taxi rides are coded weekly under the rules.",
+        "trustRisk": "The core offer is taxi rides paid as fares; no stored-value wallet or sensitive category is part of the launch offer.",
+        "currentSpend": "Not documented."
+      },
+      "addedIn": "batch-2",
+      "domain": "mobility"
+    },
+    {
+      "id": "obike",
+      "name": "Singapore Dockless Bicycle Sharing App",
+      "market": "Singapore",
+      "launch": "2017-02",
+      "cutoff": "2017-01-31",
+      "brief": {
+        "ideaName": "Singapore Dockless Bicycle Sharing App",
+        "targetUsers": "Singapore residents making short trips, such as the first and last mile between home, MRT stations and bus stops.",
+        "coreOffer": "Shared bicycles with built-in Bluetooth locks that users find and unlock through a smartphone app and can leave anywhere at the end of a trip instead of at a docking station; users pay a refundable deposit held by the operator plus per-ride charges.",
+        "currentWorkaround": "Walking, feeder buses, riding a personally owned bicycle, or taking a taxi for short trips.",
+        "region": "Singapore"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "daily",
+        "trustRisk": true
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "consumer",
+        "pricePerMonth": "Per-ride charges are fares and the deposit is refundable, so no recurring service fee is documented; 0 with priceKnown false and no currency conversion needed.",
+        "frequency": "The bikes serve short first- and last-mile commuting trips, which the rules code as daily.",
+        "trustRisk": "The operator holds a user deposit (up to S$49 per user, per The Straits Times), so the core offer holds the user's money.",
+        "currentSpend": "Not documented."
+      },
+      "addedIn": "batch-2",
+      "domain": "mobility"
+    },
+    {
+      "id": "baemin_vietnam",
+      "name": "Vietnam Restaurant Food Delivery App",
+      "market": "Vietnam",
+      "launch": "2019-05",
+      "cutoff": "2019-04-30",
+      "brief": {
+        "ideaName": "Vietnam Restaurant Food Delivery App",
+        "targetUsers": "Ho Chi Minh City residents who order meals from restaurants to their home or office.",
+        "coreOffer": "A smartphone app from a large South Korean food-delivery company that lets users browse restaurants, order meals and have them delivered by riders, with introductory discounts.",
+        "currentWorkaround": "Ordering through the food-delivery services of the established ride-hailing apps or existing local delivery apps, phoning restaurants, or eating out.",
+        "region": "Vietnam"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "weekly",
+        "trustRisk": false
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "consumer",
+        "pricePerMonth": "Users pay for meals and delivery per order, and no recurring service fee is documented, so 0 with priceKnown false; no currency conversion was needed.",
+        "frequency": "Food delivery is coded weekly under the rules.",
+        "trustRisk": "The core offer is ordinary food ordering and checkout; it does not hold user funds or touch a sensitive category.",
+        "currentSpend": "Not documented."
+      },
+      "addedIn": "batch-2",
+      "domain": "mobility"
+    },
+    {
+      "id": "goviet",
+      "name": "Vietnam Motorbike Ride-Hailing App",
+      "market": "Vietnam",
+      "launch": "2018-08-01",
+      "cutoff": "2018-07-31",
+      "brief": {
+        "ideaName": "Vietnam Motorbike Ride-Hailing App",
+        "targetUsers": "Ho Chi Minh City residents who take motorbike taxis (xe om) for everyday trips.",
+        "coreOffer": "A locally branded app run by a Vietnamese team with technology and funding from an Indonesian ride-hailing company, matching users with motorbike drivers, with car rides, food delivery and an e-wallet planned later.",
+        "currentWorkaround": "Booking motorbike rides on the established regional ride-hailing app, or hailing street xe om drivers and negotiating fares.",
+        "region": "Vietnam"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "weekly",
+        "trustRisk": false
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "consumer",
+        "pricePerMonth": "Riders pay per-trip fares and no recurring service fee is documented, so 0 with priceKnown false; no currency conversion was needed.",
+        "frequency": "Motorbike-taxi rides are taxi-type trips, which the rules code as weekly.",
+        "trustRisk": "The launch offer was motorbike rides paid as fares; the e-wallet was only planned for later, per The Jakarta Post.",
+        "currentSpend": "Not documented."
+      },
+      "addedIn": "batch-2",
+      "domain": "mobility"
+    },
+    {
+      "id": "propertyguru",
+      "name": "Singapore Online Property Listings Portal",
+      "market": "Singapore",
+      "launch": "2007-01",
+      "cutoff": "2006-12-31",
+      "brief": {
+        "ideaName": "Singapore Online Property Listings Portal",
+        "targetUsers": "People in Singapore looking to buy or rent a home, and the property agents who list homes for them.",
+        "coreOffer": "A website where home seekers search property listings posted by agents, free to browse, with agents paying to list.",
+        "currentWorkaround": "Newspaper classified ads, agent networks, word of mouth and walking around estates.",
+        "region": "Singapore"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "rarely",
+        "trustRisk": false
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "consumer",
+        "pricePerMonth": "No recurring fee for home seekers is documented in the sources fetched; agent listing fees are paid by agents, not the consumer, so 0 with priceKnown false and no currency conversion needed.",
+        "frequency": "Searching for a home to buy or rent is a rare event for a typical user, so rarely.",
+        "trustRisk": "The site shows listings and does not hold money, enter homes or touch health, children or sensitive data, so false.",
+        "currentSpend": "Not documented."
+      },
+      "addedIn": "batch-2",
+      "domain": "services"
+    },
+    {
+      "id": "halodoc",
+      "name": "Indonesia Online Doctor Consultations",
+      "market": "Indonesia",
+      "launch": "2016-01",
+      "cutoff": "2015-12-31",
+      "brief": {
+        "ideaName": "Indonesia Online Doctor Consultations",
+        "targetUsers": "Smartphone users in Indonesia who need to speak to a doctor or buy medicine without travelling to a clinic.",
+        "coreOffer": "A mobile app for chat, voice or video consultations with licensed doctors, plus ordering medicine from partner pharmacies for delivery.",
+        "currentWorkaround": "Queuing at clinics, puskesmas or hospitals, and buying medicine in person at pharmacies.",
+        "region": "Indonesia"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "rarely",
+        "trustRisk": true
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "consumer",
+        "pricePerMonth": "Consultation fees go to doctors and medicine is goods, so neither is a service fee; no recurring subscription is documented, so 0 with priceKnown false and no currency conversion needed.",
+        "frequency": "A typical user needs a doctor a few times a year, so rarely.",
+        "trustRisk": "The core offer is medical consultations and prescriptions, which touches health, so true.",
+        "currentSpend": "Not documented."
+      },
+      "addedIn": "batch-2",
+      "domain": "services"
+    },
+    {
+      "id": "ruangguru",
+      "name": "Indonesia Online Tutor Matching Marketplace",
+      "market": "Indonesia",
+      "launch": "2014-04",
+      "cutoff": "2014-03-31",
+      "brief": {
+        "ideaName": "Indonesia Online Tutor Matching Marketplace",
+        "targetUsers": "Indonesian school students and their parents looking for private tutors, and teachers offering tutoring.",
+        "coreOffer": "An online platform where students find and book private tutors for school subjects and exam preparation, with the platform taking a share of each lesson payment.",
+        "currentWorkaround": "Offline tutoring centres (bimbel), tutors found through school or word of mouth.",
+        "region": "Indonesia"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "rarely",
+        "trustRisk": true
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "consumer",
+        "pricePerMonth": "Lesson fees are paid to tutors through the platform (which takes about 20%), so they are not a service fee; no recurring fee is documented, so 0 with priceKnown false and no currency conversion needed.",
+        "frequency": "The first useful task is finding a tutor, which a family does rarely even if lessons then recur.",
+        "trustRisk": "The service puts tutors in contact with school-age children, so true.",
+        "currentSpend": "Not documented."
+      },
+      "addedIn": "batch-2",
+      "domain": "services"
+    },
+    {
+      "id": "airy_rooms",
+      "name": "Indonesia Budget Hotel Network Booking",
+      "market": "Indonesia",
+      "launch": "2015-01",
+      "cutoff": "2014-12-31",
+      "brief": {
+        "ideaName": "Indonesia Budget Hotel Network Booking",
+        "targetUsers": "Budget domestic travellers in Indonesia who want a predictable, low-cost hotel room.",
+        "coreOffer": "A network of partner budget hotels run to a common standard under one brand, bookable online and through a travel booking partner.",
+        "currentWorkaround": "Booking independent budget hotels or guesthouses directly, by phone, walk-in, or through online travel agents with uneven quality.",
+        "region": "Indonesia"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "rarely",
+        "trustRisk": false
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "consumer",
+        "pricePerMonth": "Users pay for room bookings, which are paid to the provider and are not a service fee; no recurring fee is documented, so 0 with priceKnown false and no currency conversion needed.",
+        "frequency": "Booking travel accommodation is a rare task, so rarely.",
+        "trustRisk": "Ordinary booking checkout with no stored value, health, children, home access or sensitive data, so false.",
+        "currentSpend": "Not documented."
+      },
+      "addedIn": "batch-2",
+      "domain": "services"
+    },
+    {
+      "id": "kaodim",
+      "name": "Malaysia Home Services Quote Marketplace",
+      "market": "Malaysia",
+      "launch": "2014-11-03",
+      "cutoff": "2014-11-02",
+      "brief": {
+        "ideaName": "Malaysia Home Services Quote Marketplace",
+        "targetUsers": "Households in the Klang Valley who need plumbers, handymen, contractors, cleaners, movers and similar local services.",
+        "coreOffer": "A website where users submit a service request, answer questions about the job, and receive quotes and introductions from up to five interested service providers to compare.",
+        "currentWorkaround": "Asking friends and family for referrals, flyers and stickers, newspaper ads and directory listings.",
+        "region": "Malaysia"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "rarely",
+        "trustRisk": true
+      },
+      "priceKnown": true,
+      "coding": {
+        "buyer": "consumer",
+        "pricePerMonth": "At launch the founders said all services on the site were free and monetisation was undecided, so a documented 0 with priceKnown true; no currency conversion needed.",
+        "frequency": "Home repairs, renovation and moving are occasional jobs, so rarely.",
+        "trustRisk": "The core offer sends outside tradespeople and cleaners into the user's home, which is home access, so true.",
+        "currentSpend": "Not documented."
+      },
+      "addedIn": "batch-2",
+      "domain": "services"
+    },
+    {
+      "id": "lyka",
+      "name": "Philippines Social App With Spendable Reward Credits",
+      "market": "Philippines",
+      "launch": "2019-01",
+      "cutoff": "2018-12-31",
+      "brief": {
+        "ideaName": "Philippines Social App With Spendable Reward Credits",
+        "targetUsers": "Filipino smartphone users active on social media.",
+        "coreOffer": "A photo and video social app where posting and rating content earns electronic gift-card credits (about 1 credit per peso) that users can send to each other and spend at partner merchants.",
+        "currentWorkaround": "Facebook, Instagram, Twitter and TikTok, which do not pay ordinary users for activity.",
+        "region": "Philippines"
+      },
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "frequency": "daily",
+        "trustRisk": true
+      },
+      "priceKnown": false,
+      "coding": {
+        "buyer": "consumer",
+        "pricePerMonth": "The app was free to use and no recurring fee is documented, so 0 with priceKnown false and no currency conversion needed.",
+        "frequency": "Posting and browsing on a social app is a daily habit, so daily.",
+        "trustRisk": "The core offer holds a stored-value balance of peso-denominated credits that users transfer and spend, so true.",
+        "currentSpend": "Not documented."
+      },
+      "addedIn": "batch-2",
+      "domain": "services"
+    }
+  ]
+}

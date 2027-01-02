@@ -1,0 +1,16 @@
+{
+  "n": 64,
+  "market": "United States / Global",
+  "launchYear": "2012",
+  "idea": "Free language learning app funded by crowdsourced translation",
+  "targetUsers": "People worldwide who want to learn a language but cannot afford paid courses.",
+  "coreOffer": "Free bite-sized language lessons on the web, where learners practise by translating real web content.",
+  "currentWorkaround": "Paid software courses, classes, tutors and textbooks.",
+  "facts": [
+    "Free to learners; revenue planned from selling the translations learners produce.",
+    "Raised a USD 3.3 million Series A in October 2011.",
+    "Ran a private beta from November 2011.",
+    "Started by a university professor who previously sold a company to a large search firm, and his graduate student.",
+    "Initial research was funded by a fellowship and a national science grant."
+  ]
+}

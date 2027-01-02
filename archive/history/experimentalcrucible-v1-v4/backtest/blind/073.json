@@ -1,0 +1,16 @@
+{
+  "n": 73,
+  "market": "United States",
+  "launchYear": "2014",
+  "idea": "Mobile payments app with a rewards prepaid card for college students",
+  "targetUsers": "US college students and merchants near college campuses.",
+  "coreOffer": "An app-linked prepaid card that earns rewards on payments in stores and online, and gives a 'treat' to send a friend after every seventh payment.",
+  "currentWorkaround": "Debit and credit cards, cash, and peer-to-peer payment apps.",
+  "facts": [
+    "The wallet links to users' existing credit cards and bank accounts.",
+    "Raised USD 25 million in seed funding in June 2013, a record seed round.",
+    "More than 100,000 students joined a waitlist in 2013 before the product was described.",
+    "Competes with a popular peer-to-peer payments app and with card-based payment.",
+    "Founded by a Stanford student; launches on college campuses and targets merchants near them."
+  ]
+}

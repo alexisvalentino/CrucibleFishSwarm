@@ -1,0 +1,33 @@
+{
+    "n":  92,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "thin"
+               },
+    "why":  {
+                "buyer":  "Pet owners buy.",
+                "pricePerMonth":  "Customers pay product prices only.",
+                "free":  "No service fee.",
+                "frequency":  "Purchases every few weeks code monthly.",
+                "pain":  "Not stated; driving to a store is a workable workaround.",
+                "switching":  "Order online with nothing to move.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Ordinary checkout is not money.",
+                "competition":  "National pet chains and general online retailers sell the same products.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Shipping heavy low-value items is a large share of each order."
+            }
+}

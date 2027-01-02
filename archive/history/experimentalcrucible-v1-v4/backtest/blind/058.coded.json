@@ -1,0 +1,33 @@
+{
+    "n":  58,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "heavy",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Riders pay.",
+                "pricePerMonth":  "Fare level not stated, so 0.",
+                "free":  "Fares go to the company itself, not passed to a driver.",
+                "frequency":  "Taxis are weekly.",
+                "pain":  "Existing taxis and apps work, so medium.",
+                "switching":  "Booking or hailing a ride is quick.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Paying a fare is not money.",
+                "competition":  "An established regional ride-hailing app already operates.",
+                "regulation":  "Running a taxi fleet needs transport licences.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

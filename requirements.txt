@@ -1,0 +1,5 @@
+# Python dependencies for the CrucibleFishSwarm simulation, chart, and PDF engine
+numpy>=1.24.0
+matplotlib>=3.8.0
+reportlab>=4.1.0
+Pillow>=10.0.0

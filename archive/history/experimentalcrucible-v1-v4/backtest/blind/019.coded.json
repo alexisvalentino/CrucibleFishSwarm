@@ -1,0 +1,33 @@
+{
+    "n":  19,
+    "inputs":  {
+                   "buyer":  "developer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "daily",
+                   "pain":  "medium",
+                   "switching":  "hard",
+                   "channel":  "community",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "pricePerMonth":  "Free open source.",
+                "frequency":  "Developers use a database daily.",
+                "unitEconomics":  "Support revenue not quantified.",
+                "switching":  "Must move application data to a new database.",
+                "subsidy":  "Not stated.",
+                "buyer":  "Application developers adopt it.",
+                "regulation":  "None needed.",
+                "competition":  "MongoDB, CouchDB and Cassandra already exist.",
+                "free":  "Developers pay nothing.",
+                "channel":  "GitHub and developer forums.",
+                "trustKinds":  "None of the trust kinds apply.",
+                "pain":  "Not stated as clearly bad; default medium."
+            }
+}

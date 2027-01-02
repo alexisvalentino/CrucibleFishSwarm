@@ -1,0 +1,33 @@
+{
+    "n":  100,
+    "inputs":  {
+                   "buyer":  "smb",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "daily",
+                   "pain":  "medium",
+                   "switching":  "hard",
+                   "channel":  "warm",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Business teams pay.",
+                "pricePerMonth":  "Subscription price not stated.",
+                "free":  "Monthly subscription.",
+                "frequency":  "Team chat is daily.",
+                "pain":  "Not stated.",
+                "switching":  "Team chat is a habit tied to coworkers.",
+                "channel":  "Existing users of its earlier chat product.",
+                "trustKinds":  "No listed trust kinds.",
+                "competition":  "Campfire and HipChat already do the job.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

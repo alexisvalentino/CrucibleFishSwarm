@@ -1,0 +1,12 @@
+{
+  "n": 83,
+  "market": "Indonesia",
+  "launchYear": "2012",
+  "idea": "Southeast Asia Multi-Category Online Department Store",
+  "targetUsers": "Urban middle-income shoppers in Indonesia, Malaysia, the Philippines, Thailand and Vietnam who buy electronics, appliances, fashion and household goods.",
+  "coreOffer": "A website selling consumer electronics, clothing and household goods from its own warehouse inventory, with home delivery.",
+  "currentWorkaround": "Buying in physical malls and electronics stores, or from individual sellers on forums, classifieds and social media with bank transfer and no buyer protection.",
+  "facts": [
+    "Price at launch: Shoppers pay only for the goods and delivery; no recurring service fee is documented, so 0 with priceKnown false (no currency conversion needed)."
+  ]
+}

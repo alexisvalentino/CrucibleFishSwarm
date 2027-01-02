@@ -1,0 +1,33 @@
+{
+    "n":  71,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "daily",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Tablet owners.",
+                "pricePerMonth":  "Subscription amount not stated.",
+                "free":  "Paid subscription.",
+                "frequency":  "A new edition each day.",
+                "pain":  "Free news websites are good options.",
+                "switching":  "Download an app.",
+                "channel":  "Not stated.",
+                "trustKinds":  "None.",
+                "competition":  "Free news sites and established newspaper apps.",
+                "regulation":  "None.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Newsroom cost stated but no price or margin."
+            }
+}

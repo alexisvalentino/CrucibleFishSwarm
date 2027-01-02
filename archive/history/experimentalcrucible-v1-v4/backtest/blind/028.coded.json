@@ -1,0 +1,33 @@
+{
+    "n":  28,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Adult learners.",
+                "pricePerMonth":  "Launches free.",
+                "free":  "Free website.",
+                "frequency":  "Language practice weekly; not in the rule list.",
+                "pain":  "Paid courses cost money; free self-study exists; medium.",
+                "switching":  "Sign up with nothing to move.",
+                "channel":  "Not stated.",
+                "trustKinds":  "No trust kinds.",
+                "competition":  "Classroom courses, tutors and CDs are manual alternatives.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

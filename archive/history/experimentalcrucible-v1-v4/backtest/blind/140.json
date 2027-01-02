@@ -1,0 +1,15 @@
+{
+  "n": 140,
+  "market": "United States",
+  "launchYear": "2009",
+  "idea": "US Local Service Provider Request and Bid Marketplace",
+  "targetUsers": "US consumers who need a local professional, such as a cleaner, handyman, tutor or photographer, and do not know whom to trust.",
+  "coreOffer": "A website where a customer posts a request for a local service and local providers respond with bids and prices, alongside a directory of provider profiles meant to be more trustworthy than classified ads.",
+  "currentWorkaround": "Search classified ads, online directories and review sites, or ask friends for referrals, then phone providers one by one.",
+  "facts": [
+    "Customers post a job request; service providers bid on it and set their own prices.",
+    "Provider listings show a photo, bio and details of the services offered.",
+    "Aims to fix problems of classified-ad sites: no seller verification, no reviews, hard to use.",
+    "A request-and-bid local services startup that won a major startup competition launched a month earlier in the Bay Area."
+  ]
+}

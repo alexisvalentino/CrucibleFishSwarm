@@ -1,0 +1,12 @@
+{
+  "n": 95,
+  "market": "Indonesia",
+  "launchYear": "2016",
+  "idea": "Indonesia Online Doctor Consultations",
+  "targetUsers": "Smartphone users in Indonesia who need to speak to a doctor or buy medicine without travelling to a clinic.",
+  "coreOffer": "A mobile app for chat, voice or video consultations with licensed doctors, plus ordering medicine from partner pharmacies for delivery.",
+  "currentWorkaround": "Queuing at clinics, puskesmas or hospitals, and buying medicine in person at pharmacies.",
+  "facts": [
+    "Price at launch: Consultation fees go to doctors and medicine is goods, so neither is a service fee; no recurring subscription is documented, so 0 with priceKnown false and no currency conversion needed."
+  ]
+}

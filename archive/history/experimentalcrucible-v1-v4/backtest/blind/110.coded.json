@@ -1,0 +1,33 @@
+{
+    "n":  110,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "daily",
+                   "pain":  "low",
+                   "switching":  "some",
+                   "channel":  "community",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Individual phone owners buy.",
+                "pricePerMonth":  "One-time USD 115 pre-order with no recurring fee.",
+                "free":  "The buyer pays for the watch.",
+                "frequency":  "Notifications arrive daily.",
+                "pain":  "Convenience over checking the phone, a nice-to-have.",
+                "switching":  "Must buy and pair a device, more than 5 minutes but no install.",
+                "channel":  "Crowdfunding backers are the first users.",
+                "trustKinds":  "None of the trust kinds apply.",
+                "competition":  "Few phone-connected watches exist and they are niche.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Pre-order discount is not stated as below cost.",
+                "unitEconomics":  "Not stated."
+            }
+}

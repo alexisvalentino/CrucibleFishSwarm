@@ -1,0 +1,12 @@
+{
+  "n": 22,
+  "market": "Indonesia",
+  "launchYear": "2015",
+  "idea": "Indonesia Motorbike Taxi and Courier App",
+  "targetUsers": "Urban residents of Jakarta who take motorbike taxis (ojek) for short trips through traffic, and people who need small items or documents sent across the city.",
+  "coreOffer": "A smartphone app that matches users with nearby registered ojek drivers for rides and same-day courier deliveries, replacing the call centre the company had run with a small driver fleet since 2010.",
+  "currentWorkaround": "Walking to a street-corner ojek base and negotiating a fare with whichever driver is waiting, phoning the existing call centre, or taking metered taxis and buses.",
+  "facts": [
+    "Price at launch: Users pay per-trip fares to drivers and no recurring service fee is documented, so 0 with priceKnown false; no currency conversion was needed."
+  ]
+}

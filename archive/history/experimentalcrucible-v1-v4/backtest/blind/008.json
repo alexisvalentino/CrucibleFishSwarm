@@ -1,0 +1,12 @@
+{
+  "n": 8,
+  "market": "Vietnam",
+  "launchYear": "2019",
+  "idea": "Vietnam Restaurant Food Delivery App",
+  "targetUsers": "Ho Chi Minh City residents who order meals from restaurants to their home or office.",
+  "coreOffer": "A smartphone app from a large South Korean food-delivery company that lets users browse restaurants, order meals and have them delivered by riders, with introductory discounts.",
+  "currentWorkaround": "Ordering through the food-delivery services of the established ride-hailing apps or existing local delivery apps, phoning restaurants, or eating out.",
+  "facts": [
+    "Price at launch: Users pay for meals and delivery per order, and no recurring service fee is documented, so 0 with priceKnown false; no currency conversion was needed."
+  ]
+}

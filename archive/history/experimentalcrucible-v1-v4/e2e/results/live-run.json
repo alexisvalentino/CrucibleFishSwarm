@@ -1,0 +1,97 @@
+{
+  "ranAt": "2026-12-15T05:58:58.353Z",
+  "r1": {
+    "baseline": {
+      "action": "Build small",
+      "p50": "32%",
+      "baseline": null
+    },
+    "ai": {
+      "action": "Build small",
+      "p50": "32%",
+      "baseline": null
+    },
+    "customer": {
+      "action": "Build small",
+      "p50": "46%",
+      "baseline": null
+    }
+  },
+  "r2": {
+    "baseline": {
+      "action": "Keep going",
+      "p50": "12%",
+      "baseline": null
+    },
+    "ai": {
+      "action": "Keep going",
+      "p50": "12%",
+      "baseline": null
+    },
+    "customer": {
+      "action": "Build small",
+      "p50": "30%",
+      "baseline": null
+    }
+  },
+  "consoleErrors": 0,
+  "log": [
+    "\n=== IDEA 1: SprintDeck (agile team management, global, $20/month subscription)",
+    "  price summary: $20/month per buyer, compared with $50/month (a typical small biz price).",
+    "  BASELINE: {\"action\":\"Build small\",\"p50\":\"32%\",\"baseline\":null}",
+    "  AI-ASSISTED (15 s, 4 calls): {\"action\":\"Build small\",\"p50\":\"32%\",\"baseline\":null}",
+    "    review Core Urban: Raised pay slightly: velocity reports could replace the spreadsheets in the stated workaround. Existing tools and hard switching limit the case for other adjustments.",
+    "    review Power User: Raised adopt slightly: SprintDeck combines sprint workflows with velocity reports, directly replacing the spreadsheet reporting in the stated workaround. Other evidence is already counted or does not establish willingness to pay.",
+    "    review Budget: No adjustment: the brief names existing tools and workflows, but gives no specific reason this offer would replace them beyond the counted switching effort and pain.",
+    "    review Late Majority: No transitions changed. The brief names existing tools and features, but gives no concrete advantage over Jira, Trello, Linear, spreadsheets, or Slack beyond the counted assumptions.",
+    "  PLAN: This week and next: test it with 40 real people for 14 days | 1. | Write a one-page offer: what they get, the price ($20/month), and one way to say yes, such as a booking link or “reply to start”. (half a day)",
+    "  PASS RULE: Go Build the smallest real version and charge for it. Check again at day 30: two weeks shows they kept going, not a habit yet. | Stop Change who it’s for, the offer or the price first.",
+    "  RUN GUIDE Q: What is the single biggest risk in this run?",
+    "  RUN GUIDE A: The single biggest risk is the high friction from switching costs, onboarding, and trust blockers, which together reduce adoption significantly by about 27.6 points on day 30.",
+    "  AUDIT take: “Build small” means build the smallest version that works, charge for it, and test it with real people; this is a hand-set simulation, not a forecast. Whether engineering teams will actually pay and keep using it is more important than the simulated share.",
+    "  AUDIT finding [paying]: about 15 in 100 simulated customers still using it on day 30, and about 17 in 100 paying. These are the all-run averages for simulated use and payment on day 30; the reported 32% active share is from the middle run, so the figures are not directly comparable. For a paid product, the payment result matters especially.",
+    "  AUDIT finding [guesses]: The hand-set guesses about how often teams need it matter a lot. Changing the assumed need from Daily to Rarely brings simulated day-30 use to 6% and changes the recommendation to “Narrow it”; changing it to Monthly brings use to 14% and changes the recommendation to “Keep going”.",
+    "  AUDIT finding [stability]: The recommendation did not hold across all redraws of the hand-set rates. It stayed the same in 18 of 24 redraws; the simulated day-30 active share ranged from 21.3% to 42.7%.",
+    "  AUDIT step [plan]: Ask engineering managers and scrum masters whether sprint reporting is a problem this week before showing them the offer.",
+    "  AUDIT step [test]: Recruit a smaller group of committed software-team pilots through your contacts and their referrals, rather than aiming for 40 buyers in 14 days.",
+    "  AUDIT step [plan]: Offer the smallest working version at $20/month and deliver the result by hand if needed.",
+    "  AUDIT step [plan]: Track who pays and who is still using it on day 14, counting actions rather than stated intent.",
+    "  AUDIT risk [platform]: Slack or GitHub integration access and review requirements could affect the product.",
+    "  AUDIT risk [market]: Check whether the global launch can reach engineering teams through the chosen community channel.",
+    "  AUDIT removed: 0 for numbers, 0 unsourced; screened 0",
+    "  SAVED: run_20261215_quu7lc, mode ai, P50 32.0%",
+    "  REPORT: AI audit yes, assumptions yes, AI-assisted yes",
+    "  TEMPLATE downloaded: cruciblefish-customers-template.csv, header \"status,ageBand,region,activeDaysLast30,featuresUsed\", 6 example rows",
+    "  TEMPLATE uploaded as-is: Expected 10–10,000 rows, found 6.",
+    "  CSV upload (120 rows): Customer data 3-way joint counts · PII stripped (n≥5) sprintdeck-customers.csv · 120 rows → 9 cells · 63 rows in small groups rolled into Other Removed before simulation: email, name, plan ",
+    "  CUSTOMER DATA: {\"action\":\"Build small\",\"p50\":\"46%\",\"baseline\":null}",
+    "\n=== IDEA 2: PawPlan (pet wellness subscription, Australia, A$29/month), no logging",
+    "  price summary: A$29/month per buyer, compared with A$15.38/month (a typical consumer price).",
+    "  BASELINE: {\"action\":\"Keep going\",\"p50\":\"12%\",\"baseline\":null}",
+    "  AI-ASSISTED (17 s, 4 calls): {\"action\":\"Keep going\",\"p50\":\"12%\",\"baseline\":null}",
+    "    review Core Urban: Raised adopt and pay slightly: partner-clinic vaccinations/check-up and unlimited video calls address routine care excluded by insurance and reduce reliance on per-visit payments.",
+    "    review Power User: Raised try for the specific Sydney/Melbourne pet-owner segment and concrete service bundle; raised adopt and pay because vaccinations, check-ups, and video calls directly address per-visit vet costs and routine-care gaps in insurance.",
+    "    review Budget: Raised adopt and pay slightly: the plan replaces symptom-Googling and per-visit spending with vet calls, routine care, and food/flea discounts for owners who visit vets regularly.",
+    "    review Late Majority: Raised try, adopt, and pay slightly: the plan bundles routine vaccinations and check-ups that pet insurance excludes, replacing part of the stated pay-per-visit workaround. Pain and monthly frequency are already counted.",
+    "  PLAN: This week and next: test it with 100 real people for 14 days | 1. | Write a one-page offer: what they get, the price (A$29/month), and one way to say yes, such as a booking link or “reply to start”. (half a day)",
+    "  PASS RULE: Go Build the smallest real version and charge for it. Check again at day 30: two weeks shows they kept going, not a habit yet. | Stop Change who it’s for, the offer or the price first.",
+    "  RUN GUIDE Q: What is the single biggest risk in this run?",
+    "  RUN GUIDE A: The single biggest risk in this run is the onboarding friction, which reduces adoption by 7.4 points at day 30 when switched off, making it the largest negative driver affecting customer uptake.",
+    "  AUDIT take: Nothing here says stop, but this is a simulation, not a forecast. “Keep going” means test the offer as it is without building more or changing the idea; what matters most is whether real owners will pay A$29/month.",
+    "  AUDIT finding [paying]: 2% pay on day 30. The run estimates 2% paying, while 9.2% are using it and simulated customers still using it on day 30 are 12%. For this paid plan, payment is the key signal to check with real buyers.",
+    "  AUDIT finding [guesses]: The result changes when key guesses change. Changing the assumed need from monthly to rarely moves day-30 active share to 7% and changes the recommendation. Changing pain from real to mild or switching from easy to hard moves it to 8% and also changes the recommendation.",
+    "  AUDIT finding [price]: The price is above the typical consumer price in the run. A$29/month is 1.9 times A$15.38 a month. Test whether Sydney and Melbourne owners who visit the vet at least twice a year will actually pay this price.",
+    "  AUDIT step [plan]: Write a one-page offer for Sydney and Melbourne pet owners, stating the A$29/month price and one clear way to start.",
+    "  AUDIT step [plan]: Find 100 owners aged 25 to 45 who visit the vet at least twice a year and rely on per-visit care, insurance that excludes routine care, or symptom searches.",
+    "  AUDIT step [plan]: Offer the plan at A$29/month and deliver the service by hand or with hired help while you test whether people want the result.",
+    "  AUDIT step [plan]: On day 14, count continued use or payment: go at or above 5 people and stop below 1.",
+    "  AUDIT risk [legal]: Check whether the plan can offer video vet calls and vaccinations as described in Australia.",
+    "  AUDIT removed: 0 for numbers, 0 unsourced; screened 0",
+    "  TEMPLATE downloaded: cruciblefish-customers-template.csv, header \"status,ageBand,region,activeDaysLast30,featuresUsed\", 6 example rows",
+    "  TEMPLATE uploaded as-is: Expected 10–10,000 rows, found 6.",
+    "  CSV upload (80 rows): Customer data 3-way joint counts · PII stripped (n≥5) pawplan-customers.csv · 80 rows → 3 cells · 61 rows in small groups rolled into Other Removed before simulation: customer_id, notes, phone, petType ",
+    "  CUSTOMER DATA: {\"action\":\"Build small\",\"p50\":\"30%\",\"baseline\":null}",
+    "\nSaved runs: SprintDeck",
+    "Console errors: 0"
+  ]
+}

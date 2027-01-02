@@ -1,0 +1,557 @@
+{
+  "ranAt": "2026-12-12T15:27:37.983Z",
+  "results": {
+    "dev-tool": {
+      "score": {
+        "action": "Build small",
+        "p50": 46,
+        "findings": 4,
+        "caveats": 2,
+        "steps": 4,
+        "namesAction": true,
+        "usesSwing": true,
+        "usesStability": true,
+        "backtestCaveat": true,
+        "jargonInHeadline": null,
+        "overclaim": null,
+        "percentPassMark": null,
+        "unmatched": [],
+        "words": 393
+      },
+      "audit": {
+        "findings": [
+          {
+            "point": "The result changes sharply if failures are less frequent.",
+            "detail": "Changing frequency from Daily to Rarely gives 9% still using it on day 30 and changes the recommendation to “Narrow it”; changing it to Monthly gives 23% and changes the recommendation to “Keep going”. Ask engineering leads how often random failures actually disrupt their work."
+          },
+          {
+            "point": "Paying trails using it.",
+            "detail": "On day 30, 27.4% of simulated customers are still using it, while 18.6% are paying. Because this is a paid product, payment—not continued use alone—is the harder test."
+          },
+          {
+            "point": "The current workaround is the biggest help; getting started is the biggest blocker.",
+            "detail": "Workaround Gap, how much worse today's option is, is the biggest help at 19.4. Onboarding Friction, the effort of getting started, is the biggest blocker at -8.8; make the first useful result possible with one command or copy-paste."
+          },
+          {
+            "point": "The recommendation usually survives rate changes, but is not guaranteed.",
+            "detail": "23 of 24 redraws say “Build small” and 1 says “Keep going”; the likely range across redraws is 31.2% to 50.7% still using it on day 30."
+          }
+        ],
+        "caveats": [
+          {
+            "point": "The backtest does not cover this kind of buyer.",
+            "detail": "It covers 34 cases: 30 free consumer apps, 4 paid consumer apps, and 0 business buyers. Its 8 correct calls out of 18 committed calls offer little reassurance for a developer buyer."
+          },
+          {
+            "point": "The suggested test may not fit a business sale.",
+            "detail": "The plan asks for 40 people in 14 days, but one buyer may represent a whole company. Check whether you can reach that many qualified engineering leads; committed pilot agreements are a more suitable early signal."
+          }
+        ],
+        "doNext": [
+          "Find 10 engineering leads at 10-to-50-person software teams with random CI failures, through developer communities and direct introductions.",
+          "Ask each lead how often random test failures disrupt a week, and request a recent example; separate daily, weekly, monthly, and rare cases.",
+          "Offer a small paid pilot with a start date; Go if 3 or more agree, Fix if 1 or 2 agree, and Stop if 0 agree.",
+          "Publish this run before contacting anyone, then log the number who commit and the number who pay after the pilot asks."
+        ],
+        "summary": "Build the smallest working version, charge for it, and test it with real engineering leads. Simulated customers still using it on day 30: 46%, likely between 41.8% and 50.2%. The biggest help is the worse current workaround; the biggest blocker is the effort of getting started. No real market evidence was collected.",
+        "blindSpots": [
+          {
+            "area": "platform",
+            "risk": "GitHub App permissions and organization security review may slow adoption.",
+            "why": "Check which repository and workflow permissions the app needs, and whether target teams can approve them; the simulation does not assess security review or installation restrictions."
+          },
+          {
+            "area": "other",
+            "risk": "The app may handle sensitive test output or repository information.",
+            "why": "Check what data the likely cause analysis requires, where it is stored, and whether teams will allow that data to leave their systems."
+          }
+        ],
+        "checkFirst": [
+          "How often do target teams actually hit random CI failures, and does that match daily use?",
+          "Will engineering leads pay $9 per seat per month for 20 seats, or does a team-level pilot need a different buying decision?",
+          "What GitHub permissions and test-output access will teams approve for an app that reruns failures and suggests causes?"
+        ],
+        "suggestions": [
+          {
+            "action": "Add a dry-run mode that labels likely flaky tests without rerunning jobs or opening tickets.",
+            "why": "Teams can judge whether the diagnosis is useful before granting broader permissions or changing their CI workflow.",
+            "kind": "fix",
+            "refs": [
+              {
+                "kind": "driver",
+                "value": "Trust Blocker"
+              },
+              {
+                "kind": "driver",
+                "value": "Onboarding Friction"
+              }
+            ],
+            "unmatched": []
+          },
+          {
+            "action": "Show a short evidence trail with each suspected flaky test: failure history, rerun result, and the suggested cause.",
+            "why": "Engineering leads can inspect why the app made a call, which may make automated reruns and tickets easier to trust.",
+            "kind": "fix",
+            "refs": [
+              {
+                "kind": "driver",
+                "value": "Workaround Gap"
+              },
+              {
+                "kind": "driver",
+                "value": "Trust Blocker"
+              }
+            ],
+            "unmatched": []
+          },
+          {
+            "action": "Offer a team-level pilot price alongside the per-seat offer for small engineering teams.",
+            "why": "A single lead may need approval for a whole company; a simple team option can show whether the buying unit, not the problem, is blocking a commitment.",
+            "kind": "price",
+            "refs": [
+              {
+                "kind": "segment",
+                "value": "Power User"
+              },
+              {
+                "kind": "driver",
+                "value": "Price Friction"
+              }
+            ],
+            "unmatched": []
+          }
+        ],
+        "take": "Treat this as a reason to test, not a forecast: the rules recommend “Build small” because simulated customers still using it on day 30 reach 46%. The biggest thing that will decide more than that number is whether these teams really face flaky-test failures daily.",
+        "dropped": 0,
+        "unmatched": []
+      }
+    },
+    "marketplace": {
+      "score": {
+        "action": "Keep going",
+        "p50": 13,
+        "findings": 4,
+        "caveats": 1,
+        "steps": 5,
+        "namesAction": true,
+        "usesSwing": true,
+        "usesStability": true,
+        "backtestCaveat": true,
+        "jargonInHeadline": null,
+        "overclaim": null,
+        "percentPassMark": null,
+        "unmatched": [],
+        "words": 401
+      },
+      "audit": {
+        "findings": [
+          {
+            "point": "Paying trails using.",
+            "detail": "On day 30, 4.8% of simulated customers pay, while 8.8% are using it. For this paid offer, the smaller paying share is the more important test."
+          },
+          {
+            "point": "The result depends heavily on how often parents need tutoring.",
+            "detail": "Changing frequency from Weekly to Rarely lowers day-30 active use to 4% and changes the recommendation to “Narrow it.” Ask parents how often they have actually booked or sought tutoring recently."
+          },
+          {
+            "point": "The recommendation is not very settled.",
+            "detail": "15 of 24 redraws say “Keep going”; other recommendations include “Narrow it” in 5, “Fix first” in 2, and “Build small” in 2. The call could change when the hand-set rates vary."
+          },
+          {
+            "point": "A worse current option helps, but getting started blocks adoption.",
+            "detail": "Workaround Gap, how much worse today's option is, is the biggest help at 7.8. Onboarding Friction, the difficulty of trying the offer, is the biggest blocker at -8.6; parents also need to trust a tutor entering their home."
+          }
+        ],
+        "caveats": [
+          {
+            "point": "The backtest is a weak match for this offer.",
+            "detail": "It covers 34 cases, including only 4 paid consumer cases and 0 business buyers; this kind of paid consumer product is not well covered. In that backtest, 8 of 18 committed calls were correct, and 8 or more right out of 18 happens by chance 76% of the time."
+          }
+        ],
+        "doNext": [
+          "Publish this run before contacting anyone, then approach 120 Jakarta parents of primary school children who currently find tutors through WhatsApp groups or agencies.",
+          "Offer the service as described and record actual bookings, repeat use, and payments through day 14; Go if 5 or more out of 120 meet the plan's success measure.",
+          "Treat fewer than 1 out of 120 as Stop; treat results that are neither Go nor Stop as Fix, and investigate the trust or booking barrier.",
+          "Ask parents when they last needed a tutor and how often they have actually booked one, rather than whether weekly tutoring sounds useful.",
+          "Show parents the tutor's identity checks, reviews, and first-lesson arrangements before asking them to book; log the outcome after the test window."
+        ],
+        "summary": "Keep going: test the offer as it is before building or changing it, because the simulated use rate was still rising at the end. Simulated customers still using it on day 30 are 13%, likely between 10.8% and 17.2%; 4.8% pay and 8.8% use it. The biggest help is a worse current option, while the biggest blocker is the difficulty of getting started; no market evidence was supplied.",
+        "blindSpots": [
+          {
+            "area": "safety",
+            "risk": "Children and home visits make safety and trust central.",
+            "why": "Check what identity and background checks, parent consent, supervision, and insurance are appropriate for in-home tutoring in Jakarta before arranging visits."
+          }
+        ],
+        "checkFirst": [
+          "How often have target parents actually booked English or maths tutoring recently, and how many need it weekly?",
+          "What proof would parents need before letting a tutor visit their home with their child?",
+          "Will tutors accept the 15% commission on each 150,000 IDR order, paid by the provider?"
+        ],
+        "suggestions": [
+          {
+            "action": "Create a simple parent-facing tutor card showing subjects, travel area, available times, and how identity checks were completed.",
+            "why": "It makes the offer easier to assess before a home visit and may reduce uncertainty without building a marketplace.",
+            "kind": "fix",
+            "refs": [
+              {
+                "kind": "driver",
+                "value": "Onboarding Friction"
+              },
+              {
+                "kind": "driver",
+                "value": "Trust Blocker"
+              }
+            ],
+            "unmatched": []
+          },
+          {
+            "action": "Offer a small set of fixed after-school time slots in one Jakarta neighborhood, with a named backup tutor for each slot.",
+            "why": "A concrete nearby schedule can show whether convenience is valuable and whether tutor availability is dependable.",
+            "kind": "reach",
+            "refs": [
+              {
+                "kind": "driver",
+                "value": "Workaround Gap"
+              },
+              {
+                "kind": "segment",
+                "value": "Core Urban"
+              }
+            ],
+            "unmatched": []
+          }
+        ],
+        "take": "Treat this as a reason to test, not a forecast: simulated customers still using it on day 30 are 13%, likely about 11 to 17 in 100. “Keep going” means test the offer as it is before building or changing it, because use was still rising at the end; whether Jakarta parents actually book again and pay will matter more than this number.",
+        "dropped": 0,
+        "unmatched": []
+      }
+    },
+    "paid-local-service": {
+      "score": {
+        "action": "Keep going",
+        "p50": 19,
+        "findings": 5,
+        "caveats": 1,
+        "steps": 6,
+        "namesAction": true,
+        "usesSwing": true,
+        "usesStability": true,
+        "backtestCaveat": true,
+        "jargonInHeadline": null,
+        "overclaim": null,
+        "percentPassMark": null,
+        "unmatched": [],
+        "words": 447
+      },
+      "audit": {
+        "findings": [
+          {
+            "point": "about 6 in 100 simulated customers were paying on day 30, versus about 14 in 100 still using it.",
+            "detail": "For a paid subscription, paying is the more important signal, and the gap means use did not consistently translate into payment."
+          },
+          {
+            "point": "Changing the assumed frequency from Weekly to Rarely gives 4% still using it on day 30 and changes the recommendation to “Narrow it.”",
+            "detail": "Changing it from Weekly to Daily gives 30% and changes the recommendation to “Build small.” Ask these households how often they actually need cleaning and small chores, and whether they would book the combined service weekly."
+          },
+          {
+            "point": "The recommendation is not very steady: 16 of 24 redraws say “Keep going.”",
+            "detail": "The other recommendations are “Fix first” in 2 redraws, “Narrow it” in 1, and “Build small” in 5. The redraw range is 10.3% to 28% still using it on day 30."
+          },
+          {
+            "point": "The biggest help is how much worse today's option is; the biggest blocker is getting started.",
+            "detail": "Workaround Gap, meaning how much worse today's option is, is the biggest help. Onboarding Friction, meaning the effort and anxiety of starting, is the biggest blocker; the rules suggest making the first use one simple step and setting it up by hand."
+          },
+          {
+            "point": "The $300/month price matches what these buyers currently pay.",
+            "detail": "The comparison is $300/month against $300 a month today. That removes a simple price premium, but it does not establish that they would pay for this particular service."
+          }
+        ],
+        "caveats": [
+          {
+            "point": "The backtest has little coverage of paid consumer products like this.",
+            "detail": "It covers 34 cases, including only 4 paid consumer cases and 0 business-buyer cases. Of 18 committed calls, 8 were correct; the backtest says 8 or more right out of 18 happens by chance 76% of the time."
+          }
+        ],
+        "doNext": [
+          "Publish this run before contacting anyone, so the original prediction is recorded.",
+          "Recruit 60 San Francisco households that outsource cleaning or small chores, and offer the service at $300/month.",
+          "Ask how often they book each chore, what they booked most recently, and whether they would pay for a weekly combined visit.",
+          "Set the first booking up for them in one simple step; record actual bookings, repeat use, payments, or deposits.",
+          "Use the plan's 14-day marks: Go at or above 6 people, Fix at 3, 4, or 5, and Stop below 3.",
+          "Log the outcome after 14 days, counting what people did rather than what they said they might do."
+        ],
+        "summary": "The recommendation is “Keep going”: test the offer as it is, without building yet or changing the idea. The rules put simulated customers still using it on day 30 at 19%, likely between 18.4% and 22.2%. The biggest help is how much worse today's option is; the biggest blocker is the effort and anxiety of getting started. No market evidence was provided, and this run does not show real demand.",
+        "blindSpots": [
+          {
+            "area": "safety",
+            "risk": "Check home access, damage, and injury risks before offering robot visits.",
+            "why": "The simulation does not account for how robots would operate around people, pets, stairs, or household items, or who is responsible if something goes wrong."
+          },
+          {
+            "area": "legal",
+            "risk": "Check San Francisco and California requirements for operating a self-driving service van.",
+            "why": "The offer depends on a van driving to customers; the simulation does not assess vehicle, insurance, or local operating requirements."
+          }
+        ],
+        "checkFirst": [
+          "How often do these households actually need the combined cleaning and small-chore service, and would they book it weekly?",
+          "Would they pay $300/month for this service, rather than only say they like the idea?",
+          "Can the van and robots safely and reliably reach and work in the homes and buildings these households use?"
+        ],
+        "suggestions": [
+          {
+            "action": "Offer a cleaning-only first visit, with laundry and small fixes added only when requested.",
+            "why": "A narrower first visit may make the offer easier to understand and reduce the worry of letting a swarm of unfamiliar robots handle many household tasks.",
+            "kind": "fix",
+            "refs": [
+              {
+                "kind": "driver",
+                "value": "Onboarding Friction"
+              },
+              {
+                "kind": "driver",
+                "value": "Trust Blocker"
+              }
+            ],
+            "unmatched": []
+          },
+          {
+            "action": "Limit the first offer to apartment buildings where several households can book the van on the same visit.",
+            "why": "A shared building stop could make access and scheduling simpler than arranging separate visits across San Francisco, while testing whether the service fits apartment households.",
+            "kind": "reach",
+            "refs": [
+              {
+                "kind": "segment",
+                "value": "Core Urban"
+              },
+              {
+                "kind": "driver",
+                "value": "Channel Reach"
+              }
+            ],
+            "unmatched": []
+          }
+        ],
+        "take": "Treat this as a reason to test the offer, not as a forecast: the rules say “Keep going” because use was still climbing at day 30. The one thing that will decide more than this number is whether these households really need the service weekly; changing that guess changes the recommendation.",
+        "dropped": 0,
+        "unmatched": []
+      }
+    },
+    "programs-b2b": {
+      "score": {
+        "action": "Keep going",
+        "p50": 14,
+        "findings": 5,
+        "caveats": 2,
+        "steps": 5,
+        "namesAction": true,
+        "usesSwing": true,
+        "usesStability": true,
+        "backtestCaveat": true,
+        "jargonInHeadline": null,
+        "overclaim": null,
+        "percentPassMark": null,
+        "unmatched": [],
+        "words": 473
+      },
+      "audit": {
+        "findings": [
+          {
+            "point": "Very few simulated customers pay, even when some keep using it.",
+            "detail": "On day 30, 12.6% use it but only 0.6% pay. For a paid product, that gap makes real willingness to pay the key question."
+          },
+          {
+            "point": "The weekly-use assumption matters most, and changing it changes the call.",
+            "detail": "Changing frequency from Weekly to Rarely gives 3% simulated customers still using it on day 30 and changes the recommendation to “Narrow it”; changing it to Monthly gives 5% and the same recommendation. Ask program managers how often they review cohort progress and what they currently do between check-ins."
+          },
+          {
+            "point": "The suggested price is far above what buyers pay today.",
+            "detail": "S$50 per seat/month for 25 seats is S$1,250 per buyer per month, compared with S$100 a month today, or 12.5× as much. Treat price as a barrier to test, not a reason to charge nearly free."
+          },
+          {
+            "point": "The recommendation is borderline across redraws.",
+            "detail": "13 of 24 redraws say “Keep going,” 10 say “Narrow it,” and 1 says “Fix first.” The likely range is between 6.3% and 20.1% simulated customers still using it on day 30."
+          },
+          {
+            "point": "The biggest help is a weak current workaround; getting started is the biggest blocker.",
+            "detail": "Workaround Gap—the difference between this offer and today's option—is the biggest help. Onboarding Friction, or how hard it is to get started, is the biggest blocker."
+          }
+        ],
+        "caveats": [
+          {
+            "point": "The backtest does not cover this kind of buyer.",
+            "detail": "It covers 34 cases: 30 free consumer apps, 4 paid consumer cases, and 0 business buyers. It got 8 of 18 committed calls right, and this is a small-business buyer."
+          },
+          {
+            "point": "The suggested test may be too large for business buyers.",
+            "detail": "It asks for 90 people in 14 days, but one program manager represents a whole company. Check whether a smaller set of committed pilot buyers is more realistic."
+          }
+        ],
+        "doNext": [
+          "Publish this run before contacting anyone, so the prediction is recorded in advance.",
+          "Recruit 12 Singapore or Southeast Asian accelerator, incubator, or university venture program managers running cohorts of 10 to 50 startups; ask for a committed pilot, not a general opinion.",
+          "Ask how often they review cohort progress, what happens between reviews, and whether weekly use is realistic for their program.",
+          "Offer a hands-on pilot at the stated price; mark Go if 3 or more agree to a pilot with a start date, Fix if 1 or 2 agree, and Stop if 0 agree.",
+          "Log the result after the test window, counting actual pilot commitments and use rather than expressions of interest."
+        ],
+        "summary": "“Keep going” means test the offer as it is before building or changing it. The simulated customers still using it on day 30 are 14%, likely between 10.8% and 15.2%. The biggest help is Workaround Gap; the biggest blocker is Onboarding Friction. No market evidence establishes real demand, and the backtest has no business-buyer cases.",
+        "blindSpots": [
+          {
+            "area": "legal",
+            "risk": "Check privacy obligations before storing cohort or startup information.",
+            "why": "The offer records startup predictions and test results. Check Singapore's Personal Data Protection Act and the privacy rules in each Southeast Asian market where you operate; requirements can differ."
+          }
+        ],
+        "checkFirst": [
+          "Will program managers use a cohort dashboard weekly, or do they only review progress around scheduled check-ins?",
+          "Will a buyer commit to S$1,250 per month when they currently pay S$100 a month?",
+          "What startup or personal information would program managers expect the dashboard to keep private?"
+        ],
+        "suggestions": [
+          {
+            "action": "Add a cohort-level view that shows which startups have posted a prediction and recorded a result.",
+            "why": "Program managers oversee cohorts of 10 to 50 startups. A clear view of participation could make the offer useful for managing a cohort, not just tracking individual founders.",
+            "kind": "fix",
+            "refs": [
+              {
+                "kind": "driver",
+                "value": "Workaround Gap"
+              }
+            ],
+            "unmatched": []
+          },
+          {
+            "action": "Offer a single cohort fee alongside the per-seat option.",
+            "why": "A cohort fee may be easier for an accelerator or university program to approve than a charge multiplied across seats, given the stated difference from current spending.",
+            "kind": "price",
+            "refs": [
+              {
+                "kind": "driver",
+                "value": "Price Friction"
+              }
+            ],
+            "unmatched": []
+          },
+          {
+            "action": "Create a private, shareable cohort progress summary that reveals no startup's details without permission.",
+            "why": "A summary could help program managers report progress while addressing their concern about sensitive startup information.",
+            "kind": "evidence",
+            "refs": [
+              {
+                "kind": "driver",
+                "value": "Trust Blocker"
+              }
+            ],
+            "unmatched": []
+          }
+        ],
+        "take": "Treat this as a reason to test, not as a forecast: the simulated customers still using it on day 30 are not proof of real demand. “Keep going” means test the offer as it is before building or changing it, because simulated use was still growing at the end. The result depends most on whether these program managers really need the tool every week.",
+        "dropped": 0,
+        "unmatched": []
+      }
+    },
+    "free-consumer-app": {
+      "score": {
+        "action": "Unclear",
+        "p50": 44,
+        "findings": 4,
+        "caveats": 1,
+        "steps": 6,
+        "namesAction": true,
+        "usesSwing": true,
+        "usesStability": true,
+        "backtestCaveat": true,
+        "jargonInHeadline": null,
+        "overclaim": null,
+        "percentPassMark": null,
+        "unmatched": [],
+        "words": 401
+      },
+      "audit": {
+        "findings": [
+          {
+            "point": "Paying is much less common than using.",
+            "detail": "On day 30, 32.2% of simulated customers are using it and 15.6% are paying. For a freemium offer, returning users alone would overstate how well the paid plan is working."
+          },
+          {
+            "point": "The assumed study frequency can change the call.",
+            "detail": "Changing frequency from Daily to Rarely gives 8% still using it on day 30 and changes the recommendation to “Narrow it”; changing it to Monthly gives 22% and “Keep going.” Ask students how often they actually revise with these tools during exam preparation, and check what they do rather than relying only on their stated plans."
+          },
+          {
+            "point": "The recommendation is consistent across the redraws, but the result still varies.",
+            "detail": "All 24 of 24 redraws keep the same recommendation. Across those redraws, day-30 use is likely between 33.3% and 49.7%, so a steady “Unclear” call does not mean the usage estimate is precise."
+          },
+          {
+            "point": "The offer helps more than getting started does.",
+            "detail": "The biggest help is Workaround Gap: how much worse today's option is. The biggest blocker is Onboarding Friction: how hard it feels to get started; simplify the first use before testing."
+          }
+        ],
+        "caveats": [
+          {
+            "point": "The backtest barely covers this kind of paid offer.",
+            "detail": "It covers 34 cases, including only 4 paid consumer cases and 0 business-buyer cases; 8 of 18 committed calls were correct. It does not cover this kind well, so use the result as a prompt to test, not as evidence of likely demand."
+          }
+        ],
+        "doNext": [
+          "Publish this run before contacting anyone, so the prediction is recorded before you hear their answers.",
+          "Recruit 40 Malaysian university students preparing for exams who currently use flashcard apps, YouTube, or study group chats.",
+          "Ask how often they revise with those tools during exam periods and what they used in their last study session.",
+          "Offer a simple first quiz made from their own notes, then record actual return use or payment over 14 days.",
+          "Go if 8 or more out of 40 are still using it or paying; Fix if 4 to 7 are; Stop if fewer than 4 are.",
+          "Log the result after the test, counting what students did rather than what they said they would do."
+        ],
+        "summary": "“Unclear” means test with real students before building; the rules do not give a firm call. The share of simulated customers still using it on day 30 is 44%, likely between 38.8% and 58.6%. The biggest help is how much worse today's option is, while the biggest blocker is how hard it feels to get started. Market evidence found nothing strong enough to trust: the backtest has only 4 paid consumer cases and 8 of 18 committed calls were correct.",
+        "blindSpots": [
+          {
+            "area": "legal",
+            "risk": "Check whether students may use and share the material they put into quizzes.",
+            "why": "Malaysia's copyright rules generally restrict copying or distributing protected material; students' own notes may include material from textbooks or course content."
+          }
+        ],
+        "checkFirst": [
+          "During exam periods, how often do these students actually use flashcard apps, YouTube, or study group chats to revise?",
+          "Would they pay 4.9 MYR/month for the paid plan, or is the free tier all they need?",
+          "Can they make a useful first quiz from their notes without signing up or spending time formatting them?"
+        ],
+        "suggestions": [
+          {
+            "action": "Add a small-group revision challenge where friends choose an exam date and complete one short quiz each day.",
+            "why": "It gives friends a clear reason to return together, rather than relying on streaks alone to create a habit.",
+            "kind": "test",
+            "refs": [
+              {
+                "kind": "driver",
+                "value": "Social Contagion"
+              },
+              {
+                "kind": "driver",
+                "value": "Habit Formation"
+              }
+            ],
+            "unmatched": []
+          },
+          {
+            "action": "Show a sample quiz from a short pasted note before asking students to create an account.",
+            "why": "Students can see whether quizzes made from their own notes are useful before committing to setup.",
+            "kind": "fix",
+            "refs": [
+              {
+                "kind": "driver",
+                "value": "Onboarding Friction"
+              },
+              {
+                "kind": "driver",
+                "value": "Core Value"
+              }
+            ],
+            "unmatched": []
+          }
+        ],
+        "take": "Treat this as a reason to test, not a forecast: “Unclear” means the rules could not make a call, so they ask you to test with real students before building. The result hangs most on whether exam revision is truly a daily need for these students.",
+        "dropped": 0,
+        "unmatched": []
+      }
+    }
+  }
+}

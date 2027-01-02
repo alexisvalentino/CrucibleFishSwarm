@@ -1,0 +1,33 @@
+{
+    "n":  117,
+    "inputs":  {
+                   "buyer":  "developer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "daily",
+                   "pain":  "medium",
+                   "switching":  "hard",
+                   "channel":  "community",
+                   "trustKinds":  [
+                                      "data"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Developers choose the database.",
+                "pricePerMonth":  "Commercial licence price not stated.",
+                "free":  "Production deployments at scale pay.",
+                "frequency":  "Developers work with their database daily.",
+                "pain":  "Workarounds exist but lack transactions.",
+                "switching":  "Adopting a database means moving data.",
+                "channel":  "Alpha and public beta programmes with developers.",
+                "trustKinds":  "Stores the customers data.",
+                "competition":  "Cassandra, MongoDB, Riak and relational databases already compete.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

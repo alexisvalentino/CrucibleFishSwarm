@@ -1,0 +1,12 @@
+{
+  "n": 145,
+  "market": "Malaysia",
+  "launchYear": "2014",
+  "idea": "Malaysia Home Services Quote Marketplace",
+  "targetUsers": "Households in the Klang Valley who need plumbers, handymen, contractors, cleaners, movers and similar local services.",
+  "coreOffer": "A website where users submit a service request, answer questions about the job, and receive quotes and introductions from up to five interested service providers to compare.",
+  "currentWorkaround": "Asking friends and family for referrals, flyers and stickers, newspaper ads and directory listings.",
+  "facts": [
+    "Price at launch: At launch the founders said all services on the site were free and monetisation was undecided, so a documented 0 with priceKnown true; no currency conversion needed."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "n": 120,
+  "market": "United States",
+  "launchYear": "2013",
+  "idea": "Member-governed nonprofit health insurer created under the new federal health law",
+  "targetUsers": "Individuals and small employers in New York buying health insurance.",
+  "coreOffer": "Low-priced health plans for individuals and small groups, sold on and off the state exchange, with members electing board directors.",
+  "currentWorkaround": "Buy plans from large for-profit or Blue Cross insurers.",
+  "facts": [
+    "Created as one of 23 consumer-operated co-op insurers set up under the federal health law to add competition.",
+    "Members pay monthly premiums; its rates are among the lowest on the New York exchange.",
+    "Sells to individuals and small groups both on and off the state marketplace, which opens October 1, 2013.",
+    "Competes with large established insurers in the same counties."
+  ]
+}

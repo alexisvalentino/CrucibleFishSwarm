@@ -1,0 +1,33 @@
+{
+    "n":  141,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  3.99,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "US comedy fans pay for it.",
+                "pricePerMonth":  "USD 3.99 per month.",
+                "free":  "Paid subscription.",
+                "frequency":  "Video is coded weekly.",
+                "pain":  "Comedy entertainment with free clips and general services available.",
+                "switching":  "Streaming app is quick to try with nothing to move.",
+                "channel":  "Not stated; an open beta is not a channel.",
+                "trustKinds":  "No money, home, children, health or sensitive data in the core offer.",
+                "competition":  "Large general streaming services carry comedy.",
+                "regulation":  "No licence or permits needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

@@ -1,0 +1,16 @@
+{
+  "n": 9,
+  "market": "United States (California first)",
+  "launchYear": "2012",
+  "idea": "Online payroll service for small businesses",
+  "targetUsers": "Small US businesses, many without a corporate office, that run payroll themselves on paper or spreadsheets.",
+  "coreOffer": "A web service that runs payroll, calculates and pays payroll taxes automatically, and prepares government payroll filings for approval.",
+  "currentWorkaround": "Paper and spreadsheets, desktop accounting software, or large payroll processors built for bigger companies.",
+  "facts": [
+    "Priced at USD 25 per month plus USD 4 per employee per month, falling to USD 1 per employee once a company reaches ten employees.",
+    "The business owner pays; sign-up is meant to take about 10 minutes.",
+    "Main competitors are two large incumbent payroll processors with a combined market value of about USD 38 billion.",
+    "Must comply with state and federal payroll tax rules, so it launches in one state first.",
+    "Raised USD 6.1 million in seed funding from a startup accelerator network and well-known tech founders before launch."
+  ]
+}

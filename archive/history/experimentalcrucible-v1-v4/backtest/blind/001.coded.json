@@ -1,0 +1,33 @@
+{
+    "n":  1,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "money"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "heavy",
+                   "subsidy":  true,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "pricePerMonth":  "Zero commission and no subscription at launch.",
+                "frequency":  "Investing is coded monthly.",
+                "unitEconomics":  "Not stated.",
+                "switching":  "Not stated; default some.",
+                "subsidy":  "Zero commission at launch means pricing below cost to win users.",
+                "buyer":  "Thai retail investors pay or decide.",
+                "regulation":  "Operates as a licensed digital asset exchange.",
+                "competition":  "Other locally licensed exchanges and overseas exchanges already do the same job.",
+                "free":  "Documented service fee is 0.",
+                "channel":  "Not stated.",
+                "trustKinds":  "The exchange holds custody of user assets and moves money.",
+                "pain":  "Not stated as costly each time; default medium."
+            }
+}

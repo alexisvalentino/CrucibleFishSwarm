@@ -1,0 +1,33 @@
+{
+    "n":  125,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "home"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Coded by the demand side: urban households.",
+                "pricePerMonth":  "No customer fee is stated; service prices go to providers.",
+                "free":  "Customers pay no stated fee to the product.",
+                "frequency":  "Mixed household services such as cleaning, repairs and tutoring are coded monthly.",
+                "pain":  "Calling many listings wastes time but the workaround works.",
+                "switching":  "Answering a few questions takes minutes with nothing to move.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Cleaning, beauty and repair providers enter the home.",
+                "competition":  "A large phone and web local-search directory and funded startups already compete.",
+                "regulation":  "No licence or permits are needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

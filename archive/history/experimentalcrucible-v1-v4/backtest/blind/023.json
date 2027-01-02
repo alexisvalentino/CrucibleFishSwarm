@@ -1,0 +1,15 @@
+{
+  "n": 23,
+  "market": "United States",
+  "launchYear": "2016",
+  "idea": "Streaming service for classic, foreign and arthouse films",
+  "targetUsers": "US film enthusiasts and cinephiles.",
+  "coreOffer": "A streaming service of curated classic, foreign, independent and arthouse films with extras.",
+  "currentWorkaround": "General streaming services with thin classic catalogues, DVDs and Blu-rays, niche film sites.",
+  "facts": [
+    "Standard plan costs USD 6.99 per month; adding a premium classic film collection costs USD 10.99 per month.",
+    "About 500 films at launch, 200 of them from a well-known classic film label.",
+    "Run by a classic movie cable channel owned by a large media company.",
+    "A competing arthouse streaming site charges USD 4.99 per month."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+    "n":  101,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "high",
+                   "switching":  "some",
+                   "channel":  "community",
+                   "trustKinds":  [
+                                      "money",
+                                      "data"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "heavy",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Individual young adults open accounts and trade.",
+                "pricePerMonth":  "No commission per trade and no minimum, so no fee.",
+                "free":  "Zero commission means the user pays no fee.",
+                "frequency":  "Investing is coded monthly.",
+                "pain":  "Brokers charge USD 7-10 on every trade, a bad deal for small amounts.",
+                "switching":  "Opening a new brokerage account and funding it takes more than 5 minutes but no hardware or contract change from an existing habit.",
+                "channel":  "Invite beta and waiting list from a student hackathon demo.",
+                "trustKinds":  "Holds and moves the users money and identity data in a brokerage account.",
+                "competition":  "Established online discount brokers already do the job.",
+                "regulation":  "Registered broker-dealer under SEC and FINRA rules.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

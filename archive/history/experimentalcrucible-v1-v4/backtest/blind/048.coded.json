@@ -1,0 +1,33 @@
+{
+    "n":  48,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "community",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "good"
+               },
+    "why":  {
+                "buyer":  "Coded by demand side, shoppers.",
+                "pricePerMonth":  "Buyers pay only the seller\u0027s price, so 0.",
+                "free":  "Fees fall on sellers, not buyers.",
+                "frequency":  "Marketplace buying is monthly.",
+                "pain":  "Unique handmade goods are a nice-to-have.",
+                "switching":  "Browsing needs nothing moved.",
+                "channel":  "First sellers via online craft communities.",
+                "trustKinds":  "Ordinary checkout only.",
+                "competition":  "A dominant auction marketplace already sells crafts.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Listing and sale fees are stated and sellers ship."
+            }
+}

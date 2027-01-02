@@ -1,0 +1,14 @@
+{
+  "n": 38,
+  "market": "China",
+  "launchYear": "2010",
+  "idea": "Online video site for licensed films and TV series in China",
+  "targetUsers": "Chinese internet users who watch films and TV series online.",
+  "coreOffer": "A website streaming licensed, high-quality films and TV series, unlike user-upload video sites.",
+  "currentWorkaround": "User-upload video sites with pirated clips, pirated DVDs, broadcast TV.",
+  "facts": [
+    "Backed by a large Chinese search engine company.",
+    "Online video in China needs an audiovisual service permit.",
+    "Competes with established user-generated video sites."
+  ]
+}

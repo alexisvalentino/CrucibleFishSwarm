@@ -1,0 +1,16 @@
+{
+  "n": 40,
+  "market": "New Zealand, then global",
+  "launchYear": "2010",
+  "idea": "Browser-based point of sale and inventory for independent shops",
+  "targetUsers": "Independent retailers and small retail chains.",
+  "coreOffer": "Web-based point-of-sale and inventory software that runs in a browser, keeps selling when offline, and syncs stock levels when the connection returns.",
+  "currentWorkaround": "Cash registers and server-based POS software installed in the shop, with stock tracked separately.",
+  "facts": [
+    "Founded in Auckland by a software developer.",
+    "Sold as a monthly subscription paid by the retailer.",
+    "Stores inventory in the browser so sales continue during internet outages.",
+    "Connects to standard shop hardware such as card terminals and barcode scanners.",
+    "Other cloud POS products for small retailers already exist in several markets."
+  ]
+}

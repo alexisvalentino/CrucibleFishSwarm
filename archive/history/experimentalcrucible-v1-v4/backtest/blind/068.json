@@ -1,0 +1,15 @@
+{
+  "n": 68,
+  "market": "United States",
+  "launchYear": "2010",
+  "idea": "Private customer feedback channel for local businesses",
+  "targetUsers": "Local businesses such as restaurants and shops that want to hear complaints and suggestions directly from customers.",
+  "coreOffer": "Customers send feedback to a business from their phones, and the business reads and replies in a web dashboard.",
+  "currentWorkaround": "Comment cards, asking customers in person, or finding out from public review sites after the fact.",
+  "facts": [
+    "Founded by three people in Mountain View and part of a well-known startup accelerator.",
+    "Starts as a mobile-first service, with customers sending feedback from smartphone apps.",
+    "The business is the paying customer; consumers use it free.",
+    "Competes with public online review sites and simple comment-card or survey tools."
+  ]
+}

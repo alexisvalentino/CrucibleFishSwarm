@@ -1,0 +1,16 @@
+{
+  "n": 138,
+  "market": "United States",
+  "launchYear": "2012",
+  "idea": "Live broadcast TV streamed over the internet from rented remote antennas",
+  "targetUsers": "New York City area residents who want to cut cable TV.",
+  "coreOffer": "Each subscriber leases a tiny remote antenna and cloud DVR in a warehouse and watches and records local broadcast channels on internet devices.",
+  "currentWorkaround": "Cable or satellite subscriptions, or a home antenna with no recording or mobile viewing.",
+  "facts": [
+    "Monthly subscription.",
+    "Raised a USD 20.5 million Series A led by a large internet media company.",
+    "Does not pay broadcasters retransmission fees; relies on giving each user an individual antenna.",
+    "Works only inside the local broadcast area; available first in the New York City area.",
+    "Offers all major broadcast channels."
+  ]
+}

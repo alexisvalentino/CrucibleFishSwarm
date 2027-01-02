@@ -1,0 +1,15 @@
+{
+  "n": 44,
+  "market": "United States",
+  "launchYear": "2013",
+  "idea": "Small Bluetooth tag that helps people find lost keys and bags with a phone app",
+  "targetUsers": "Smartphone owners who often misplace keys, wallets, bags and other belongings.",
+  "coreOffer": "A small tag attached to an item; the phone app makes the tag ring when nearby and shows the item's last seen location when it is out of range.",
+  "currentWorkaround": "Searching by hand, spare keys, or simple radio key finders with a separate remote.",
+  "facts": [
+    "One-time purchase per tag; the battery is built in and lasts about a year, after which the tag is replaced.",
+    "Uses Bluetooth Low Energy with a range of about 100 feet and a built-in speaker.",
+    "Sold through pre-orders on its own crowdfunding website before devices shipped.",
+    "Works with smartphone apps on iOS; users pay for the tags themselves."
+  ]
+}

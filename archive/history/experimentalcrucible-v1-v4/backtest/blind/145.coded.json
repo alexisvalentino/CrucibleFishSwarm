@@ -1,0 +1,33 @@
+{
+    "n":  145,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "rarely",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "home"
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Households request services (demand side).",
+                "pricePerMonth":  "All services free at launch.",
+                "free":  "No fee to users.",
+                "frequency":  "Home services and moving are occasional; rarely.",
+                "pain":  "Not stated; default medium.",
+                "switching":  "Submit a request in minutes, nothing to move.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Service providers enter the home.",
+                "competition":  "Alternatives are referrals, flyers and directories, which are manual.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Monetisation undecided."
+            }
+}

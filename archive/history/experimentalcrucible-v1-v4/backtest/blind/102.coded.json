@@ -1,0 +1,33 @@
+{
+    "n":  102,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Swedish adult listeners pay.",
+                "pricePerMonth":  "Flat monthly fee but amount not stated.",
+                "free":  "A subscription fee is charged.",
+                "frequency":  "Listening to audiobooks is media use, coded weekly like video.",
+                "pain":  "Entertainment with free library borrowing available.",
+                "switching":  "Nothing to move; try in minutes.",
+                "channel":  "Not stated.",
+                "trustKinds":  "No money holding, home, children, health or sensitive data.",
+                "competition":  "Alternatives are CDs, downloads and libraries, not a direct subscription.",
+                "regulation":  "Needs publisher content licences but no operating licence.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

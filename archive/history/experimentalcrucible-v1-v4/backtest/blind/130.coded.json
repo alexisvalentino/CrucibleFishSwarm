@@ -1,0 +1,33 @@
+{
+    "n":  130,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  4.37,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Globe subscribers pay for the service.",
+                "pricePerMonth":  "PHP 199 per month = USD 4.37 at the 2015 average rate.",
+                "free":  "Users pay a monthly fee.",
+                "frequency":  "Video is weekly.",
+                "pain":  "Entertainment with broadcast TV and online video as alternatives.",
+                "switching":  "Signing up and streaming takes minutes with nothing to move.",
+                "channel":  "Not stated; targeting Globe subscribers does not say how they are reached.",
+                "trustKinds":  "No money, home, children, health or sensitive data is involved.",
+                "competition":  "Broadcast TV, rentals and online video exist, but no dominant same-job product is named.",
+                "regulation":  "No licence or permits are needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

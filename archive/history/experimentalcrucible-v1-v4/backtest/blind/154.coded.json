@@ -1,0 +1,33 @@
+{
+    "n":  154,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  14.95,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "PC and Mac users pay.",
+                "pricePerMonth":  "USD 14.95 per month.",
+                "free":  "Monthly fee plus games.",
+                "frequency":  "Gaming as entertainment; weekly.",
+                "pain":  "Entertainment; buying games and hardware is a working alternative.",
+                "switching":  "Must buy games again on the service; some.",
+                "channel":  "Not stated.",
+                "trustKinds":  "No trust kinds.",
+                "competition":  "Consoles, discs and downloads dominate.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

@@ -1,0 +1,225 @@
+{
+  "cases": [
+    {
+      "id": "health_clip_activity_tracker",
+      "name": "Clip-On Wireless Activity Tracker",
+      "market": "United States",
+      "launch": "2009",
+      "cutoff": "2008-12-31",
+      "domain": "health",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Small wearable that tracks steps, calories and sleep and uploads the data wirelessly",
+        "targetUsers": "Adults who want to be more active, lose weight or understand their sleep without logging everything by hand.",
+        "coreOffer": "A small clip-on sensor worn all day and night that counts steps, distance, calories burned and sleep, and uploads the data to a website where users track goals over time.",
+        "currentWorkaround": "Basic pedometers, paper or spreadsheet food and exercise logs, and gym equipment readouts.",
+        "region": "United States",
+        "facts": [
+          "One-time purchase of the device; the companion website shows the user's data and goals.",
+          "Founded in 2007 by two engineers in San Francisco; first product, built after about two years of development.",
+          "Shown publicly at a large startup launch conference in 2008, where it placed second.",
+          "Competes with cheap mechanical and digital pedometers and with heart-rate watches aimed at serious athletes.",
+          "Sold directly to consumers who pay for the device themselves."
+        ]
+      }
+    },
+    {
+      "id": "health_learning_thermostat",
+      "name": "Self-Learning Wi-Fi Thermostat",
+      "market": "United States",
+      "launch": "2011",
+      "cutoff": "2010-12-31",
+      "domain": "health",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Wi-Fi thermostat that learns a household's schedule and saves energy",
+        "targetUsers": "Homeowners with central heating and cooling who find programmable thermostats hard to use and want lower energy bills.",
+        "coreOffer": "A thermostat that learns from the temperatures users set over the first weeks, builds its own schedule, senses when nobody is home to switch to energy-saving mode, and can be controlled from a phone.",
+        "currentWorkaround": "Manual or programmable thermostats that most people never program, so heating and cooling run when nobody is home.",
+        "region": "United States",
+        "facts": [
+          "One-time hardware purchase paid by the homeowner; it replaces the existing wall thermostat.",
+          "Works with most standard central heating and cooling systems using standard wiring connections.",
+          "Founded in 2010 by two former consumer-electronics product executives; backed by venture investors before launch.",
+          "Competes with established thermostat makers selling programmable models through hardware stores and installers."
+        ]
+      }
+    },
+    {
+      "id": "health_wifi_video_doorbell",
+      "name": "Wi-Fi Video Doorbell",
+      "market": "United States",
+      "launch": "2013-11",
+      "cutoff": "2013-10-31",
+      "domain": "health",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Doorbell with a camera that lets owners see and talk to visitors from their phone",
+        "targetUsers": "Homeowners who want to know who is at the door when they are inside, away or unable to answer.",
+        "coreOffer": "A Wi-Fi doorbell with a camera, speaker and microphone that sends a phone alert when someone rings, so the owner can see and speak to the visitor from anywhere.",
+        "currentWorkaround": "Ordinary doorbells and peepholes, intercoms, or wired security camera and alarm systems installed by security companies.",
+        "region": "United States",
+        "facts": [
+          "One-time device purchase paid by the homeowner; installs in place of an existing doorbell.",
+          "Pitched as a home alarm system turned inside out, stopping crime at the door before it happens.",
+          "Raised about USD 364,000 in crowdfunded pre-orders against a USD 250,000 target before launch.",
+          "Competes with professionally installed home security systems and standalone security cameras."
+        ]
+      }
+    },
+    {
+      "id": "health_bluetooth_item_finder",
+      "name": "Bluetooth Lost-Item Tracker",
+      "market": "United States",
+      "launch": "2013",
+      "cutoff": "2012-12-31",
+      "domain": "health",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Small Bluetooth tag that helps people find lost keys and bags with a phone app",
+        "targetUsers": "Smartphone owners who often misplace keys, wallets, bags and other belongings.",
+        "coreOffer": "A small tag attached to an item; the phone app makes the tag ring when nearby and shows the item's last seen location when it is out of range.",
+        "currentWorkaround": "Searching by hand, spare keys, or simple radio key finders with a separate remote.",
+        "region": "United States",
+        "facts": [
+          "One-time purchase per tag; the battery is built in and lasts about a year, after which the tag is replaced.",
+          "Uses Bluetooth Low Energy with a range of about 100 feet and a built-in speaker.",
+          "Sold through pre-orders on its own crowdfunding website before devices shipped.",
+          "Works with smartphone apps on iOS; users pay for the tags themselves."
+        ]
+      }
+    },
+    {
+      "id": "health_athlete_recovery_strap",
+      "name": "Screenless Recovery Tracking Strap for Athletes",
+      "market": "United States",
+      "launch": "2015",
+      "cutoff": "2014-12-31",
+      "domain": "health",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Screenless wrist strap that measures athletes' strain, recovery and sleep",
+        "targetUsers": "Competitive and professional athletes and their teams who want to train hard without overtraining.",
+        "coreOffer": "A wrist strap with no screen or buttons that continuously records heart rate, heart rate variability and sleep, and gives a daily recovery score in a phone app.",
+        "currentWorkaround": "Chest-strap heart-rate monitors used during workouts, coach judgment, and general fitness bands.",
+        "region": "United States",
+        "facts": [
+          "Founded in 2012 by a college athlete and two co-founders; incubated at a university innovation lab.",
+          "All data is viewed in a phone app because the device has no display.",
+          "Aimed first at elite athletes and sports teams rather than the mass fitness market.",
+          "Competes with mass-market fitness bands and with chest-strap heart-rate monitors."
+        ]
+      }
+    },
+    {
+      "id": "health_bedside_sleep_tracker",
+      "name": "Bedside Sleep Tracker with Pillow Sensor",
+      "market": "United States",
+      "launch": "2015-02-24",
+      "cutoff": "2015-02-23",
+      "domain": "health",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Bedside device and pillow clip that track sleep and the bedroom environment",
+        "targetUsers": "Adults who want to understand and improve their sleep without wearing a device in bed.",
+        "coreOffer": "A bedside sensor that tracks temperature, light, sound and air particles, plus a small clip on the pillow that tracks movement; an app gives a nightly sleep score and a smart alarm wakes the user at a light point in the sleep cycle.",
+        "currentWorkaround": "Wrist fitness trackers with sleep modes, phone sleep apps, or nothing.",
+        "region": "United States",
+        "facts": [
+          "One-time hardware purchase paid by the consumer; the app is included.",
+          "The team chose a bedside device over a wearable, expecting people to keep using it longer.",
+          "Took pre-orders through a 2014 crowdfunding campaign that raised about USD 2.4 million, plus about USD 10.5 million in venture funding.",
+          "Competes with wrist activity trackers that already track sleep and with free phone apps."
+        ]
+      }
+    },
+    {
+      "id": "health_epaper_smartwatch",
+      "name": "E-Paper Smartwatch for Phone Notifications",
+      "market": "United States",
+      "launch": "2012-04-11",
+      "cutoff": "2012-04-10",
+      "domain": "health",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Smartwatch with an e-paper screen that shows phone messages and runs apps",
+        "targetUsers": "iPhone and Android owners who want to see messages and notifications without taking out their phone.",
+        "coreOffer": "A watch with a low-power e-paper display that connects to the phone, shows messages and notifications, and runs downloadable watch faces and apps.",
+        "currentWorkaround": "Checking the phone for every notification, or ordinary and sports watches with no phone link.",
+        "region": "United States (shipping worldwide)",
+        "facts": [
+          "Sold as pre-orders on a crowdfunding site: USD 115 for backers (USD 99 for the first 200), against a planned USD 150 retail price.",
+          "Crowdfunding goal is USD 100,000 after traditional investors declined to fund the hardware.",
+          "The team went through a startup accelerator, raised USD 375,000 from angels, and had already sold an earlier smartwatch for BlackBerry phones.",
+          "Few phone-connected watches exist; most are niche products from phone makers."
+        ]
+      }
+    },
+    {
+      "id": "health_autonomous_camera_drone",
+      "name": "Autonomous Follow-Me Camera Drone",
+      "market": "United States",
+      "launch": "2015-05",
+      "cutoff": "2015-04-30",
+      "domain": "health",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Throw-and-fly camera drone that follows the user and films them automatically",
+        "targetUsers": "Outdoor and action-sports enthusiasts and travelers who want video of themselves without a camera operator.",
+        "coreOffer": "A waterproof quadcopter camera that uses GPS and computer vision to follow a small wearable tracker and record 1080p video and photos with no pilot.",
+        "currentWorkaround": "Helmet or handheld action cameras, a friend filming, or manually piloted camera drones.",
+        "region": "United States",
+        "facts": [
+          "One-time device purchase, sold first as discounted pre-orders before production.",
+          "Founded in 2013 by two university robotics lab graduates; seed round led by angel investors in 2014.",
+          "Competes with manually piloted consumer camera drones and with other autonomous drone projects in development.",
+          "Recreational drone flying rules apply to users."
+        ]
+      }
+    },
+    {
+      "id": "health_pocket_selfie_drone",
+      "name": "Palm-Sized Selfie Camera Drone",
+      "market": "United Kingdom and international",
+      "launch": "2014-11-24",
+      "cutoff": "2014-11-23",
+      "domain": "health",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Palm-sized phone-controlled drone with an HD camera for aerial selfies",
+        "targetUsers": "Consumers who want aerial photos and video of themselves without buying or learning to fly a large drone.",
+        "coreOffer": "A small quadcopter with a high-definition camera, controlled from a smartphone, that can hover and take aerial photos and video.",
+        "currentWorkaround": "Selfie sticks, action cameras, or larger and more expensive consumer drones.",
+        "region": "United Kingdom, shipping internationally",
+        "facts": [
+          "Sold as pre-orders through a crowdfunding campaign with a goal of GBP 125,000.",
+          "One-time device purchase paid by the consumer.",
+          "Built by a small UK engineering firm making its first consumer product.",
+          "Competes with larger consumer camera drones and toy drones."
+        ]
+      }
+    },
+    {
+      "id": "health_hud_motorcycle_helmet",
+      "name": "Smart Motorcycle Helmet with Heads-Up Display",
+      "market": "United States",
+      "launch": "2014-08",
+      "cutoff": "2014-07-31",
+      "domain": "health",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Motorcycle helmet with a heads-up display and rear-view camera",
+        "targetUsers": "Motorcycle riders who want to see behind them and get navigation without looking down at a phone or mirrors.",
+        "coreOffer": "A helmet with a rear-facing camera shown on a heads-up display, Android-based software with voice control, and Bluetooth for music and phone use.",
+        "currentWorkaround": "Standard helmets with mirrors, phone mounts on the handlebars, and add-on Bluetooth intercom units.",
+        "region": "United States",
+        "facts": [
+          "One-time purchase of a premium helmet, sold first as pre-orders on a crowdfunding site.",
+          "Helmets must meet motorcycle helmet safety standards.",
+          "Competes with ordinary helmets plus add-on Bluetooth communicators.",
+          "Founded by a rider who invented the helmet and serves as chief executive."
+        ]
+      }
+    }
+  ]
+}

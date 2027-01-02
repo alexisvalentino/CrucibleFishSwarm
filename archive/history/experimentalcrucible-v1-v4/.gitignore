@@ -1,0 +1,33 @@
+# Dependencies and build output
+node_modules
+dist
+*.tsbuildinfo
+.vercel
+
+# Secrets: keep only the empty template
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Private planning docs and design prompts
+docs/roadmap/
+cruciblefish_final_solution_requirements_design_system.md
+google_sketch_ui_generation_prompt*.md
+
+# Local tool output
+.impeccable/questions
+.shots
+coverage
+*.log
+npm-debug.log*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea
+.vscode/*
+!.vscode/extensions.json

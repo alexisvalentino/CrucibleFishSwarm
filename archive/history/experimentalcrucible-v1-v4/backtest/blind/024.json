@@ -1,0 +1,12 @@
+{
+  "n": 24,
+  "market": "Philippines",
+  "launchYear": "2019",
+  "idea": "Philippines Social App With Spendable Reward Credits",
+  "targetUsers": "Filipino smartphone users active on social media.",
+  "coreOffer": "A photo and video social app where posting and rating content earns electronic gift-card credits (about 1 credit per peso) that users can send to each other and spend at partner merchants.",
+  "currentWorkaround": "Facebook, Instagram, Twitter and TikTok, which do not pay ordinary users for activity.",
+  "facts": [
+    "Price at launch: The app was free to use and no recurring fee is documented, so 0 with priceKnown false and no currency conversion needed."
+  ]
+}

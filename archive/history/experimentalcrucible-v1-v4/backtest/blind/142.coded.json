@@ -1,0 +1,33 @@
+{
+    "n":  142,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Marketplace coded by demand side: consumer buyers.",
+                "pricePerMonth":  "Free, no fee.",
+                "free":  "No fee to users.",
+                "frequency":  "Marketplace buying or selling is monthly.",
+                "pain":  "Not stated; default medium.",
+                "switching":  "Free app, list or browse in minutes.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Ordinary second-hand trading, no trust kinds.",
+                "competition":  "Classified websites, forums and flea markets exist but no dominant product is named.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

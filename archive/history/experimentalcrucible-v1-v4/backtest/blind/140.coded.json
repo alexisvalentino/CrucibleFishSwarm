@@ -1,0 +1,33 @@
+{
+    "n":  140,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "home"
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Coded by the demand side: consumers needing a local professional.",
+                "pricePerMonth":  "No customer fee is stated.",
+                "free":  "Customers pay no stated fee.",
+                "frequency":  "Mixed local services such as cleaning and handyman jobs are coded monthly.",
+                "pain":  "Phoning providers one by one wastes time, but the workaround works.",
+                "switching":  "Posting a request takes minutes with nothing to move.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Cleaners and handymen enter the home.",
+                "competition":  "Classifieds and a just-launched startup exist, but none is named as well-funded or dominant.",
+                "regulation":  "No licence or permits are needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

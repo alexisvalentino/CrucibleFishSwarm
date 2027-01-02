@@ -1,0 +1,33 @@
+{
+    "n":  147,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Busy professionals buy meals.",
+                "pricePerMonth":  "Price not stated, coded 0.",
+                "free":  "Customers pay for the meals the company sells.",
+                "frequency":  "Food delivery is weekly.",
+                "pain":  "Not stated; default medium.",
+                "switching":  "Order in an app quickly.",
+                "channel":  "Not stated.",
+                "trustKinds":  "No trust kinds.",
+                "competition":  "Restaurants and takeaway exist but no dominant product named.",
+                "regulation":  "Own kitchen needs food-safety permits.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Price not stated."
+            }
+}

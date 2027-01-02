@@ -1,0 +1,33 @@
+{
+    "n":  107,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "daily",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Individual smartphone listeners.",
+                "pricePerMonth":  "Paid tier price not stated; main use is free.",
+                "free":  "Free listening tier for the main user.",
+                "frequency":  "Music is coded daily.",
+                "pain":  "Piracy and radio are free options.",
+                "switching":  "Install an app and listen in minutes.",
+                "channel":  "Not stated.",
+                "trustKinds":  "None of the trust kinds apply.",
+                "competition":  "Global stores have thin Arabic catalogues; piracy is informal.",
+                "regulation":  "Needs label licences but no operating licence.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

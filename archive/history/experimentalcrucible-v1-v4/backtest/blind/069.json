@@ -1,0 +1,16 @@
+{
+  "n": 69,
+  "market": "United States",
+  "launchYear": "2013",
+  "idea": "Shareable booking link for external meetings",
+  "targetUsers": "Salespeople, consultants and other professionals who book many meetings with people outside their company.",
+  "coreOffer": "A web tool that reads the user's calendar and gives them a link where others pick an open slot, so no back-and-forth email is needed.",
+  "currentWorkaround": "Back-and-forth emails proposing times, group polling tools, or assistants who coordinate calendars.",
+  "facts": [
+    "Founded in Atlanta by a former enterprise software salesperson frustrated by scheduling sales calls.",
+    "Funded from the founder's savings and a small-business loan, working out of a local co-working incubator.",
+    "Development is outsourced to a software agency in Ukraine.",
+    "Launches as a free version for individual users.",
+    "Competes with group polling schedulers and with the free calendar apps of large tech companies."
+  ]
+}

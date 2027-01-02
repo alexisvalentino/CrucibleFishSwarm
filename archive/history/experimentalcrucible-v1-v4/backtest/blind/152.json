@@ -1,0 +1,12 @@
+{
+  "n": 152,
+  "market": "Thailand",
+  "launchYear": "2016",
+  "idea": "Thailand On-Demand Food and Errand Delivery App",
+  "targetUsers": "Bangkok residents who already use the dominant local messaging app and want food or goods brought to them.",
+  "coreOffer": "A companion app from the messaging company that lets users order food from restaurants, including ones without their own delivery, and send motorbike messengers to pick up and drop off items.",
+  "currentWorkaround": "Calling restaurants that run their own delivery, using an existing food-delivery website or app with a limited restaurant list, hiring a motorbike messenger by phone, or going out in person.",
+  "facts": [
+    "Price at launch: Users pay for the food and per-order delivery charges, and no recurring service fee is documented, so 0 with priceKnown false; no currency conversion was needed."
+  ]
+}

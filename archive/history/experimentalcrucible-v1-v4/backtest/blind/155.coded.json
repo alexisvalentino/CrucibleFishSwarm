@@ -1,0 +1,33 @@
+{
+    "n":  155,
+    "inputs":  {
+                   "buyer":  "smb",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Small retailers and sellers.",
+                "pricePerMonth":  "Free at launch.",
+                "free":  "Free for retailers.",
+                "frequency":  "Selling is coded monthly.",
+                "pain":  "Not stated; default medium.",
+                "switching":  "Must set up products and store; some.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Payments run through an outside payment company; ordinary checkout.",
+                "competition":  "Only large retailers can afford custom storefronts.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

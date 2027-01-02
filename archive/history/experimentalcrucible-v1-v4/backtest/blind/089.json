@@ -1,0 +1,16 @@
+{
+  "n": 89,
+  "market": "United States",
+  "launchYear": "2006",
+  "idea": "Website that analyses uploaded bank statements and shows money-saving tips from other users",
+  "targetUsers": "US adults who want to see where their money goes and get practical saving advice from people with similar spending.",
+  "coreOffer": "Users upload bank and card statement files; the site tags and totals spending, sets category targets and goals, and shows tips from other users who shop at the same merchants.",
+  "currentWorkaround": "Paid desktop finance programs, spreadsheets, and personal finance blogs.",
+  "facts": [
+    "Free to use.",
+    "Users upload statement files or use a desktop uploader, so the site never holds bank passwords.",
+    "Positioned for everyday spending, with no bill pay or stock tracking, unlike desktop finance software.",
+    "Competes with paid desktop finance programs and a few other new online finance sites.",
+    "Small startup; the CEO lists his phone number and office hours on the homepage to gather feedback."
+  ]
+}

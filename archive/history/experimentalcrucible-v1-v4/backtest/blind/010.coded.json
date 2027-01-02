@@ -1,0 +1,33 @@
+{
+    "n":  10,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "rarely",
+                   "pain":  "low",
+                   "switching":  "some",
+                   "channel":  "community",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "pricePerMonth":  "One-time price not stated.",
+                "frequency":  "Aerial selfies happen occasionally, on trips or outings.",
+                "unitEconomics":  "Not stated.",
+                "switching":  "Buy a device but nothing to move; default some.",
+                "subsidy":  "Not stated.",
+                "buyer":  "Consumers buy the device.",
+                "regulation":  "Not stated.",
+                "competition":  "Larger consumer camera drones already do the job.",
+                "free":  "Consumer pays for the device.",
+                "channel":  "Pre-orders via a crowdfunding campaign.",
+                "trustKinds":  "None of the trust kinds apply.",
+                "pain":  "Nice-to-have with selfie sticks and action cameras as options."
+            }
+}

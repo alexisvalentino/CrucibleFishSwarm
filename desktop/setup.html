@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self';"
+    />
+    <title>CrucibleFishSwarm — Desktop Setup</title>
+    <link rel="icon" type="image/png" href="./assets/icon.png" />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0d0e10;
+        --card: #15171c;
+        --card-2: #1c1f26;
+        --border: #272b34;
+        --text: #eceef2;
+        --muted: #9aa3b2;
+        --accent: #10b981;
+        --accent-hover: #059669;
+        --danger: #f87171;
+        --warn: #fbbf24;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        min-height: 100%;
+        background: var(--bg);
+        color: var(--text);
+        font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        font-size: 14px;
+        line-height: 1.5;
+      }
+
+      .container {
+        max-width: 540px;
+        height: 100dvh;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .settings-body {
+        min-height: 0;
+        flex: 1;
+        overflow-y: auto;
+        padding: 20px 24px 4px;
+      }
+
+      .header {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 20px;
+      }
+
+      .logo {
+        width: 40px;
+        height: 40px;
+        flex-shrink: 0;
+        image-rendering: pixelated;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 19px;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+      }
+
+      .subtitle {
+        margin: 2px 0 0;
+        font-size: 12.5px;
+        color: var(--muted);
+      }
+
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 18px;
+        margin-bottom: 14px;
+      }
+
+      label {
+        display: block;
+        font-size: 12.5px;
+        font-weight: 500;
+        color: #d6dbe4;
+        margin-bottom: 6px;
+      }
+
+      .input-row {
+        display: flex;
+        gap: 8px;
+      }
+
+      .input-row input { min-width: 0; }
+      .input-row button { flex-shrink: 0; }
+
+      input[type='password'],
+      input[type='text'],
+      input[type='url'],
+      select {
+        width: 100%;
+        background: #0d0f13;
+        border: 1px solid var(--border);
+        color: var(--text);
+        border-radius: 8px;
+        padding: 9px 11px;
+        font-size: 13.5px;
+        font-family: inherit;
+        outline: none;
+        transition: border-color 0.15s;
+      }
+
+      input:focus,
+      select:focus {
+        border-color: var(--accent);
+      }
+
+      .provider-fields {
+        display: grid;
+        gap: 10px;
+        margin: 12px 0;
+      }
+
+      [hidden] {
+        display: none;
+      }
+
+      .hint {
+        margin-top: 7px;
+        font-size: 12px;
+        color: var(--muted);
+      }
+
+      .hint a {
+        color: #34d399;
+        text-decoration: none;
+      }
+
+      .hint a:hover {
+        text-decoration: underline;
+      }
+      .warning-hint {
+        border: 1px solid rgba(251, 191, 36, .25);
+        border-radius: 10px;
+        background: rgba(251, 191, 36, .06);
+        color: #fde68a;
+        padding: 10px 12px;
+      }
+
+      .badge-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        margin-bottom: 10px;
+      }
+
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 11.5px;
+        padding: 3px 9px;
+        border-radius: 999px;
+        border: 1px solid var(--border);
+        background: var(--card-2);
+        color: var(--muted);
+      }
+
+      .pill.ok {
+        border-color: rgba(16, 185, 129, 0.4);
+        background: rgba(16, 185, 129, 0.12);
+        color: #6ee7b7;
+      }
+
+      .provider-checks {
+        display: grid;
+        gap: 6px;
+        border-top: 1px solid var(--border);
+        margin-top: 14px;
+        padding-top: 12px;
+      }
+
+      .provider-checks .hint { margin: 0; }
+      .provider-checks button { justify-self: start; }
+      .provider-fields summary { cursor: pointer; color: var(--text); }
+      .provider-fields details[open] > label { margin-top: 8px; }
+      #forgetProviderRow { margin-top: 12px; }
+
+      button {
+        font-family: inherit;
+        font-size: 13px;
+        font-weight: 500;
+        border-radius: 8px;
+        padding: 9px 14px;
+        border: 1px solid var(--border);
+        background: var(--card-2);
+        color: var(--text);
+        cursor: pointer;
+        transition: background 0.15s, border-color 0.15s, opacity 0.15s;
+      }
+
+      button:hover:not(:disabled) {
+        background: #252933;
+        border-color: #3a404f;
+      }
+
+      button:focus-visible,
+      input:focus-visible,
+      select:focus-visible,
+      summary:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+      }
+
+      button:disabled {
+        opacity: 0.55;
+        cursor: not-allowed;
+      }
+
+      button.primary {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: #062118;
+        font-weight: 600;
+      }
+
+      button.primary:hover:not(:disabled) {
+        background: var(--accent-hover);
+        border-color: var(--accent-hover);
+      }
+
+      button.ghost {
+        background: transparent;
+      }
+
+      button.small {
+        padding: 6px 10px;
+        font-size: 12px;
+      }
+
+      .status {
+        font-size: 12.5px;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        max-height: 24dvh;
+        overflow-y: auto;
+      }
+
+      .status:not(:empty) { margin-bottom: 8px; }
+      .status:focus { outline: none; }
+
+      .status.ok {
+        color: #6ee7b7;
+      }
+
+      .setup-toast {
+        position: fixed;
+        z-index: 2;
+        right: 16px;
+        bottom: 76px;
+        width: min(380px, calc(100% - 32px));
+        align-items: flex-start;
+        gap: 10px;
+        padding: 12px;
+        border: 1px solid #74394c;
+        border-radius: 12px;
+        background: #17191f;
+        color: #ffe4e6;
+        font-size: 13px;
+        line-height: 1.5;
+      }
+
+      .setup-toast:not([hidden]) { display: flex; }
+      .setup-toast p { flex: 1; margin: 0; }
+      .setup-toast button { min-height: 44px; }
+
+      .status.info {
+        color: var(--muted);
+      }
+
+      .actions {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .actions-right {
+        display: flex;
+        gap: 8px;
+        margin-left: auto;
+        flex-wrap: wrap;
+      }
+
+      .settings-footer {
+        flex-shrink: 0;
+        padding: 12px 24px 16px;
+        border-top: 1px solid var(--border);
+        background: var(--bg);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <main class="settings-body">
+      <div class="header">
+        <img class="logo" src="./assets/icon.png" width="40" height="40" alt="" />
+        <div>
+          <h1>Provider settings</h1>
+          <p id="providerSummary" class="subtitle">Choose a provider or continue offline.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <label for="providerMode">Model provider</label>
+        <select id="providerMode">
+          <option value="gemini">Gemini</option>
+          <option value="openai-compatible">OpenAI-compatible · experimental</option>
+          <option value="anthropic-compatible">Anthropic-compatible · experimental</option>
+          <option value="offline">Offline</option>
+        </select>
+
+        <div id="keyHeading" class="badge-row" style="margin-top: 12px">
+          <label id="keyLabel" for="apiKey" style="margin: 0">Gemini API key</label>
+          <span id="keyStatusPill" class="pill">Checking...</span>
+        </div>
+
+        <div id="keyFields" class="input-row">
+          <input
+            id="apiKey"
+            type="password"
+            autocomplete="off"
+            spellcheck="false"
+            maxlength="4096"
+            placeholder="Paste your GEMINI_API_KEY (AIza...)"
+          />
+          <button id="toggleVisBtn" type="button" class="small" aria-label="Show API key">Show</button>
+        </div>
+        <p id="keyHint" class="hint" hidden>Changing the base URL requires re-entering the API key.</p>
+        <div id="backupFields" class="provider-fields" hidden>
+          <p class="hint warning-hint">Compatible providers are experimental. Gemini is recommended for the most predictable runs.</p>
+          <div>
+            <label for="providerBaseUrl">Base URL</label>
+            <input id="providerBaseUrl" type="url" autocomplete="off" spellcheck="false" maxlength="2048" />
+          </div>
+          <h3>Model selection</h3>
+          <label for="providerModel">Primary model</label>
+          <input id="providerModel" type="text" autocomplete="off" spellcheck="false" maxlength="256" required />
+          <label for="fastModel">Fast / utility model</label>
+          <input id="fastModel" type="text" autocomplete="off" spellcheck="false" maxlength="256" required />
+          <p class="hint">Both model IDs are required. You can use the same ID in both fields.</p>
+        </div>
+
+        <p id="geminiHint" class="hint">
+          <span id="geminiStorageHint">Your key is saved on this PC.</span>
+          Get one from <a href="https://aistudio.google.com/apikey" target="_blank" rel="noreferrer">Google AI Studio</a>.
+        </p>
+        <div id="geminiModelDetails" class="provider-fields">
+          <h3>Model selection</h3>
+          <label for="geminiPrimaryModel">Primary model</label>
+          <input id="geminiPrimaryModel" type="text" required autocomplete="off" spellcheck="false" maxlength="256" placeholder="gemini-4-neon" />
+          <p class="hint">Use a model your Gemini account can access. If you only have one model, use it for both fields.</p>
+          <label for="geminiFastModel">Fast / utility model</label>
+          <input id="geminiFastModel" type="text" required autocomplete="off" spellcheck="false" maxlength="256" placeholder="gemini-4-helium" />
+        </div>
+        <p id="backupHint" class="hint" hidden>Chat and simulation agents use this model. Without web search, research uses local references. Your keys are encrypted on this PC.</p>
+        <p id="offlineHint" class="hint" hidden>The local simulation engine stays available. No LLM requests are made.</p>
+        <div id="compatibleOptions" class="provider-fields" hidden>
+          <details id="fallbackDetails">
+            <summary>Fallback models (optional)</summary>
+            <label for="fallbackModel">Recovery model</label>
+            <input id="fallbackModel" type="text" autocomplete="off" spellcheck="false" maxlength="256" />
+            <p class="hint">Optional recovery model on the same endpoint and API key.</p>
+          </details>
+          <details open>
+            <summary id="searchSummary">Web research (required)</summary>
+            <p class="hint warning-hint">Required for grounded compatible-provider runs. Gemini already includes Google grounding; these providers need one of the methods below.</p>
+            <div id="searchFields">
+              <label for="nativeSearch">Search method</label>
+              <select id="nativeSearch">
+                <option value="auto">Automatic</option>
+                <option value="brave">Brave Search</option>
+                <option value="browser-harness">Managed browser harness (any model)</option>
+                <option value="openrouter-plugin">OpenRouter web plugin</option>
+                <option value="anthropic-server-tool">Anthropic web search tool</option>
+                <option value="openai-responses">OpenAI Responses web search</option>
+              </select>
+              <p id="searchMethodHint" class="hint"></p>
+              <details id="braveOptions">
+              <summary id="braveSummary">Brave options (optional)</summary>
+              <label for="searchApiKey">Brave Search API key</label>
+              <input id="searchApiKey" type="password" autocomplete="off" maxlength="4096" />
+              <p class="hint" id="braveHint"></p>
+              </details>
+              <button id="searchTestBtn" type="button">Test web search</button>
+            </div>
+          </details>
+        </div>
+        <div id="forgetProviderRow" hidden>
+          <label for="forgetProvider">Remove saved provider on save</label>
+          <select id="forgetProvider"></select>
+        </div>
+
+      </div>
+      </main>
+
+      <footer class="settings-footer">
+      <div id="statusMsg" class="status info" role="status" aria-live="polite" tabindex="-1"></div>
+      <div class="actions">
+        <button id="secondaryBtn" type="button" class="ghost">Continue in Offline Mode</button>
+        <div class="actions-right">
+          <button id="testBtn" type="button">Test connection</button>
+          <button id="saveBtn" type="button" class="primary">Save &amp; Launch Studio</button>
+        </div>
+      </div>
+      </footer>
+    </div>
+
+    <div id="setupToast" class="setup-toast" hidden>
+      <p id="setupToastMessage" role="alert"></p>
+      <button id="dismissSetupToast" type="button">Dismiss</button>
+    </div>
+    <script src="./setup.js" defer></script>
+  </body>
+</html>

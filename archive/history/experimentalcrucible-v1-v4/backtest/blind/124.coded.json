@@ -1,0 +1,33 @@
+{
+    "n":  124,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Enthusiasts buy the device.",
+                "pricePerMonth":  "One-time purchase with no price stated.",
+                "free":  "The user pays for the device.",
+                "frequency":  "Outdoor and action-sports sessions are coded weekly.",
+                "pain":  "Filming oneself is a nice-to-have with action cameras and friends as workarounds.",
+                "switching":  "Buying and learning a device takes more than 5 minutes but nothing is installed.",
+                "channel":  "Not stated; pre-orders are a sales format, not a stated channel.",
+                "trustKinds":  "No money, home, children, health or sensitive data is involved.",
+                "competition":  "Manually piloted consumer camera drones and action cameras already do the filming job.",
+                "regulation":  "Recreational drone flying rules apply but no licence is needed.",
+                "subsidy":  "Discounted pre-orders are mentioned, but the plan is not said to depend on below-cost pricing.",
+                "unitEconomics":  "Not stated."
+            }
+}

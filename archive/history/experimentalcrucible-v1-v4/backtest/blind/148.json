@@ -1,0 +1,15 @@
+{
+  "n": 148,
+  "market": "United States",
+  "launchYear": "2008",
+  "idea": "Cloud Telephony API for Developers",
+  "targetUsers": "Software developers who want to add phone calls to web applications.",
+  "coreOffer": "A hosted web API to make and receive phone calls from code, with no telecom hardware.",
+  "currentWorkaround": "Buy on-premise phone systems or sign contracts with telecom carriers and integrate their equipment.",
+  "facts": [
+    "Charges pay-as-you-go per minute of call usage, with no contracts or setup fees.",
+    "Developers and the companies they work for pay for usage.",
+    "Incumbents are telecom carriers and on-premise phone and IVR system vendors.",
+    "Plans to reach first users through developer evangelism and hackathons."
+  ]
+}

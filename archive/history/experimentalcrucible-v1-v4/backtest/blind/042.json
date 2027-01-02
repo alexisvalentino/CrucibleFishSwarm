@@ -1,0 +1,16 @@
+{
+  "n": 42,
+  "market": "United States",
+  "launchYear": "2013",
+  "idea": "US Flat-Rate Wash-and-Fold Pickup Service",
+  "targetUsers": "Time-strapped tech workers in San Francisco and Silicon Valley.",
+  "coreOffer": "Schedule a pickup online; a driver collects a bag of laundry, a partner laundromat washes and folds it, and it is returned within two days.",
+  "currentWorkaround": "Use a laundromat or in-building machines, drop clothes at a public laundry locker, or use pay-by-pound pickup services.",
+  "facts": [
+    "Flat $25 for the first bag per pickup and $15 for each extra bag.",
+    "Two fixed pickup and drop-off windows per day.",
+    "Washing is done by partner laundromats at negotiated discounts.",
+    "Competitors include laundry locker services and several local pickup services that charge by the pound.",
+    "Founders pivoted into the idea during a startup accelerator."
+  ]
+}

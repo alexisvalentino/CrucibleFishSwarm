@@ -1,0 +1,33 @@
+{
+    "n":  82,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "thin"
+               },
+    "why":  {
+                "buyer":  "Office workers and residents order.",
+                "pricePerMonth":  "Price not stated; meals are goods.",
+                "free":  "No service fee stated.",
+                "frequency":  "Food delivery is weekly.",
+                "pain":  "Not stated; restaurants and portals are a fine workaround.",
+                "switching":  "Try an app order in minutes.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Food delivery involves none of the listed trust kinds.",
+                "competition":  "Restaurant delivery portals already serve Manhattan.",
+                "regulation":  "Food preparation needs permits but no licence.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "It cooks and delivers with its own staff, so labour is a large share of each order."
+            }
+}

@@ -1,0 +1,15 @@
+{
+  "n": 27,
+  "market": "United Kingdom",
+  "launchYear": "2013",
+  "idea": "London delivery service for quality restaurants that do not deliver",
+  "targetUsers": "Office workers and residents in London who want food from good restaurants at home or at work.",
+  "coreOffer": "An online service that takes orders for restaurants without their own delivery and sends self-employed bicycle or motorbike couriers to deliver them.",
+  "currentWorkaround": "Eat out, collect takeaway in person, or order from takeaway shops that deliver themselves.",
+  "facts": [
+    "Revenue comes from a commission charged to restaurants plus a per-order delivery fee paid by the customer.",
+    "Couriers are self-employed and ride bicycles or motorbikes.",
+    "The large existing order portal lists takeaways that do their own delivery.",
+    "Most higher-end restaurants do not deliver."
+  ]
+}

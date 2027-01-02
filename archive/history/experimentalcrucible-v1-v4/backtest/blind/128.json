@@ -1,0 +1,16 @@
+{
+  "n": 128,
+  "market": "United States",
+  "launchYear": "2013",
+  "idea": "Unlimited e-book reading app for a monthly fee",
+  "targetUsers": "Frequent readers in the US who read on phones.",
+  "coreOffer": "A smartphone app giving unlimited reading from a large library of e-books for one monthly fee.",
+  "currentWorkaround": "Buying e-books one at a time from large online stores, or borrowing from libraries.",
+  "facts": [
+    "Price is USD 9.95 per month.",
+    "Access opens by invitation on a first-come, first-served basis.",
+    "One of the five largest publishers has licensed its catalogue.",
+    "Raised USD 3 million seed in October 2012.",
+    "Available on one smartphone platform only at launch."
+  ]
+}

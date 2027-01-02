@@ -1,0 +1,33 @@
+{
+    "n":  97,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  3,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Fans subscribe.",
+                "pricePerMonth":  "USD 3 per month.",
+                "free":  "Early access is paid.",
+                "frequency":  "Video is weekly.",
+                "pain":  "Entertainment with a dominant free option.",
+                "switching":  "Try in minutes.",
+                "channel":  "Not stated.",
+                "trustKinds":  "No listed trust kinds.",
+                "competition":  "The dominant free video site does the same job.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Promising creators more revenue is not stated as below cost.",
+                "unitEconomics":  "Not stated."
+            }
+}

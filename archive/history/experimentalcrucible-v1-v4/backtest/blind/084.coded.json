@@ -1,0 +1,33 @@
+{
+    "n":  84,
+    "inputs":  {
+                   "buyer":  "enterprise",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "daily",
+                   "pain":  "medium",
+                   "switching":  "hard",
+                   "channel":  "sales",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Enterprise IT budgets pay.",
+                "pricePerMonth":  "Price not stated.",
+                "free":  "It is sold to enterprises.",
+                "frequency":  "Infrastructure is used daily.",
+                "pain":  "Not stated.",
+                "switching":  "Requires installing a hardware appliance.",
+                "channel":  "Sold to enterprises as an appliance, implying direct sales.",
+                "trustKinds":  "No listed trust kinds.",
+                "competition":  "VMware and public clouds already do the job.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

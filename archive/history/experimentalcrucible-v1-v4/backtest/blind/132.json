@@ -1,0 +1,12 @@
+{
+  "n": 132,
+  "market": "Singapore",
+  "launchYear": "2015",
+  "idea": "Singapore Grocery Concierge",
+  "targetUsers": "Singapore households that want groceries delivered without visiting a supermarket.",
+  "coreOffer": "An on-demand grocery concierge service that shops at partner supermarkets and delivers the order to a household.",
+  "currentWorkaround": "Visit a supermarket, arrange a grocery delivery, or ask another person to shop.",
+  "facts": [
+    "Price at launch: Basket prices are goods; launch delivery and service fees are unknown, so coded 0."
+  ]
+}

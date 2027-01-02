@@ -1,0 +1,15 @@
+{
+  "n": 139,
+  "market": "United States",
+  "launchYear": "2013",
+  "idea": "Cloud photo library that backs up and sorts all your photos",
+  "targetUsers": "Smartphone and camera owners with large, scattered photo collections.",
+  "coreOffer": "A service that uploads all photos from phone and computer, organises them automatically and emails daily photos from the same day in past years.",
+  "currentWorkaround": "Photos left on phones and hard drives, manual backups, general cloud storage.",
+  "facts": [
+    "Free tier shows the past year of photos; unlimited storage costs USD 4.99 per month or USD 49 per year.",
+    "Photos are stored on a third-party cloud hosting provider, paid per use.",
+    "Small team based in San Francisco.",
+    "Large tech companies offer photo backup features."
+  ]
+}

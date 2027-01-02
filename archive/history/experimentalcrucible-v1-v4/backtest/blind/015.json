@@ -1,0 +1,16 @@
+{
+  "n": 15,
+  "market": "United States",
+  "launchYear": "2014",
+  "idea": "US Anonymous Posting App Among Friends",
+  "targetUsers": "Smartphone users, starting with tech workers in Silicon Valley, who want to share thoughts without their name attached.",
+  "coreOffer": "A mobile app that shows anonymous posts from people in your phone contacts and their friends, so you know a friend wrote it but not which one.",
+  "currentWorkaround": "Post under your real name on social networks, or use public anonymous apps and confession sites.",
+  "facts": [
+    "Free to use; no revenue model at launch.",
+    "Another anonymous confession app already exists.",
+    "Founded by a former payments product lead and a former product manager at a large internet company.",
+    "Raised about $1.2 million in seed funding before launch.",
+    "Released first to a small circle in Silicon Valley, relying on word of mouth."
+  ]
+}

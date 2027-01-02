@@ -1,0 +1,16 @@
+{
+  "n": 31,
+  "market": "United States",
+  "launchYear": "2013",
+  "idea": "Car insurance priced by the mile for low-mileage drivers",
+  "targetUsers": "City drivers who drive under 10,000 miles a year and use bikes, transit or ride-hailing during the week.",
+  "coreOffer": "Car insurance priced as a base rate plus a per-mile fee, measured by a free device plugged into the car's diagnostic port that also feeds a driving app.",
+  "currentWorkaround": "Standard car insurance priced on driver profile and averages, regardless of distance driven.",
+  "facts": [
+    "Drivers pay a base price plus about 2 to 4 US cents per mile; the average low-mileage tester saves about USD 400 a year.",
+    "The plug-in device and app are free; the company earns a cut of insurance premiums.",
+    "Policies are white-labelled from a major carrier that carries the risk.",
+    "Insurance plans need approval state by state.",
+    "Raised USD 14 million from venture investors before launch; plans to ship 10,000 devices on launch day."
+  ]
+}

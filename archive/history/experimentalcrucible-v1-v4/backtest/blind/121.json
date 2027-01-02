@@ -1,0 +1,15 @@
+{
+  "n": 121,
+  "market": "Brazil",
+  "launchYear": "2014",
+  "idea": "No-annual-fee credit card managed entirely through a mobile app in Brazil",
+  "targetUsers": "Brazilian adults frustrated with high fees, poor service and branch visits at the large banks.",
+  "coreOffer": "An international credit card with no annual fee that users apply for, control and get support for entirely in a smartphone app.",
+  "currentWorkaround": "Credit cards from a handful of large incumbent banks that charge annual fees and high interest and require branch or call-centre contact.",
+  "facts": [
+    "No annual fee; revenue from card interchange and interest on revolving balances.",
+    "Brazilian retail banking is concentrated in a few large banks with high fees.",
+    "Raised a seed round from US and Latin American venture investors before launch.",
+    "Card runs on a major international card network and is issued under Brazilian central bank rules for payment institutions."
+  ]
+}

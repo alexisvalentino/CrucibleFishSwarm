@@ -1,0 +1,33 @@
+{
+    "n":  65,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  3.81,
+                   "free":  true,
+                   "frequency":  "daily",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "warm",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Smartphone listeners.",
+                "pricePerMonth":  "Premium RM14.90, about USD 3.81 a month.",
+                "free":  "Base tier is free and ad-supported.",
+                "frequency":  "Music is daily.",
+                "pain":  "Entertainment with many free options.",
+                "switching":  "Install an app, nothing to move.",
+                "channel":  "Many target users already use the operator chat app.",
+                "trustKinds":  "None of the listed trust kinds.",
+                "competition":  "Spotify and Deezer already in market.",
+                "regulation":  "No licence stated.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

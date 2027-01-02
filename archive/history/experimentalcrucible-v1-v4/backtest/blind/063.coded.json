@@ -1,0 +1,33 @@
+{
+    "n":  63,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "some",
+                   "channel":  "community",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "some",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Riders buy for themselves.",
+                "pricePerMonth":  "One-time premium price not stated.",
+                "free":  "A paid purchase.",
+                "frequency":  "Typical riding taken as weekly.",
+                "pain":  "Safety gain but mirrors and add-ons are a workable workaround.",
+                "switching":  "Buying a new helmet, not installing hardware or moving data.",
+                "channel":  "Pre-orders on a crowdfunding site.",
+                "trustKinds":  "Safety device but none of the listed trust kinds.",
+                "competition":  "Only ordinary helmets plus add-on units, no dominant HUD helmet.",
+                "regulation":  "Must meet helmet safety standards, no licence.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

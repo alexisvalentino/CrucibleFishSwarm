@@ -1,0 +1,230 @@
+{
+  "cases": [
+    {
+      "id": "fintech_uk_sme_p2p_lending",
+      "name": "UK Peer-to-Peer Small Business Lending Marketplace",
+      "market": "United Kingdom",
+      "launch": "2010-08-01",
+      "cutoff": "2010-07-31",
+      "domain": "fintech",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "UK online marketplace where individuals lend directly to small businesses",
+        "targetUsers": "UK small and medium-sized businesses that need term loans, and individual savers looking for higher returns.",
+        "coreOffer": "A website where businesses post loan requests after a credit check and many individual lenders each fund part of a loan at a set interest rate.",
+        "currentWorkaround": "Businesses borrow from high-street banks or use overdrafts and credit cards; savers use bank deposit accounts.",
+        "region": "United Kingdom",
+        "facts": [
+          "Businesses repay interest to the individual lenders who fund their loans; the platform arranges the loans.",
+          "Launches after the financial crisis, when UK banks are cutting lending to small businesses to strengthen their balance sheets.",
+          "The first UK peer-to-peer lender, operating since 2005, lends to consumers rather than businesses.",
+          "Founded by three friends who quit their jobs in 2009 to build it."
+        ]
+      }
+    },
+    {
+      "id": "fintech_nordic_mobile_card_reader",
+      "name": "Smartphone Chip Card Reader for Small Merchants",
+      "market": "Sweden",
+      "launch": "2011-08-18",
+      "cutoff": "2011-08-17",
+      "domain": "fintech",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Smartphone card reader and app that lets small merchants accept chip cards",
+        "targetUsers": "Small Swedish merchants, sole traders and market sellers who take few card payments.",
+        "coreOffer": "A small chip card reader that connects to an iPhone, with an app that processes card payments and records sales.",
+        "currentWorkaround": "Rent a bank card terminal on a monthly contract, or accept only cash and bank transfers.",
+        "region": "Sweden",
+        "facts": [
+          "Merchants pay a fee on each card transaction rather than renting a terminal.",
+          "Sweden's card market is dominated by chip cards, so readers that only swipe magnetic stripes do not fit local demand.",
+          "A US smartphone card reader launched in 2009 swipes magnetic stripes and is not offered in Sweden.",
+          "The reader works with chip and signature, and the app runs on iOS only at launch.",
+          "Readers are first released in limited numbers."
+        ]
+      }
+    },
+    {
+      "id": "fintech_us_app_renters_insurance",
+      "name": "App-Based Renters and Homeowners Insurer",
+      "market": "United States",
+      "launch": "2016-09-21",
+      "cutoff": "2016-09-20",
+      "domain": "fintech",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Licensed insurer selling renters and homeowners policies through a chatbot app",
+        "targetUsers": "Renters and homeowners in New York, especially young first-time buyers of insurance.",
+        "coreOffer": "Buy a policy in minutes through an app chatbot and file claims in the app, with many claims settled automatically.",
+        "currentWorkaround": "Buy from large incumbent insurers through agents, brokers or comparison sites.",
+        "region": "New York State",
+        "facts": [
+          "Policyholders pay monthly premiums: renters policies from USD 5 and homeowners policies from USD 35 a month, two to four times below typical prices.",
+          "Underwriting profit left over each year is donated to non-profits chosen by policyholders.",
+          "Holds an initial insurance licence in New York and plans a state-by-state rollout; backed by large reinsurers.",
+          "Founded by two tech entrepreneurs with no insurance background.",
+          "Raised a USD 13 million seed round in December 2015."
+        ]
+      }
+    },
+    {
+      "id": "fintech_us_tech_health_insurer",
+      "name": "Technology-Led Individual Health Insurer",
+      "market": "United States",
+      "launch": "2013-10-01",
+      "cutoff": "2013-09-30",
+      "domain": "fintech",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "New consumer-friendly health insurer selling individual plans on the new public exchanges",
+        "targetUsers": "Individuals in New York who buy their own health insurance, including people newly required to have coverage.",
+        "coreOffer": "Individual health plans with a simple website and app, clear prices and free doctor phone consultations.",
+        "currentWorkaround": "Buy individual plans from large incumbent health insurers, or go uninsured.",
+        "region": "New York State",
+        "facts": [
+          "Members pay monthly premiums; many qualify for federal subsidies when buying on the state exchange.",
+          "New federal health law opens state insurance exchanges on October 1, 2013 for 2014 coverage, with an individual mandate.",
+          "Competes with large incumbent insurers and new nonprofit co-op insurers on the New York exchange.",
+          "Founded in 2012 by three business school classmates and backed by venture capital.",
+          "Must be licensed and capitalised as a health insurer by New York regulators."
+        ]
+      }
+    },
+    {
+      "id": "fintech_us_per_mile_car_insurance",
+      "name": "Pay-Per-Mile Car Insurance",
+      "market": "United States",
+      "launch": "2013-11-19",
+      "cutoff": "2013-11-18",
+      "domain": "fintech",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Car insurance priced by the mile for low-mileage drivers",
+        "targetUsers": "City drivers who drive under 10,000 miles a year and use bikes, transit or ride-hailing during the week.",
+        "coreOffer": "Car insurance priced as a base rate plus a per-mile fee, measured by a free device plugged into the car's diagnostic port that also feeds a driving app.",
+        "currentWorkaround": "Standard car insurance priced on driver profile and averages, regardless of distance driven.",
+        "region": "Washington State private beta after an Oregon alpha test, United States",
+        "facts": [
+          "Drivers pay a base price plus about 2 to 4 US cents per mile; the average low-mileage tester saves about USD 400 a year.",
+          "The plug-in device and app are free; the company earns a cut of insurance premiums.",
+          "Policies are white-labelled from a major carrier that carries the risk.",
+          "Insurance plans need approval state by state.",
+          "Raised USD 14 million from venture investors before launch; plans to ship 10,000 devices on launch day."
+        ]
+      }
+    },
+    {
+      "id": "fintech_ny_health_coop_insurer",
+      "name": "Nonprofit Health Insurance Co-op",
+      "market": "United States",
+      "launch": "2013-10-01",
+      "cutoff": "2013-09-30",
+      "domain": "fintech",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Member-governed nonprofit health insurer created under the new federal health law",
+        "targetUsers": "Individuals and small employers in New York buying health insurance.",
+        "coreOffer": "Low-priced health plans for individuals and small groups, sold on and off the state exchange, with members electing board directors.",
+        "currentWorkaround": "Buy plans from large for-profit or Blue Cross insurers.",
+        "region": "New York State",
+        "facts": [
+          "Created as one of 23 consumer-operated co-op insurers set up under the federal health law to add competition.",
+          "Members pay monthly premiums; its rates are among the lowest on the New York exchange.",
+          "Sells to individuals and small groups both on and off the state marketplace, which opens October 1, 2013.",
+          "Competes with large established insurers in the same counties."
+        ]
+      }
+    },
+    {
+      "id": "fintech_ad_to_buy_mobile_checkout",
+      "name": "Buy-From-Any-Ad Mobile Checkout App",
+      "market": "Global",
+      "launch": "2014-03-04",
+      "cutoff": "2014-03-03",
+      "domain": "fintech",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Mobile app that lets shoppers buy instantly from ads, posters and broadcasts",
+        "targetUsers": "Retailers and brands that want to sell directly from advertising, and smartphone shoppers.",
+        "coreOffer": "A shopper app that stores payment and delivery details on the phone and completes a purchase after scanning a QR code, hearing an audio watermark in a broadcast, or detecting a beacon.",
+        "currentWorkaround": "Shoppers see an ad, then visit a store or retailer website and check out with a card form.",
+        "region": "Launched at a New York event by a London company, aimed at retailers internationally",
+        "facts": [
+          "Retailers integrate the service; shoppers use the app for free.",
+          "Uses QR codes, inaudible audio watermarks and Bluetooth beacons rather than NFC.",
+          "More than 240 retailers are reported as signed up at launch.",
+          "Raised a USD 76 million Series A in August 2013.",
+          "Competes with NFC phone wallets and retailers' own mobile apps."
+        ]
+      }
+    },
+    {
+      "id": "fintech_cn_p2p_lending_platform",
+      "name": "Chinese Online Peer-to-Peer Lending Platform",
+      "market": "China",
+      "launch": "2014-07-01",
+      "cutoff": "2014-06-30",
+      "domain": "fintech",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Online platform matching retail investors with borrowers",
+        "targetUsers": "Chinese retail savers, including small investors outside big cities, looking for returns above bank deposits.",
+        "coreOffer": "Investors put money into listed loan projects online and receive fixed interest as borrowers repay.",
+        "currentWorkaround": "Bank deposits at low regulated rates, wealth management products, or informal lending.",
+        "region": "China, nationwide",
+        "facts": [
+          "Promises investors annual returns of 9% to 14.6%, several times bank deposit rates.",
+          "Investors are matched with borrowers over the internet and expect to be repaid with interest over time.",
+          "Competes with bank deposits and with other Chinese online peer-to-peer lending platforms."
+        ]
+      }
+    },
+    {
+      "id": "fintech_us_campus_payment_card",
+      "name": "Campus Mobile Wallet and Rewards Debit Card",
+      "market": "United States",
+      "launch": "2014-09-24",
+      "cutoff": "2014-09-23",
+      "domain": "fintech",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Mobile payments app with a rewards prepaid card for college students",
+        "targetUsers": "US college students and merchants near college campuses.",
+        "coreOffer": "An app-linked prepaid card that earns rewards on payments in stores and online, and gives a 'treat' to send a friend after every seventh payment.",
+        "currentWorkaround": "Debit and credit cards, cash, and peer-to-peer payment apps.",
+        "region": "US college campuses",
+        "facts": [
+          "The wallet links to users' existing credit cards and bank accounts.",
+          "Raised USD 25 million in seed funding in June 2013, a record seed round.",
+          "More than 100,000 students joined a waitlist in 2013 before the product was described.",
+          "Competes with a popular peer-to-peer payments app and with card-based payment.",
+          "Founded by a Stanford student; launches on college campuses and targets merchants near them."
+        ]
+      }
+    },
+    {
+      "id": "fintech_uk_p2p_loan_investment_manager",
+      "name": "UK Peer-to-Peer Loan Investment Manager",
+      "market": "United Kingdom",
+      "launch": "2015-10-01",
+      "cutoff": "2015-09-30",
+      "domain": "fintech",
+      "addedIn": "batch-3",
+      "brief": {
+        "ideaName": "Online investment manager that picks peer-to-peer loans across several UK lending platforms for investors",
+        "targetUsers": "UK individual investors who want peer-to-peer lending returns without choosing platforms and loans themselves.",
+        "coreOffer": "An investment account that sources loans from an approved panel of UK peer-to-peer platforms, builds a diversified portfolio of 50+ loans with a bias to asset-backed lending, and invests its own money in every loan first.",
+        "currentWorkaround": "Investors open accounts on individual peer-to-peer platforms and pick loans themselves, or use savings accounts.",
+        "region": "United Kingdom",
+        "facts": [
+          "Targets a return of 7.0% a year for investors.",
+          "Considers only UK business and consumer loans, mostly secured against property.",
+          "The investment account is not regulated by the Financial Conduct Authority and is not covered by the deposit protection scheme.",
+          "A tax-free Innovative Finance ISA wrapper for peer-to-peer loans is due in April 2016.",
+          "Founded in 2013 by an accountant with a private equity background."
+        ]
+      }
+    }
+  ]
+}

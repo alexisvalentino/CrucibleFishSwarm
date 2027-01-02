@@ -1,0 +1,33 @@
+{
+    "n":  45,
+    "inputs":  {
+                   "buyer":  "smb",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "weekly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Businesses pay per host account through self-serve plans.",
+                "pricePerMonth":  "Paid plan prices not stated, so 0.",
+                "free":  "Hosts on paid plans pay a subscription.",
+                "frequency":  "Video and meetings are weekly.",
+                "pain":  "Existing conferencing tools work, so medium.",
+                "switching":  "A free plan lets a host try a meeting in minutes.",
+                "channel":  "Not stated.",
+                "trustKinds":  "No listed trust kind.",
+                "competition":  "WebEx, GoToMeeting, Skype and Hangouts already do this.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

@@ -1,0 +1,100 @@
+{
+  "outcomes": [
+    {
+      "caseId": "commerce_razor_subscription_us",
+      "direction": "positive",
+      "summary": "In July 2016, about four years after the membership service launched, Unilever acquired the company for a reported USD 1 billion in cash and it kept operating.",
+      "source": {
+        "title": "Dollar Shave Club - Wikipedia",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Dollar_Shave_Club"
+      },
+      "brand": "Dollar Shave Club",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "commerce_online_pet_supplies_us",
+      "direction": "positive",
+      "summary": "The Florida-based online pet food retailer went public on the New York Stock Exchange in 2019 under the ticker CHWY.",
+      "source": {
+        "title": "Chewy (company) - Wikipedia",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Chewy_(company)"
+      },
+      "brand": "Chewy",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "commerce_d2c_eyeglasses_us",
+      "direction": "positive",
+      "summary": "Founded in 2010 as an online-only eyewear retailer, the company now runs more than 380 physical stores that generate most of its revenue.",
+      "source": {
+        "title": "Warby Parker - Wikipedia",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Warby_Parker"
+      },
+      "brand": "Warby Parker",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "commerce_online_menswear_pants_us",
+      "direction": "positive",
+      "summary": "Launched online in 2007, the menswear brand was bought by Walmart in 2017 for USD 310 million and continued selling as a Walmart subsidiary.",
+      "source": {
+        "title": "Bonobos (apparel) - Wikipedia",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Bonobos_(apparel)"
+      },
+      "brand": "Bonobos",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "commerce_handmade_marketplace_us",
+      "direction": "positive",
+      "summary": "By the end of 2024 the handmade and vintage marketplace connected 8 million sellers with 96 million buyers and had USD 12.6 billion in gross merchandise sales.",
+      "source": {
+        "title": "Etsy - Wikipedia",
+        "publishedAt": "2026-12-10",
+        "url": "https://en.wikipedia.org/wiki/Etsy"
+      },
+      "brand": "Etsy",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "commerce_online_shoe_store_de",
+      "direction": "positive",
+      "summary": "Founded in 2008, the Berlin online retailer became Europe's largest online fashion retailer, operating in 30 markets with 62 million active customers.",
+      "source": {
+        "title": "Zalando - Wikipedia",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Zalando"
+      },
+      "brand": "Zalando",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "commerce_social_resale_app_uk",
+      "direction": "positive",
+      "summary": "In June 2021 Etsy acquired the resale app for USD 1.6 billion in cash, and it continued to operate as a standalone brand.",
+      "source": {
+        "title": "Depop - Wikipedia",
+        "publishedAt": "2026-12-04",
+        "url": "https://en.wikipedia.org/wiki/Depop"
+      },
+      "brand": "Depop",
+      "addedIn": "batch-3"
+    },
+    {
+      "caseId": "commerce_closet_resale_app_us",
+      "direction": "positive",
+      "summary": "In January 2023 Naver acquired the social commerce marketplace, which had over 80 million users, for USD 1.2 billion.",
+      "source": {
+        "title": "Poshmark - Wikipedia",
+        "publishedAt": "2026-12-11",
+        "url": "https://en.wikipedia.org/wiki/Poshmark"
+      },
+      "brand": "Poshmark",
+      "addedIn": "batch-3"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+    "n":  38,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "weekly",
+                   "pain":  "low",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "heavy",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Viewers.",
+                "pricePerMonth":  "No fee stated.",
+                "free":  "No fee stated.",
+                "frequency":  "Video is weekly.",
+                "pain":  "Pirated free options exist.",
+                "switching":  "Visit a website.",
+                "channel":  "Not stated.",
+                "trustKinds":  "No trust kinds.",
+                "competition":  "Established user-generated video sites.",
+                "regulation":  "Needs an audiovisual service permit.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

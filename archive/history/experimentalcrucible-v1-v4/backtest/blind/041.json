@@ -1,0 +1,15 @@
+{
+  "n": 41,
+  "market": "United States",
+  "launchYear": "2011",
+  "idea": "US online marketplace for in-home dog sitting and boarding",
+  "targetUsers": "Dog owners who travel and need someone to look after their dog.",
+  "coreOffer": "A website where owners find, review and book local people who look after dogs in their own homes, with booking and payment online.",
+  "currentWorkaround": "Leave the dog at a commercial kennel or ask friends and neighbours.",
+  "facts": [
+    "A traditional kennel costs about USD 50 per night.",
+    "Sitters set their own price; the platform takes a commission on each booking.",
+    "The idea was pitched at a weekend startup competition in Seattle and won.",
+    "Launches first in Seattle."
+  ]
+}

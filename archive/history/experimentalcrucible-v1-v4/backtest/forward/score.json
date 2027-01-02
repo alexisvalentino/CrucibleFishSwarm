@@ -1,0 +1,22 @@
+{
+  "scoredAt": "2026-12-13T19:26:54.930Z",
+  "frozen": 0,
+  "withOutcome": 0,
+  "auc": null,
+  "brier": null,
+  "baseRateBrier": null,
+  "byVerdict": {
+    "weak": {
+      "cases": 0,
+      "scaled": 0
+    },
+    "tossup": {
+      "cases": 0,
+      "scaled": 0
+    },
+    "promising": {
+      "cases": 0,
+      "scaled": 0
+    }
+  }
+}

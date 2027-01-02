@@ -1,0 +1,17 @@
+{
+  "n": 75,
+  "market": "United States",
+  "launchYear": "2011",
+  "idea": "US Social Marketplace App for Reselling Clothes",
+  "targetUsers": "US women who want to sell clothes from their own closet and buy second-hand fashion.",
+  "coreOffer": "A mobile app where users list items from their closet, share each other's listings and buy from other users, with the platform handling payment and providing a shipping label.",
+  "currentWorkaround": "Sell on a general online auction site, through consignment stores or at garage sales.",
+  "facts": [
+    "Plans to take a cut of each completed sale; the buyer pays the item price plus shipping.",
+    "Users buy or sell on marketplaces about monthly.",
+    "A dominant general online auction marketplace already supports clothing resale.",
+    "The lead founder previously built and sold a social shopping website.",
+    "Started in the founder's garage in Silicon Valley.",
+    "Plans to grow through users sharing listings and hosting virtual shopping parties."
+  ]
+}

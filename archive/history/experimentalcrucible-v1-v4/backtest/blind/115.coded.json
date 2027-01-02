@@ -1,0 +1,33 @@
+{
+    "n":  115,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Coded by the demand side, consumer shoppers.",
+                "pricePerMonth":  "Free registration, buyers pay only for goods.",
+                "free":  "No consumer fee.",
+                "frequency":  "Marketplace buying is coded monthly.",
+                "pain":  "Physical stores and forums work as alternatives.",
+                "switching":  "Register free with nothing to move.",
+                "channel":  "Not stated.",
+                "trustKinds":  "None of the trust kinds apply.",
+                "competition":  "Alternatives are forums, classifieds and local C2C marketplaces.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

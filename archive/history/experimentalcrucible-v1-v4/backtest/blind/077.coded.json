@@ -1,0 +1,33 @@
+{
+    "n":  77,
+    "inputs":  {
+                   "buyer":  "smb",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "rarely",
+                   "pain":  "high",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "money"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "heavy",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Borrowing businesses are the demand side.",
+                "pricePerMonth":  "Platform fee not stated.",
+                "free":  "Not stated.",
+                "frequency":  "Loans are taken rarely.",
+                "pain":  "Banks are cutting lending, costing businesses money.",
+                "switching":  "Loan application and credit check.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Arranges and moves loan money.",
+                "competition":  "High-street banks already lend to small businesses.",
+                "regulation":  "Lending needs a licence or approval.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "frozenAt": "2026-12-05T15:48:21.487Z",
+  "engine": {
+    "seeds": 5,
+    "profiles": 100,
+    "depth": 10,
+    "days": 30,
+    "baseSeed": 20261204,
+    "verdictRules": {
+      "prototypeP50": 0.25,
+      "wideBand": 0.16,
+      "trimP50": 0.1,
+      "climbingSlope": 0.004
+    }
+  },
+  "predictions": [
+    {
+      "caseId": "grab_mytaksi",
+      "action": "PROTOTYPE",
+      "p10": 0.252,
+      "p50": 0.3,
+      "p90": 0.378
+    },
+    {
+      "caseId": "carousell",
+      "action": "WAIT BEFORE PIVOT",
+      "p10": 0.16,
+      "p50": 0.2,
+      "p90": 0.256
+    },
+    {
+      "caseId": "redmart",
+      "action": "PROTOTYPE",
+      "p10": 0.252,
+      "p50": 0.3,
+      "p90": 0.378
+    },
+    {
+      "caseId": "shopee",
+      "action": "WAIT BEFORE PIVOT",
+      "p10": 0.16,
+      "p50": 0.2,
+      "p90": 0.256
+    },
+    {
+      "caseId": "viu_my",
+      "action": "PROTOTYPE",
+      "p10": 0.28600000000000003,
+      "p50": 0.34,
+      "p90": 0.35
+    },
+    {
+      "caseId": "honestbee",
+      "action": "PROTOTYPE",
+      "p10": 0.252,
+      "p50": 0.3,
+      "p90": 0.378
+    },
+    {
+      "caseId": "qlapa",
+      "action": "WAIT BEFORE PIVOT",
+      "p10": 0.16,
+      "p50": 0.2,
+      "p90": 0.256
+    },
+    {
+      "caseId": "razer_pay",
+      "action": "WAIT BEFORE PIVOT",
+      "p10": 0.166,
+      "p50": 0.23,
+      "p90": 0.264
+    },
+    {
+      "caseId": "zipster",
+      "action": "PROTOTYPE",
+      "p10": 0.40399999999999997,
+      "p50": 0.47,
+      "p90": 0.512
+    },
+    {
+      "caseId": "hooq_ph",
+      "action": "PROTOTYPE",
+      "p10": 0.28600000000000003,
+      "p50": 0.34,
+      "p90": 0.35
+    },
+    {
+      "caseId": "lazada",
+      "action": "WAIT BEFORE PIVOT",
+      "p10": 0.16,
+      "p50": 0.2,
+      "p90": 0.256,
+      "frozenAt": "2026-12-07T04:35:27.861Z"
+    },
+    {
+      "caseId": "tokopedia",
+      "action": "WAIT BEFORE PIVOT",
+      "p10": 0.16,
+      "p50": 0.2,
+      "p90": 0.256,
+      "frozenAt": "2026-12-07T04:35:27.861Z"
+    },
+    {
+      "caseId": "blibli",
+      "action": "WAIT BEFORE PIVOT",
+      "p10": 0.16,
+      "p50": 0.2,
+      "p90": 0.256,
+      "frozenAt": "2026-12-07T04:35:27.861Z"
+    },
+    {
+      "caseId": "sale_stock_sorabel",
+      "action": "WAIT BEFORE PIVOT",
+      "p10": 0.16,
+      "p50": 0.2,
+      "p90": 0.256,
+      "frozenAt": "2026-12-07T04:35:27.861Z"
+    },
+    {
+      "caseId": "jd_id",
+      "action": "WAIT BEFORE PIVOT",
+      "p10": 0.16,
+      "p50": 0.2,
+      "p90": 0.256,
+      "frozenAt": "2026-12-07T04:35:27.861Z"
+    },
+    {
+      "caseId": "rakuten_belanja_online",
+      "action": "WAIT BEFORE PIVOT",
+      "p10": 0.16,
+      "p50": 0.2,
+      "p90": 0.256,
+      "frozenAt": "2026-12-07T04:35:27.861Z"
+    },
+    {
+      "caseId": "touch_n_go_ewallet",
+      "action": "WAIT BEFORE PIVOT",
+      "p10": 0.166,
+      "p50": 0.23,
+      "p90": 0.264,
+      "frozenAt": "2026-12-07T04:35:27.861Z"
+    },
+    {
+      "caseId": "stashaway",
+      "action": "WAIT BEFORE PIVOT",
+      "p10": 0.116,
+      "p50": 0.15,
+      "p90": 0.178,
+      "frozenAt": "2026-12-07T04:35:27.861Z"
+    },
+    {
+      "caseId": "joox_malaysia",
+      "action": "PROTOTYPE",
+      "p10": 0.38,
+      "p50": 0.47,
+      "p90": 0.48,
+      "frozenAt": "2026-12-07T04:35:27.861Z"
+    },
+    {
+      "caseId": "hodlnaut",
+      "action": "WAIT BEFORE PIVOT",
+      "p10": 0.116,
+      "p50": 0.15,
+      "p90": 0.178,
+      "frozenAt": "2026-12-07T04:35:27.861Z"
+    },
+    {
+      "caseId": "zipmex_thailand",
+      "action": "WAIT BEFORE PIVOT",
+      "p10": 0.166,
+      "p50": 0.23,
+      "p90": 0.264,
+      "frozenAt": "2026-12-07T04:35:27.861Z"
+    },
+    {
+      "caseId": "tiktok_music_indonesia",
+      "action": "PROTOTYPE",
+      "p10": 0.38,
+      "p50": 0.47,
+      "p90": 0.48,
+      "frozenAt": "2026-12-07T04:35:27.861Z"
+    },
+    {
+      "caseId": "gojek",
+      "action": "PROTOTYPE",
+      "p10": 0.252,
+      "p50": 0.3,
+      "p90": 0.378,
+      "frozenAt": "2026-12-07T04:35:27.861Z"
+    },
+    {
+      "caseId": "line_man",
+      "action": "PROTOTYPE",
+      "p10": 0.252,
+      "p50": 0.3,
+      "p90": 0.378,
+      "frozenAt": "2026-12-07T04:35:27.861Z"
+    },
+    {
+      "caseId": "xanh_sm",
+      "action": "PROTOTYPE",
+      "p10": 0.252,
+      "p50": 0.3,
+      "p90": 0.378,
+      "frozenAt": "2026-12-07T04:35:27.861Z"
+    },
+    {
+      "caseId": "obike",
+      "action": "PROTOTYPE",
+      "p10": 0.314,
+      "p50": 0.33,
+      "p90": 0.396,
+      "frozenAt": "2026-12-07T04:35:27.861Z"
+    },
+    {
+      "caseId": "baemin_vietnam",
+      "action": "PROTOTYPE",
+      "p10": 0.252,
+      "p50": 0.3,
+      "p90": 0.378,
+      "frozenAt": "2026-12-07T04:35:27.861Z"
+    },
+    {
+      "caseId": "goviet",
+      "action": "PROTOTYPE",
+      "p10": 0.252,
+      "p50": 0.3,
+      "p90": 0.378,
+      "frozenAt": "2026-12-07T04:35:27.861Z"
+    },
+    {
+      "caseId": "propertyguru",
+      "action": "WAIT BEFORE PIVOT",
+      "p10": 0.082,
+      "p50": 0.12,
+      "p90": 0.138,
+      "frozenAt": "2026-12-07T04:35:27.861Z"
+    },
+    {
+      "caseId": "halodoc",
+      "action": "TRIM",
+      "p10": 0.041999999999999996,
+      "p50": 0.08,
+      "p90": 0.10200000000000001,
+      "frozenAt": "2026-12-07T04:35:27.861Z"
+    },
+    {
+      "caseId": "ruangguru",
+      "action": "TRIM",
+      "p10": 0.041999999999999996,
+      "p50": 0.08,
+      "p90": 0.10200000000000001,
+      "frozenAt": "2026-12-07T04:35:27.861Z"
+    },
+    {
+      "caseId": "airy_rooms",
+      "action": "WAIT BEFORE PIVOT",
+      "p10": 0.082,
+      "p50": 0.12,
+      "p90": 0.138,
+      "frozenAt": "2026-12-07T04:35:27.861Z"
+    },
+    {
+      "caseId": "kaodim",
+      "action": "TRIM",
+      "p10": 0.041999999999999996,
+      "p50": 0.08,
+      "p90": 0.10200000000000001,
+      "frozenAt": "2026-12-07T04:35:27.861Z"
+    },
+    {
+      "caseId": "lyka",
+      "action": "PROTOTYPE",
+      "p10": 0.314,
+      "p50": 0.33,
+      "p90": 0.396,
+      "frozenAt": "2026-12-07T04:35:27.861Z"
+    }
+  ]
+}

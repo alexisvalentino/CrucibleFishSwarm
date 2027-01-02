@@ -1,0 +1,33 @@
+{
+    "n":  40,
+    "inputs":  {
+                   "buyer":  "smb",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "daily",
+                   "pain":  "medium",
+                   "switching":  "hard",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Retailers pay.",
+                "pricePerMonth":  "Subscription price not stated.",
+                "free":  "Monthly subscription.",
+                "frequency":  "Shops sell daily.",
+                "pain":  "Server POS and separate stock tracking work; medium.",
+                "switching":  "Moving stock data and connecting shop hardware.",
+                "channel":  "Not stated.",
+                "trustKinds":  "No sensitive trust kinds.",
+                "competition":  "Other cloud POS exist, not stated as dominant.",
+                "regulation":  "No licence.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

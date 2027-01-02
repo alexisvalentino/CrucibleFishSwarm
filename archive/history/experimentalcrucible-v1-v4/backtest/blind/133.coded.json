@@ -1,0 +1,33 @@
+{
+    "n":  133,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  false,
+                   "frequency":  "daily",
+                   "pain":  "medium",
+                   "switching":  "some",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+                                      "data"
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Athletes buy and wear the strap.",
+                "pricePerMonth":  "No price is stated for the device.",
+                "free":  "The user buys a device.",
+                "frequency":  "The strap records and scores recovery every day.",
+                "pain":  "Overtraining costs performance, but chest straps and coach judgment work.",
+                "switching":  "Wearing a new device and app takes more than 5 minutes but nothing is installed.",
+                "channel":  "Not stated; elite athletes are a target, not a stated channel.",
+                "trustKinds":  "Continuous heart-rate and sleep records are sensitive personal data.",
+                "competition":  "Mass-market fitness bands and chest-strap monitors already do similar jobs.",
+                "regulation":  "No licence or permits are needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

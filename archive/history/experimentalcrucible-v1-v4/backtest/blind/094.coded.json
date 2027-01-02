@@ -1,0 +1,33 @@
+{
+    "n":  94,
+    "inputs":  {
+                   "buyer":  "consumer",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "rarely",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "weak",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Home seekers are the demand side.",
+                "pricePerMonth":  "Free to browse; agents pay.",
+                "free":  "No fee for home seekers.",
+                "frequency":  "Property search is rare.",
+                "pain":  "Not stated.",
+                "switching":  "Browse in minutes.",
+                "channel":  "Not stated.",
+                "trustKinds":  "Listings involve none of the listed trust kinds.",
+                "competition":  "Alternatives are newspaper classifieds and agent networks.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

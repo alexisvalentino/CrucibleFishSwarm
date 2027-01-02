@@ -1,0 +1,33 @@
+{
+    "n":  151,
+    "inputs":  {
+                   "buyer":  "smb",
+                   "pricePerMonth":  0,
+                   "free":  true,
+                   "frequency":  "monthly",
+                   "pain":  "medium",
+                   "switching":  "easy",
+                   "channel":  "unsure",
+                   "trustKinds":  [
+
+                                  ],
+                   "competition":  "strong",
+                   "regulation":  "none",
+                   "subsidy":  false,
+                   "unitEconomics":  "unknown"
+               },
+    "why":  {
+                "buyer":  "Small businesses and individuals decide.",
+                "pricePerMonth":  "Free.",
+                "free":  "Free with hosting included.",
+                "frequency":  "Editing a website is occasional; monthly.",
+                "pain":  "Not stated; default medium.",
+                "switching":  "Browser-based, nothing to install.",
+                "channel":  "Not stated.",
+                "trustKinds":  "No trust kinds.",
+                "competition":  "A free page creator from a large search company does the same job.",
+                "regulation":  "No licence needed.",
+                "subsidy":  "Not stated.",
+                "unitEconomics":  "Not stated."
+            }
+}

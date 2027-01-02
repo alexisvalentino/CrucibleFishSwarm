@@ -1,0 +1,5023 @@
+{
+  "note": "Blind-coded inputs: each coder saw only the anonymised brief in blind/<n>.json (no id, brand or outcome). See CODING.md.",
+  "coded": [
+    {
+      "caseId": "zipmex_thailand",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [
+          "money"
+        ],
+        "competition": "strong",
+        "regulation": "heavy",
+        "subsidy": true,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "pricePerMonth": "Zero commission and no subscription at launch.",
+        "frequency": "Investing is coded monthly.",
+        "unitEconomics": "Not stated.",
+        "switching": "Not stated; default some.",
+        "subsidy": "Zero commission at launch means pricing below cost to win users.",
+        "buyer": "Thai retail investors pay or decide.",
+        "regulation": "Operates as a licensed digital asset exchange.",
+        "competition": "Other locally licensed exchanges and overseas exchanges already do the same job.",
+        "free": "Documented service fee is 0.",
+        "channel": "Not stated.",
+        "trustKinds": "The exchange holds custody of user assets and moves money.",
+        "pain": "Not stated as costly each time; default medium."
+      }
+    },
+    {
+      "caseId": "consumer_mobile_short_form_premium_video",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "pricePerMonth": "Two subscription tiers but no amount stated.",
+        "frequency": "Video is coded weekly.",
+        "unitEconomics": "Not stated.",
+        "switching": "Installing a phone app takes under 5 minutes with nothing to move.",
+        "subsidy": "Not stated.",
+        "buyer": "Young adult viewers subscribe.",
+        "regulation": "None needed.",
+        "competition": "Free social video apps and long-form streaming services already serve these viewers.",
+        "free": "It is a paid subscription.",
+        "channel": "Not stated how first users are reached.",
+        "trustKinds": "None of the trust kinds apply.",
+        "pain": "Entertainment with good free short-video options."
+      }
+    },
+    {
+      "caseId": "commerce_proximity_photo_app_us",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "hard",
+        "channel": "unsure",
+        "trustKinds": [
+          "data"
+        ],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "pricePerMonth": "Free to use.",
+        "frequency": "Used at events and gatherings, roughly weekly.",
+        "unitEconomics": "Not stated; no revenue model.",
+        "switching": "Only useful when other people nearby also use it, a habit tied to others.",
+        "subsidy": "Not stated.",
+        "buyer": "Individual iPhone users.",
+        "regulation": "None needed.",
+        "competition": "Large social networks and photo-sharing apps already exist.",
+        "free": "No fee.",
+        "channel": "Not stated.",
+        "trustKinds": "Shares location-based photos with strangers nearby.",
+        "pain": "Nice-to-have; photos can already be shared on social networks."
+      }
+    },
+    {
+      "caseId": "saas_mobile_sales_email",
+      "inputs": {
+        "buyer": "smb",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "daily",
+        "pain": "medium",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [
+          "data"
+        ],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "pricePerMonth": "No fee stated.",
+        "frequency": "Email is used daily.",
+        "unitEconomics": "Not stated.",
+        "switching": "Connects to existing business email; not stated otherwise, default some.",
+        "subsidy": "Not stated.",
+        "buyer": "Salespeople decide on their own phone tools.",
+        "regulation": "None needed.",
+        "competition": "Several startups and desktop plug-ins exist but none stated as dominant.",
+        "free": "Not stated as free.",
+        "channel": "Private beta with invite codes; how users are reached is not stated.",
+        "trustKinds": "Reads the user's business email and attachments.",
+        "pain": "Not stated as clearly costly; default medium."
+      }
+    },
+    {
+      "caseId": "fintech_nordic_mobile_card_reader",
+      "inputs": {
+        "buyer": "smb",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "high",
+        "switching": "hard",
+        "channel": "unsure",
+        "trustKinds": [
+          "money"
+        ],
+        "competition": "weak",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "pricePerMonth": "Per-transaction fee with no amount stated.",
+        "frequency": "Payments are coded weekly and these merchants take few card payments.",
+        "unitEconomics": "Fee per transaction is not quantified.",
+        "switching": "Requires a hardware card reader.",
+        "subsidy": "Not stated.",
+        "buyer": "Small merchants pay.",
+        "regulation": "Card payment processing requires rules compliance; no licence stated.",
+        "competition": "Only bank terminals on contracts exist locally; the US reader is not offered in Sweden.",
+        "free": "Merchants pay a transaction fee.",
+        "channel": "Not stated.",
+        "trustKinds": "Processes and moves card payments for the merchant.",
+        "pain": "Renting a terminal on a monthly contract costs money while cash-only loses sales."
+      }
+    },
+    {
+      "caseId": "commerce_random_photo_messenger_uk",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "daily",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "paid",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "pricePerMonth": "Free to use.",
+        "frequency": "Messaging is coded daily.",
+        "unitEconomics": "Not stated; no revenue model.",
+        "switching": "Install and send in under 5 minutes; no friends needed.",
+        "subsidy": "Not stated.",
+        "buyer": "Young smartphone users.",
+        "regulation": "Moderation risk but no permit or licence needed.",
+        "competition": "Popular photo messaging apps already exist.",
+        "free": "No fee.",
+        "channel": "Plans heavy marketing and promotional tours.",
+        "trustKinds": "None of the trust kinds apply.",
+        "pain": "Entertainment with good free options."
+      }
+    },
+    {
+      "caseId": "commerce_live_stream_app_us",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "daily",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "community",
+        "trustKinds": [],
+        "competition": "none",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "pricePerMonth": "Free to use.",
+        "frequency": "Social is coded daily.",
+        "unitEconomics": "Not stated; no revenue model.",
+        "switching": "Connects to an existing follower graph, nothing to move.",
+        "subsidy": "Not stated.",
+        "buyer": "Individual social network users.",
+        "regulation": "None needed.",
+        "competition": "No direct live-to-followers alternative is stated.",
+        "free": "No fee.",
+        "channel": "Launches through a product discovery website and a tech festival.",
+        "trustKinds": "None of the trust kinds apply.",
+        "pain": "Nice-to-have; recorded video works as a free workaround."
+      }
+    },
+    {
+      "caseId": "baemin_vietnam",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": true,
+        "unitEconomics": "thin"
+      },
+      "why": {
+        "pricePerMonth": "No recurring service fee; meals and delivery are per order.",
+        "frequency": "Food delivery is coded weekly.",
+        "unitEconomics": "Rider delivery is a large share of each order.",
+        "switching": "Install and order in minutes.",
+        "subsidy": "Relies on introductory discounts to win users.",
+        "buyer": "Diners are the demand side.",
+        "regulation": "None needed.",
+        "competition": "Established ride-hailing apps already offer food delivery.",
+        "free": "No service fee to the product.",
+        "channel": "Not stated.",
+        "trustKinds": "Ordinary checkout; none apply.",
+        "pain": "Not stated as clearly bad; default medium."
+      }
+    },
+    {
+      "caseId": "saas_smb_cloud_payroll",
+      "inputs": {
+        "buyer": "smb",
+        "pricePerMonth": 45,
+        "free": false,
+        "frequency": "monthly",
+        "pain": "high",
+        "switching": "hard",
+        "channel": "unsure",
+        "trustKinds": [
+          "money",
+          "data"
+        ],
+        "competition": "strong",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "good"
+      },
+      "why": {
+        "pricePerMonth": "USD 25 plus USD 4 per employee, about 45 for a five-person business.",
+        "frequency": "Payroll and bills are coded monthly.",
+        "unitEconomics": "Stated software subscription fee covers serving cost.",
+        "switching": "Must move payroll and employee data.",
+        "subsidy": "Not stated.",
+        "buyer": "The business owner pays.",
+        "regulation": "Must comply with state and federal payroll tax rules; no licence stated.",
+        "competition": "Two large incumbent processors worth about USD 38 billion.",
+        "free": "Paid subscription.",
+        "channel": "Not stated.",
+        "trustKinds": "Pays payroll taxes and holds employee pay and tax data.",
+        "pain": "Paper payroll risks tax penalties and costs time each run."
+      }
+    },
+    {
+      "caseId": "health_pocket_selfie_drone",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "rarely",
+        "pain": "low",
+        "switching": "some",
+        "channel": "community",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "pricePerMonth": "One-time price not stated.",
+        "frequency": "Aerial selfies happen occasionally, on trips or outings.",
+        "unitEconomics": "Not stated.",
+        "switching": "Buy a device but nothing to move; default some.",
+        "subsidy": "Not stated.",
+        "buyer": "Consumers buy the device.",
+        "regulation": "Not stated.",
+        "competition": "Larger consumer camera drones already do the job.",
+        "free": "Consumer pays for the device.",
+        "channel": "Pre-orders via a crowdfunding campaign.",
+        "trustKinds": "None of the trust kinds apply.",
+        "pain": "Nice-to-have with selfie sticks and action cameras as options."
+      }
+    },
+    {
+      "caseId": "tokopedia",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "pricePerMonth": "Buyers pay for goods only.",
+        "frequency": "Marketplace buying is coded monthly.",
+        "unitEconomics": "Not stated.",
+        "switching": "Search and order on a website in minutes.",
+        "subsidy": "Not stated.",
+        "buyer": "Coded by demand side, Indonesian shoppers.",
+        "regulation": "None needed.",
+        "competition": "Alternatives are forums, social media and local shops.",
+        "free": "No buyer service fee.",
+        "channel": "Not stated.",
+        "trustKinds": "No escrow or money holding stated.",
+        "pain": "Workarounds exist; default medium."
+      }
+    },
+    {
+      "caseId": "commerce_on_demand_shipping_us",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "thin"
+      },
+      "why": {
+        "pricePerMonth": "Small pickup fee with no amount stated.",
+        "frequency": "Shipping a package is occasional, coded monthly.",
+        "unitEconomics": "Couriers and packers are a large share of each shipment and the fee is small.",
+        "switching": "Photograph an item in minutes.",
+        "subsidy": "Not stated.",
+        "buyer": "Individuals shipping packages.",
+        "regulation": "None needed.",
+        "competition": "Post offices and shipping stores are manual alternatives.",
+        "free": "Users pay a pickup fee.",
+        "channel": "Not stated.",
+        "trustKinds": "Collects items but does not enter the home or hold money.",
+        "pain": "Queueing at the post office is a hassle but not stated as costly; medium."
+      }
+    },
+    {
+      "caseId": "consumer_french_free_music_streaming",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "daily",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "pricePerMonth": "Free to listeners.",
+        "frequency": "Music is coded daily.",
+        "unitEconomics": "Ad revenue share not quantified.",
+        "switching": "Open a website and play.",
+        "subsidy": "Not stated.",
+        "buyer": "French listeners.",
+        "regulation": "Needs rights deals with labels but no government licence.",
+        "competition": "Alternatives are piracy, paid downloads and radio, not a free legal streamer.",
+        "free": "Ad-funded, no user fee.",
+        "channel": "Not stated.",
+        "trustKinds": "None of the trust kinds apply.",
+        "pain": "Good free options exist, including piracy and radio."
+      }
+    },
+    {
+      "caseId": "market_cheap_maid_booking_sf",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 50,
+        "free": false,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [
+          "home"
+        ],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": true,
+        "unitEconomics": "thin"
+      },
+      "why": {
+        "pricePerMonth": "USD 20 an hour times 2.5 hours, about one cleaning a month.",
+        "frequency": "House cleaning is periodic, coded monthly.",
+        "unitEconomics": "Human labour is most of each order.",
+        "switching": "Not stated; default some.",
+        "subsidy": "Priced at half the usual hourly rate to win users.",
+        "buyer": "Bay Area renters pay.",
+        "regulation": "None needed.",
+        "competition": "Local agencies and an errands startup.",
+        "free": "Per-cleaning fee.",
+        "channel": "Not stated.",
+        "trustKinds": "A cleaner enters the home.",
+        "pain": "Agencies are expensive but self-cleaning is a fine workaround; medium."
+      }
+    },
+    {
+      "caseId": "commerce_anonymous_friends_app_us",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "daily",
+        "pain": "low",
+        "switching": "hard",
+        "channel": "warm",
+        "trustKinds": [
+          "data"
+        ],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "pricePerMonth": "Free to use.",
+        "frequency": "Social is coded daily.",
+        "unitEconomics": "Not stated; no revenue model.",
+        "switching": "Only useful when friends in your contacts also join.",
+        "subsidy": "Not stated.",
+        "buyer": "Individual smartphone users.",
+        "regulation": "None needed.",
+        "competition": "Another anonymous confession app exists but is not stated as dominant.",
+        "free": "No fee.",
+        "channel": "Released to a small Silicon Valley circle relying on word of mouth.",
+        "trustKinds": "Uses phone contacts and anonymous personal posts.",
+        "pain": "Nice-to-have with free alternatives."
+      }
+    },
+    {
+      "caseId": "market_home_cleaning_marketplace_us",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 62.5,
+        "free": false,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [
+          "home"
+        ],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "thin"
+      },
+      "why": {
+        "pricePerMonth": "About USD 25 an hour, assumed 2.5 hours once a month.",
+        "frequency": "House cleaning is periodic, coded monthly.",
+        "unitEconomics": "Cleaner labour is most of each order.",
+        "switching": "Not stated; default some.",
+        "subsidy": "Not stated.",
+        "buyer": "Urban households pay.",
+        "regulation": "None needed.",
+        "competition": "Local maid agencies and word-of-mouth cleaners.",
+        "free": "Per-cleaning fee.",
+        "channel": "Not stated.",
+        "trustKinds": "A cleaner enters the home.",
+        "pain": "Not stated as clearly bad; default medium."
+      }
+    },
+    {
+      "caseId": "health_clip_activity_tracker",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "daily",
+        "pain": "medium",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [
+          "data"
+        ],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "pricePerMonth": "One-time price not stated.",
+        "frequency": "Worn all day and night.",
+        "unitEconomics": "Not stated.",
+        "switching": "Wear a device but nothing to move; default some.",
+        "subsidy": "Not stated.",
+        "buyer": "Consumers pay for the device.",
+        "regulation": "None needed.",
+        "competition": "Cheap pedometers and athlete heart-rate watches are poor substitutes.",
+        "free": "Consumer buys the device.",
+        "channel": "Shown at a launch conference; channel to buyers not stated.",
+        "trustKinds": "Uploads personal activity and sleep data.",
+        "pain": "Not stated as costly; default medium."
+      }
+    },
+    {
+      "caseId": "consumer_kiosk_bundled_streaming",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 8,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "pricePerMonth": "USD 8 per month.",
+        "frequency": "Video is coded weekly.",
+        "unitEconomics": "Not stated.",
+        "switching": "Free trial, nothing to move.",
+        "subsidy": "Not stated.",
+        "buyer": "Households subscribe.",
+        "regulation": "None needed.",
+        "competition": "A dominant streaming service already serves the US.",
+        "free": "Paid subscription.",
+        "channel": "Not stated.",
+        "trustKinds": "None of the trust kinds apply.",
+        "pain": "Entertainment with many alternatives."
+      }
+    },
+    {
+      "caseId": "saas_realtime_json_database",
+      "inputs": {
+        "buyer": "developer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "daily",
+        "pain": "medium",
+        "switching": "hard",
+        "channel": "community",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "pricePerMonth": "Free open source.",
+        "frequency": "Developers use a database daily.",
+        "unitEconomics": "Support revenue not quantified.",
+        "switching": "Must move application data to a new database.",
+        "subsidy": "Not stated.",
+        "buyer": "Application developers adopt it.",
+        "regulation": "None needed.",
+        "competition": "MongoDB, CouchDB and Cassandra already exist.",
+        "free": "Developers pay nothing.",
+        "channel": "GitHub and developer forums.",
+        "trustKinds": "None of the trust kinds apply.",
+        "pain": "Not stated as clearly bad; default medium."
+      }
+    },
+    {
+      "caseId": "consumer_social_gps_ride_tracker",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [
+          "data"
+        ],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "pricePerMonth": "Core tracking is free.",
+        "frequency": "Rides and runs are roughly weekly.",
+        "unitEconomics": "Not stated.",
+        "switching": "Uploads from existing GPS devices, nothing to move.",
+        "subsidy": "Not stated.",
+        "buyer": "Amateur athletes.",
+        "regulation": "None needed.",
+        "competition": "Device desktop software and club rides are poor substitutes.",
+        "free": "Freemium core free.",
+        "channel": "Not stated.",
+        "trustKinds": "Stores GPS location tracks.",
+        "pain": "Nice-to-have comparison; club rides work."
+      }
+    },
+    {
+      "caseId": "saas_universal_oneclick_checkout",
+      "inputs": {
+        "buyer": "smb",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [
+          "money",
+          "data"
+        ],
+        "competition": "strong",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Merchants add the button and pay the payment fee.",
+        "pricePerMonth": "Fee is a payment spread with no amount stated.",
+        "free": "Merchants pay a payment fee to the product.",
+        "frequency": "Payments are weekly.",
+        "pain": "Lost checkout sales cost money but guest checkout and wallets work; medium.",
+        "switching": "Merchants must integrate a button on their site.",
+        "channel": "Not stated.",
+        "trustKinds": "It moves payments and stores shoppers' card and personal details.",
+        "competition": "Large tech platforms and payment companies offer logins and wallets.",
+        "regulation": "Payments need rules compliance; no licence stated.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "A spread is described but no margin or amount; not stated."
+      }
+    },
+    {
+      "caseId": "gojek",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Riders choose and pay for trips.",
+        "pricePerMonth": "Fares go to drivers; no service fee stated.",
+        "free": "Fares passed to drivers are not a fee.",
+        "frequency": "Taxi rides are weekly.",
+        "pain": "Negotiating at ojek bases is a hassle but workable; medium.",
+        "switching": "Install an app with nothing to move.",
+        "channel": "Not stated.",
+        "trustKinds": "Paying a driver is not money trust.",
+        "competition": "Street ojek bases and call centre are local and manual.",
+        "regulation": "Passenger transport needs rules compliance; no licence stated.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "consumer_arthouse_film_streaming",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 6.99,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Film fans subscribe.",
+        "pricePerMonth": "Standard plan USD 6.99/month.",
+        "free": "Subscription fee.",
+        "frequency": "Video is weekly.",
+        "pain": "Entertainment with alternatives.",
+        "switching": "Try a stream with nothing to move.",
+        "channel": "Not stated.",
+        "trustKinds": "No trust kinds in the offer.",
+        "competition": "A smaller arthouse site and thin general catalogues; none stated as dominant in this job.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "lyka",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "daily",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [
+          "money"
+        ],
+        "competition": "strong",
+        "regulation": "some",
+        "subsidy": true,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Social app users.",
+        "pricePerMonth": "Free to use.",
+        "free": "No fee.",
+        "frequency": "Social is daily.",
+        "pain": "Entertainment with good free options.",
+        "switching": "Install and post with nothing to move.",
+        "channel": "Not stated.",
+        "trustKinds": "Holds spendable credits users send each other.",
+        "competition": "Facebook, Instagram, Twitter, TikTok dominate.",
+        "regulation": "Stored-value credits need rules compliance.",
+        "subsidy": "Pays users credits for activity with no stated revenue.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "fintech_au_app_only_bank",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "hard",
+        "channel": "warm",
+        "trustKinds": [
+          "money",
+          "data"
+        ],
+        "competition": "strong",
+        "regulation": "heavy",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Adults open accounts.",
+        "pricePerMonth": "No fee stated.",
+        "free": "No fee stated.",
+        "frequency": "Payments are weekly.",
+        "pain": "Big four banks work fine; nice-to-have.",
+        "switching": "Moving a bank account means moving money and payments.",
+        "channel": "Built a user base through an earlier prepaid card app.",
+        "trustKinds": "Holds deposits and personal financial data.",
+        "competition": "Big four banks and other digital banks.",
+        "regulation": "Needs a banking licence.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "market_personal_valet_app_sf",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 65,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "high",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "thin"
+      },
+      "why": {
+        "buyer": "Drivers pay.",
+        "pricePerMonth": "$5/hour, $15 daily max, about weekly use: ~$65/month.",
+        "free": "Per-use fee.",
+        "frequency": "On-demand valet for work or dinner, about weekly.",
+        "pain": "Scarce parking costs time every trip and the workaround is bad.",
+        "switching": "Install app with nothing to move.",
+        "channel": "Not stated.",
+        "trustKinds": "Handling a car is not a listed trust kind.",
+        "competition": "One other valet app, not stated as funded or dominant.",
+        "regulation": "Parking and valet rules compliance; no licence.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Valet labour is a large share and the fee is small."
+      }
+    },
+    {
+      "caseId": "market_premium_food_delivery_uk",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "thin"
+      },
+      "why": {
+        "buyer": "Diners order food.",
+        "pricePerMonth": "Delivery fee amount not stated.",
+        "free": "Customer pays a delivery fee.",
+        "frequency": "Food delivery is weekly.",
+        "pain": "Takeaway in person works; medium.",
+        "switching": "Order online with nothing to move.",
+        "channel": "Not stated.",
+        "trustKinds": "Ordinary checkout.",
+        "competition": "Big portal lists only self-delivering takeaways; quality restaurants do not deliver.",
+        "regulation": "Food handling rules, no licence.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Courier delivery is a large share of each order."
+      }
+    },
+    {
+      "caseId": "consumer_community_language_learning_site",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Adult learners.",
+        "pricePerMonth": "Launches free.",
+        "free": "Free website.",
+        "frequency": "Language practice weekly; not in the rule list.",
+        "pain": "Paid courses cost money; free self-study exists; medium.",
+        "switching": "Sign up with nothing to move.",
+        "channel": "Not stated.",
+        "trustKinds": "No trust kinds.",
+        "competition": "Classroom courses, tutors and CDs are manual alternatives.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "market_five_dollar_gigs_global",
+      "inputs": {
+        "buyer": "smb",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Demand side is small businesses and individuals.",
+        "pricePerMonth": "The USD 5 goes to freelancers; platform fee not stated.",
+        "free": "Price passed to sellers is not a fee; no fee stated.",
+        "frequency": "Marketplace buying is monthly.",
+        "pain": "Bidding sites and agencies work; medium.",
+        "switching": "Order a gig with nothing to move.",
+        "channel": "Not stated.",
+        "trustKinds": "Ordinary checkout.",
+        "competition": "Established bidding freelance sites do the same job.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "tiktok_music_indonesia",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 2.96,
+        "free": false,
+        "frequency": "daily",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "warm",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Listeners subscribe.",
+        "pricePerMonth": "USD 2.96/month on Android.",
+        "free": "Subscription, no free tier.",
+        "frequency": "Music is daily.",
+        "pain": "Good free options like Spotify free and YouTube.",
+        "switching": "Link account with nothing to move.",
+        "channel": "Reaches users of the linked short-video app.",
+        "trustKinds": "No trust kinds.",
+        "competition": "Spotify, YouTube Music, Joox.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "fintech_us_per_mile_car_insurance",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 25,
+        "free": false,
+        "frequency": "rarely",
+        "pain": "medium",
+        "switching": "hard",
+        "channel": "unsure",
+        "trustKinds": [
+          "data"
+        ],
+        "competition": "strong",
+        "regulation": "heavy",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Drivers buy insurance.",
+        "pricePerMonth": "About 833 miles/month at ~3 cents, base rate not stated: ~USD 25.",
+        "free": "Premiums paid.",
+        "frequency": "Insurance is rarely.",
+        "pain": "Overpaying about USD 400/year, but standard insurance works; medium.",
+        "switching": "Requires installing a device and an insurance contract.",
+        "channel": "Not stated.",
+        "trustKinds": "Tracks driving data.",
+        "competition": "Standard car insurers dominate.",
+        "regulation": "Insurance needs state approval.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Earns a cut of premiums, rate not stated."
+      }
+    },
+    {
+      "caseId": "commerce_mobile_messenger_kr",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "daily",
+        "pain": "medium",
+        "switching": "hard",
+        "channel": "unsure",
+        "trustKinds": [
+          "data"
+        ],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Phone owners.",
+        "pricePerMonth": "Free.",
+        "free": "Free.",
+        "frequency": "Messaging is daily.",
+        "pain": "SMS costs per message but works; medium.",
+        "switching": "Habit tied to friends installing it.",
+        "channel": "Not stated.",
+        "trustKinds": "Uses the contact list.",
+        "competition": "SMS and PC messengers are poor alternatives.",
+        "regulation": "No licence.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "consumer_music_streaming_blog_network",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "daily",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "warm",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Music fans subscribe.",
+        "pricePerMonth": "Subscription price not stated.",
+        "free": "Monthly subscription.",
+        "frequency": "Music is daily.",
+        "pain": "Good free options like internet radio.",
+        "switching": "Browser stream with nothing to move.",
+        "channel": "Runs a music social network and blog ad network.",
+        "trustKinds": "No trust kinds.",
+        "competition": "Existing subscription music services.",
+        "regulation": "No licence.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "commerce_flea_market_app_jp",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "paid",
+        "trustKinds": [
+          "money"
+        ],
+        "competition": "strong",
+        "regulation": "some",
+        "subsidy": true,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Buyer demand side.",
+        "pricePerMonth": "Free at launch.",
+        "free": "No fee at launch.",
+        "frequency": "Marketplace buying is monthly.",
+        "pain": "Auction sites and shops work; medium.",
+        "switching": "List an item in minutes.",
+        "channel": "Plans television advertising.",
+        "trustKinds": "Holds payment until the item arrives.",
+        "competition": "A dominant auction site.",
+        "regulation": "Escrow payment rules compliance.",
+        "subsidy": "Free at launch to win users, fee later.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "market_laundry_dry_cleaning_pickup_sf",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "thin"
+      },
+      "why": {
+        "buyer": "Professionals pay.",
+        "pricePerMonth": "Price not stated.",
+        "free": "Paid service.",
+        "frequency": "Laundry is weekly.",
+        "pain": "Dropping clothes at cleaners works; medium.",
+        "switching": "Schedule a pickup with nothing to move.",
+        "channel": "Not stated.",
+        "trustKinds": "Doorstep pickup does not enter the home.",
+        "competition": "Local cleaners, lockers and other startups.",
+        "regulation": "No licence.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Pickup and delivery logistics are a large share of each order."
+      }
+    },
+    {
+      "caseId": "commerce_flash_sale_kids_us",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Mothers buy.",
+        "pricePerMonth": "Earns retail margin on goods; no fee.",
+        "free": "Goods are not a fee.",
+        "frequency": "Retail buying is monthly.",
+        "pain": "Discount shopping with good alternatives.",
+        "switching": "Join with nothing to move.",
+        "channel": "Not stated; emails are for members.",
+        "trustKinds": "Selling kids' goods does not involve children.",
+        "competition": "Fashion flash sites and general retailers, none in kids' flash sales.",
+        "regulation": "No licence.",
+        "subsidy": "Discounts come from suppliers; no below-cost plan stated.",
+        "unitEconomics": "Margin size not stated."
+      }
+    },
+    {
+      "caseId": "commerce_campus_anonymous_feed_us",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "daily",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "community",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Students.",
+        "pricePerMonth": "Free.",
+        "free": "Free.",
+        "frequency": "Social is daily.",
+        "pain": "Entertainment with free options.",
+        "switching": "No account needed.",
+        "channel": "Grows campus by campus via student sharing.",
+        "trustKinds": "Anonymous; no sensitive data.",
+        "competition": "Forums, confession pages and group chats.",
+        "regulation": "No licence.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "consumer_china_licensed_video_site",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "heavy",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Viewers.",
+        "pricePerMonth": "No fee stated.",
+        "free": "No fee stated.",
+        "frequency": "Video is weekly.",
+        "pain": "Pirated free options exist.",
+        "switching": "Visit a website.",
+        "channel": "Not stated.",
+        "trustKinds": "No trust kinds.",
+        "competition": "Established user-generated video sites.",
+        "regulation": "Needs an audiovisual service permit.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "fintech_uk_p2p_loan_investment_manager",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [
+          "money"
+        ],
+        "competition": "weak",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Individual investors.",
+        "pricePerMonth": "Fee not stated.",
+        "free": "No fee stated.",
+        "frequency": "Investing is monthly.",
+        "pain": "Picking loans is work but doable; medium.",
+        "switching": "Moving savings into a new account.",
+        "channel": "Not stated.",
+        "trustKinds": "Holds and invests users' money.",
+        "competition": "Individual P2P platforms are manual alternatives.",
+        "regulation": "Not FCA regulated; rules compliance only.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "saas_cloud_retail_pos",
+      "inputs": {
+        "buyer": "smb",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "daily",
+        "pain": "medium",
+        "switching": "hard",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Retailers pay.",
+        "pricePerMonth": "Subscription price not stated.",
+        "free": "Monthly subscription.",
+        "frequency": "Shops sell daily.",
+        "pain": "Server POS and separate stock tracking work; medium.",
+        "switching": "Moving stock data and connecting shop hardware.",
+        "channel": "Not stated.",
+        "trustKinds": "No sensitive trust kinds.",
+        "competition": "Other cloud POS exist, not stated as dominant.",
+        "regulation": "No licence.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "market_dog_sitting_marketplace_us",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "rarely",
+        "pain": "medium",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "good"
+      },
+      "why": {
+        "buyer": "Dog owners book and pay for sitting.",
+        "pricePerMonth": "Commission per booking but no amount stated, so 0.",
+        "free": "Owners pay a booking that includes the platform commission.",
+        "frequency": "Needed when owners travel, which is rare.",
+        "pain": "Kennels and friends are workable alternatives, so medium.",
+        "switching": "Booking a stranger to keep the dog takes more than a quick try but nothing to move.",
+        "channel": "The pitch competition win is not a stated user channel; not stated.",
+        "trustKinds": "Dog stays in the sitter's home and checkout is ordinary, so none apply.",
+        "competition": "Alternatives are local kennels and friends.",
+        "regulation": "No licence or permit stated.",
+        "subsidy": "No below-cost pricing stated.",
+        "unitEconomics": "A commission on each booking is stated."
+      }
+    },
+    {
+      "caseId": "market_flat_rate_laundry_bag_sf",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 108.25,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "thin"
+      },
+      "why": {
+        "buyer": "Individual tech workers pay.",
+        "pricePerMonth": "$25 per pickup at weekly use is about $108 a month.",
+        "free": "Customers pay a per-pickup fee.",
+        "frequency": "Laundry is a weekly task.",
+        "pain": "Saves time but laundromats and in-building machines work, so medium.",
+        "switching": "Scheduling one pickup online needs nothing moved.",
+        "channel": "Not stated.",
+        "trustKinds": "Pickup at the door does not enter the home or involve money holding.",
+        "competition": "Local pay-by-pound services and lockers exist.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Drivers and laundromat labour are a large share of a $25 order."
+      }
+    },
+    {
+      "caseId": "market_p2p_car_rental_us",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "good"
+      },
+      "why": {
+        "buyer": "Coded by the demand side, city renters.",
+        "pricePerMonth": "Percentage of each rental, amount not stated, so 0.",
+        "free": "Renters pay rentals that include the platform cut.",
+        "frequency": "Occasional rentals by carless city residents, about monthly.",
+        "pain": "Rental agencies and car clubs are workable, so medium.",
+        "switching": "Renters must sign up and be cleared for insurance, more than a five-minute try.",
+        "channel": "Not stated.",
+        "trustKinds": "Payment and insurance handled as ordinary checkout; no listed trust kind.",
+        "competition": "A fleet-based car-sharing club already does the job.",
+        "regulation": "Insurance options and rental rules need compliance but no licence is stated.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "A percentage take on each rental is stated."
+      }
+    },
+    {
+      "caseId": "health_bluetooth_item_finder",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "hard",
+        "channel": "community",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Smartphone owners buy tags themselves.",
+        "pricePerMonth": "One-time purchase with no price stated, so 0.",
+        "free": "Users pay for the tags.",
+        "frequency": "Misplacing items happens roughly weekly.",
+        "pain": "Losing items costs time but searching and spares work, so medium.",
+        "switching": "Users must buy and attach hardware.",
+        "channel": "Pre-orders through its own crowdfunding site.",
+        "trustKinds": "The tag holds no money, home access or sensitive data.",
+        "competition": "Only simple radio key finders exist.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "saas_cloud_video_meetings",
+      "inputs": {
+        "buyer": "smb",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Businesses pay per host account through self-serve plans.",
+        "pricePerMonth": "Paid plan prices not stated, so 0.",
+        "free": "Hosts on paid plans pay a subscription.",
+        "frequency": "Video and meetings are weekly.",
+        "pain": "Existing conferencing tools work, so medium.",
+        "switching": "A free plan lets a host try a meeting in minutes.",
+        "channel": "Not stated.",
+        "trustKinds": "No listed trust kind.",
+        "competition": "WebEx, GoToMeeting, Skype and Hangouts already do this.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "blibli",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Urban shoppers buy.",
+        "pricePerMonth": "Shoppers pay only for goods, so 0.",
+        "free": "Shoppers pay only for goods passed to merchants, which is not a fee.",
+        "frequency": "Marketplace buying is monthly.",
+        "pain": "Physical malls are a workable alternative, so medium.",
+        "switching": "Browsing and buying needs nothing moved.",
+        "channel": "Conglomerate backing is not a stated channel; not stated.",
+        "trustKinds": "Ordinary checkout and delivery only.",
+        "competition": "Alternatives are C2C forums and physical malls, not a dominant B2C mall.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "saas_visual_sales_pipeline_crm",
+      "inputs": {
+        "buyer": "smb",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "daily",
+        "pain": "medium",
+        "switching": "hard",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "SME businesses pay.",
+        "pricePerMonth": "Tiered monthly subscription without stated prices, so 0.",
+        "free": "Businesses pay a subscription.",
+        "frequency": "Salespeople work their pipeline daily.",
+        "pain": "Spreadsheets and sticky notes work but poorly, so medium.",
+        "switching": "Teams must move their deal data into it.",
+        "channel": "Self-serve sign-up is how they buy, not how they are reached; not stated.",
+        "trustKinds": "Business contact data, not sensitive personal data.",
+        "competition": "A large enterprise cloud CRM already competes.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "commerce_handmade_marketplace_us",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "community",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "good"
+      },
+      "why": {
+        "buyer": "Coded by demand side, shoppers.",
+        "pricePerMonth": "Buyers pay only the seller's price, so 0.",
+        "free": "Fees fall on sellers, not buyers.",
+        "frequency": "Marketplace buying is monthly.",
+        "pain": "Unique handmade goods are a nice-to-have.",
+        "switching": "Browsing needs nothing moved.",
+        "channel": "First sellers via online craft communities.",
+        "trustKinds": "Ordinary checkout only.",
+        "competition": "A dominant auction marketplace already sells crafts.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Listing and sale fees are stated and sellers ship."
+      }
+    },
+    {
+      "caseId": "commerce_three_dollar_goods_us",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "thin"
+      },
+      "why": {
+        "buyer": "Households buy.",
+        "pricePerMonth": "Pay only for $3 goods, so 0.",
+        "free": "No fee beyond goods.",
+        "frequency": "Groceries are weekly.",
+        "pain": "Cheap goods are widely available.",
+        "switching": "Ordering online needs nothing moved.",
+        "channel": "Not stated.",
+        "trustKinds": "Ordinary checkout only.",
+        "competition": "Supermarket store brands and large online retailers already sell cheap goods.",
+        "regulation": "No licence needed.",
+        "subsidy": "Below-cost pricing not stated.",
+        "unitEconomics": "Shipping is a large share of each low-priced order."
+      }
+    },
+    {
+      "caseId": "saas_enterprise_microblog",
+      "inputs": {
+        "buyer": "enterprise",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "daily",
+        "pain": "low",
+        "switching": "hard",
+        "channel": "community",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "The company pays per user for admin controls.",
+        "pricePerMonth": "Per-user price not stated, so 0.",
+        "free": "Employees join free.",
+        "frequency": "Status updates are daily messaging.",
+        "pain": "Email and intranets already work.",
+        "switching": "Use depends on colleagues joining, a habit tied to other people.",
+        "channel": "Launch at a startup conference competition.",
+        "trustKinds": "Company messages, not sensitive personal data.",
+        "competition": "Alternatives are email, intranets and public services not built for this.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "ruangguru",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [
+          "children"
+        ],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "good"
+      },
+      "why": {
+        "buyer": "Parents and students pay.",
+        "pricePerMonth": "About 20% of lesson fees, order value not stated, so 0.",
+        "free": "Lesson payments include the platform share.",
+        "frequency": "Lessons are weekly.",
+        "pain": "Offline centres and word of mouth work, so medium.",
+        "switching": "Booking a new tutor takes more than a quick try.",
+        "channel": "Not stated.",
+        "trustKinds": "Tutoring school students involves children.",
+        "competition": "Alternatives are local offline centres.",
+        "regulation": "No licence stated.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "A 20% take rate is stated."
+      }
+    },
+    {
+      "caseId": "goviet",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Riders choose and pay.",
+        "pricePerMonth": "Fares go to drivers, no fee, so 0.",
+        "free": "No service fee documented.",
+        "frequency": "Taxis are weekly.",
+        "pain": "Street xe om and existing apps work, so medium.",
+        "switching": "Installing an app and booking a ride is quick.",
+        "channel": "Not stated.",
+        "trustKinds": "Paying a driver is not money.",
+        "competition": "An established regional ride-hailing app already does this.",
+        "regulation": "Ride-hailing rules apply but the app holds no fleet licence stated.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "commerce_online_beauty_retailer_in",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "good"
+      },
+      "why": {
+        "buyer": "Urban women buy.",
+        "pricePerMonth": "Pay only for goods, so 0.",
+        "free": "No fee beyond goods.",
+        "frequency": "Beauty is a monthly repeat purchase.",
+        "pain": "Limited ranges and fakes are a cost but not every time, so medium.",
+        "switching": "Ordering online needs nothing moved.",
+        "channel": "Not stated.",
+        "trustKinds": "Cash on delivery and ordinary checkout.",
+        "competition": "General marketplaces sell cosmetics with counterfeit concerns.",
+        "regulation": "No licence stated.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Earns the retail margin on owned inventory."
+      }
+    },
+    {
+      "caseId": "commerce_mobile_strategy_game_fi",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "daily",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "paid",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Gamers play.",
+        "pricePerMonth": "Free to download.",
+        "free": "Optional purchases only.",
+        "frequency": "Played daily.",
+        "pain": "Entertainment with many free options.",
+        "switching": "Download and play in minutes.",
+        "channel": "App store featuring and paid user acquisition.",
+        "trustKinds": "No listed trust kind.",
+        "competition": "Many free-to-play games compete.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "fintech_ad_to_buy_mobile_checkout",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [
+          "money",
+          "data"
+        ],
+        "competition": "strong",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Coded by demand side, shoppers.",
+        "pricePerMonth": "Shoppers use it free.",
+        "free": "No shopper fee.",
+        "frequency": "Payments are weekly.",
+        "pain": "Card forms and store visits work.",
+        "switching": "Users must store payment and delivery details.",
+        "channel": "Retailer sign-ups are stated but not how shoppers are reached; not stated.",
+        "trustKinds": "It stores payment details and completes purchases.",
+        "competition": "NFC wallets and retailer apps compete.",
+        "regulation": "Payment handling needs compliance but no licence stated.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "airy_rooms",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "rarely",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Travellers book.",
+        "pricePerMonth": "Room payments go to hotels, no fee, so 0.",
+        "free": "No service fee documented.",
+        "frequency": "Travel is rare.",
+        "pain": "Uneven quality is a cost but alternatives work, so medium.",
+        "switching": "Booking a room needs nothing moved.",
+        "channel": "A booking partner is distribution but no user channel stated; not stated.",
+        "trustKinds": "No listed trust kind.",
+        "competition": "Independent hotels and OTAs with uneven quality.",
+        "regulation": "Hotels need permits.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "market_on_demand_laundry_app_la",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "thin"
+      },
+      "why": {
+        "buyer": "City residents pay.",
+        "pricePerMonth": "Per-item prices not stated, so 0.",
+        "free": "Customers pay per item.",
+        "frequency": "Laundry is weekly.",
+        "pain": "A cleaner a few blocks away works.",
+        "switching": "Booking one pickup needs nothing moved.",
+        "channel": "Not stated.",
+        "trustKinds": "Door pickup does not enter the home.",
+        "competition": "Other startups and lockers exist in some cities.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Couriers and outsourced cleaning are a large share of each order."
+      }
+    },
+    {
+      "caseId": "xanh_sm",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "heavy",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Riders pay.",
+        "pricePerMonth": "Fare level not stated, so 0.",
+        "free": "Fares go to the company itself, not passed to a driver.",
+        "frequency": "Taxis are weekly.",
+        "pain": "Existing taxis and apps work, so medium.",
+        "switching": "Booking or hailing a ride is quick.",
+        "channel": "Not stated.",
+        "trustKinds": "Paying a fare is not money.",
+        "competition": "An established regional ride-hailing app already operates.",
+        "regulation": "Running a taxi fleet needs transport licences.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "saas_realtime_collab_text_editor",
+      "inputs": {
+        "buyer": "smb",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Teams writing together decide.",
+        "pricePerMonth": "No fee stated.",
+        "free": "Anyone can use it without an account.",
+        "frequency": "Collaborative writing is weekly.",
+        "pain": "Emailing documents is slow but works, so medium.",
+        "switching": "Create a document in seconds with no account.",
+        "channel": "Not stated.",
+        "trustKinds": "No listed trust kind.",
+        "competition": "Only near-real-time web editors exist.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "commerce_social_resale_app_uk",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "community",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "good"
+      },
+      "why": {
+        "buyer": "Coded by demand side, young buyers.",
+        "pricePerMonth": "Commission falls on sales, buyers pay no fee, so 0.",
+        "free": "Listing is free and buyers pay the seller price.",
+        "frequency": "Marketplace buying is monthly.",
+        "pain": "Second-hand fashion is a nice-to-have with existing options.",
+        "switching": "Download and browse in minutes.",
+        "channel": "Word of mouth among young users.",
+        "trustKinds": "Ordinary checkout only.",
+        "competition": "General auction sites already resell clothes.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "A commission on each sale is stated."
+      }
+    },
+    {
+      "caseId": "consumer_cloud_game_streaming_premium",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 43,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "hard",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Gamers are consumers paying themselves.",
+        "pricePerMonth": "USD 129 bundle covers three months of the paid tier, about USD 43 a month.",
+        "free": "Only a paid tier at launch.",
+        "frequency": "Gaming is entertainment, coded like video at weekly.",
+        "pain": "Entertainment with good alternatives in consoles and PCs.",
+        "switching": "Needs a streaming stick (hardware), fast internet and rebuying games.",
+        "channel": "Not stated.",
+        "trustKinds": "No money, home, children, health or sensitive data in the core offer.",
+        "competition": "Brief names other cloud gaming services from console and chip makers.",
+        "regulation": "No licence or permits stated.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "consumer_web_calorie_tracker",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "daily",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Adults dieting for themselves.",
+        "pricePerMonth": "Free to use.",
+        "free": "Ad-funded with no user fee.",
+        "frequency": "Users log food several times a day.",
+        "pain": "Weight loss matters but costs are not per occurrence; workaround is paper diaries.",
+        "switching": "Web signup with nothing to move.",
+        "channel": "Not stated.",
+        "trustKinds": "Calorie logging is not health care or money handling.",
+        "competition": "Alternatives are paper diaries, books and paid programmes, manual or different.",
+        "regulation": "None stated.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Ad revenue planned, no margin stated."
+      }
+    },
+    {
+      "caseId": "health_hud_motorcycle_helmet",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "some",
+        "channel": "community",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Riders buy for themselves.",
+        "pricePerMonth": "One-time premium price not stated.",
+        "free": "A paid purchase.",
+        "frequency": "Typical riding taken as weekly.",
+        "pain": "Safety gain but mirrors and add-ons are a workable workaround.",
+        "switching": "Buying a new helmet, not installing hardware or moving data.",
+        "channel": "Pre-orders on a crowdfunding site.",
+        "trustKinds": "Safety device but none of the listed trust kinds.",
+        "competition": "Only ordinary helmets plus add-on units, no dominant HUD helmet.",
+        "regulation": "Must meet helmet safety standards, no licence.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "consumer_free_gamified_language_app",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Individual learners.",
+        "pricePerMonth": "Free to learners.",
+        "free": "Free; revenue from selling translations.",
+        "frequency": "Language practice not listed; taken as weekly.",
+        "pain": "Paid courses are costly but this is not a per-occurrence loss.",
+        "switching": "Web lessons with nothing to move.",
+        "channel": "Private beta mentioned but no acquisition channel stated.",
+        "trustKinds": "None of the listed trust kinds.",
+        "competition": "Established paid language software and courses already do the job.",
+        "regulation": "None.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Translation revenue planned but no margin stated."
+      }
+    },
+    {
+      "caseId": "joox_malaysia",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 3.81,
+        "free": true,
+        "frequency": "daily",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "warm",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Smartphone listeners.",
+        "pricePerMonth": "Premium RM14.90, about USD 3.81 a month.",
+        "free": "Base tier is free and ad-supported.",
+        "frequency": "Music is daily.",
+        "pain": "Entertainment with many free options.",
+        "switching": "Install an app, nothing to move.",
+        "channel": "Many target users already use the operator chat app.",
+        "trustKinds": "None of the listed trust kinds.",
+        "competition": "Spotify and Deezer already in market.",
+        "regulation": "No licence stated.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "zipster",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "daily",
+        "pain": "medium",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Commuters.",
+        "pricePerMonth": "Fares are passed through; no subscription price.",
+        "free": "No fee to the product beyond pass-through fares.",
+        "frequency": "Commuting is daily.",
+        "pain": "Not stated beyond juggling separate apps.",
+        "switching": "Booking and payment setup is more than five minutes but nothing hard.",
+        "channel": "Not stated.",
+        "trustKinds": "Ordinary fare checkout is not money.",
+        "competition": "Alternatives are separate single-mode apps.",
+        "regulation": "No licence stated.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "consumer_us_webcomics_platform",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Readers are the demand side.",
+        "pricePerMonth": "No fee stated.",
+        "free": "Not stated.",
+        "frequency": "Episodic comics, coded like video at weekly.",
+        "pain": "Entertainment with free webcomic sites.",
+        "switching": "Open a site, nothing to move.",
+        "channel": "Not stated.",
+        "trustKinds": "None.",
+        "competition": "Alternatives are scattered individual sites; the strong model is in South Korea, not the launch market.",
+        "regulation": "None.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "saas_local_business_text_feedback",
+      "inputs": {
+        "buyer": "smb",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Local businesses pay.",
+        "pricePerMonth": "Business fee amount not stated.",
+        "free": "The business pays.",
+        "frequency": "Reading feedback taken as weekly.",
+        "pain": "Not stated beyond late discovery via review sites.",
+        "switching": "Customers need an app, some setup.",
+        "channel": "Accelerator mentioned but no channel stated.",
+        "trustKinds": "None.",
+        "competition": "Comment cards and surveys are manual; public review sites do a different job.",
+        "regulation": "None.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "saas_meeting_scheduling_links",
+      "inputs": {
+        "buyer": "smb",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "daily",
+        "pain": "high",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [
+          "data"
+        ],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Professionals and salespeople deciding for themselves.",
+        "pricePerMonth": "Free version at launch.",
+        "free": "Free for individual users.",
+        "frequency": "Salespeople book many meetings.",
+        "pain": "Each meeting costs time in back-and-forth email.",
+        "switching": "Connect calendar and share a link in minutes.",
+        "channel": "Not stated.",
+        "trustKinds": "Reads the user calendar.",
+        "competition": "Free calendar apps from large tech companies and polling tools.",
+        "regulation": "None.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "consumer_mindfulness_app_uk",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "daily",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "warm",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Busy adults.",
+        "pricePerMonth": "No price stated.",
+        "free": "Not stated.",
+        "frequency": "Short daily sessions.",
+        "pain": "Nice-to-have with books and classes as options.",
+        "switching": "Install an app.",
+        "channel": "Company already runs events and sells CDs to an audience.",
+        "trustKinds": "Mindfulness is not health care.",
+        "competition": "Alternatives are classes, books and CDs.",
+        "regulation": "None.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "consumer_tablet_only_daily_newspaper",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "daily",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Tablet owners.",
+        "pricePerMonth": "Subscription amount not stated.",
+        "free": "Paid subscription.",
+        "frequency": "A new edition each day.",
+        "pain": "Free news websites are good options.",
+        "switching": "Download an app.",
+        "channel": "Not stated.",
+        "trustKinds": "None.",
+        "competition": "Free news sites and established newspaper apps.",
+        "regulation": "None.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Newsroom cost stated but no price or margin."
+      }
+    },
+    {
+      "caseId": "market_cheap_meal_delivery_bay_area",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "thin"
+      },
+      "why": {
+        "buyer": "Bay Area residents.",
+        "pricePerMonth": "Meals under USD 10; no separate fee stated.",
+        "free": "Users pay for meals.",
+        "frequency": "Food delivery is weekly.",
+        "pain": "Not stated beyond cost and speed.",
+        "switching": "Order in minutes.",
+        "channel": "Not stated.",
+        "trustKinds": "None.",
+        "competition": "Traditional restaurant delivery and home cooking.",
+        "regulation": "Food preparation needs permits.",
+        "subsidy": "Not stated that prices are below cost.",
+        "unitEconomics": "Cooking plus drivers is a large share of cheap meals."
+      }
+    },
+    {
+      "caseId": "fintech_us_campus_payment_card",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "hard",
+        "channel": "community",
+        "trustKinds": [
+          "money"
+        ],
+        "competition": "strong",
+        "regulation": "some",
+        "subsidy": true,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Students pay for themselves.",
+        "pricePerMonth": "No fee stated.",
+        "free": "Not stated.",
+        "frequency": "Payments are weekly.",
+        "pain": "Cards, cash and P2P apps work well.",
+        "switching": "Paying friends ties the habit to other people.",
+        "channel": "Launches on college campuses with a waitlist.",
+        "trustKinds": "Prepaid card holds the user money.",
+        "competition": "A popular P2P payment app and cards.",
+        "regulation": "Card compliance but no licence stated.",
+        "subsidy": "Rewards and treats on payments to win users.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "fintech_us_campus_mobile_wallet",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "hard",
+        "channel": "community",
+        "trustKinds": [
+          "money",
+          "data"
+        ],
+        "competition": "strong",
+        "regulation": "some",
+        "subsidy": true,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Students.",
+        "pricePerMonth": "Free app.",
+        "free": "Free app.",
+        "frequency": "Payments are weekly.",
+        "pain": "Cash, debit cards and P2P apps work well.",
+        "switching": "Paying friends ties the habit to other people.",
+        "channel": "Through campuses and nearby merchants.",
+        "trustKinds": "Prepaid card holds money and customer data goes to merchants.",
+        "competition": "A popular P2P payment app.",
+        "regulation": "Card compliance but no licence stated.",
+        "subsidy": "Free rewards on every seventh payment to win users.",
+        "unitEconomics": "Merchant data revenue planned, no margin stated."
+      }
+    },
+    {
+      "caseId": "commerce_closet_resale_app_us",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "community",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Buyers are the demand side.",
+        "pricePerMonth": "Take rate not stated; buyer pays item and shipping only.",
+        "free": "Buyer pays no fee to the product.",
+        "frequency": "Brief says about monthly.",
+        "pain": "Not stated.",
+        "switching": "Install an app.",
+        "channel": "Users sharing listings and virtual shopping parties.",
+        "trustKinds": "Ordinary checkout is not money.",
+        "competition": "A dominant auction marketplace already supports clothing resale.",
+        "regulation": "None.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "A cut is planned but its size is not stated."
+      }
+    },
+    {
+      "caseId": "health_bedside_sleep_tracker",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "daily",
+        "pain": "low",
+        "switching": "hard",
+        "channel": "community",
+        "trustKinds": [
+          "data"
+        ],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Consumers buy it.",
+        "pricePerMonth": "Hardware price not stated.",
+        "free": "One-time purchase.",
+        "frequency": "Nightly use.",
+        "pain": "Nice-to-have with free phone apps.",
+        "switching": "Requires setting up hardware.",
+        "channel": "Crowdfunding pre-orders.",
+        "trustKinds": "Senses sound and activity in the bedroom.",
+        "competition": "Wrist trackers with sleep tracking.",
+        "regulation": "None.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "fintech_uk_sme_p2p_lending",
+      "inputs": {
+        "buyer": "smb",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "rarely",
+        "pain": "high",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [
+          "money"
+        ],
+        "competition": "strong",
+        "regulation": "heavy",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Borrowing businesses are the demand side.",
+        "pricePerMonth": "Platform fee not stated.",
+        "free": "Not stated.",
+        "frequency": "Loans are taken rarely.",
+        "pain": "Banks are cutting lending, costing businesses money.",
+        "switching": "Loan application and credit check.",
+        "channel": "Not stated.",
+        "trustKinds": "Arranges and moves loan money.",
+        "competition": "High-street banks already lend to small businesses.",
+        "regulation": "Lending needs a licence or approval.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "obike",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "daily",
+        "pain": "medium",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [
+          "money"
+        ],
+        "competition": "weak",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Residents ride for themselves.",
+        "pricePerMonth": "Per-ride charges, no recurring fee documented.",
+        "free": "Users pay per ride to the operator.",
+        "frequency": "First and last mile commuting is daily.",
+        "pain": "Not stated.",
+        "switching": "Requires a deposit and app signup.",
+        "channel": "Not stated.",
+        "trustKinds": "Operator holds a refundable deposit.",
+        "competition": "Alternatives are walking, buses and own bikes.",
+        "regulation": "Parking bikes in public needs rules compliance.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "consumer_connected_spin_bike_classes",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 125,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "hard",
+        "channel": "sales",
+        "trustKinds": [
+          "home"
+        ],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Affluent adults.",
+        "pricePerMonth": "USD 1,500 bike over 12 months, membership amount not stated.",
+        "free": "Bike and membership are paid.",
+        "frequency": "Exercise classes taken as weekly.",
+        "pain": "Studio classes cost money but are a working option.",
+        "switching": "Heavy hardware delivered and set up.",
+        "channel": "Showrooms in shopping centres.",
+        "trustKinds": "Delivery and setup enters the home.",
+        "competition": "Boutique studios are local.",
+        "regulation": "None.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "qlapa",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "monthly",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Buyers are the demand side.",
+        "pricePerMonth": "Buyer fees unknown.",
+        "free": "Not stated.",
+        "frequency": "Marketplace buying is monthly.",
+        "pain": "Handmade goods are a nice-to-have.",
+        "switching": "Browse a site.",
+        "channel": "Not stated.",
+        "trustKinds": "None.",
+        "competition": "Social media and general marketplaces, none said to be dominant for crafts.",
+        "regulation": "None.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "fintech_us_fee_free_mobile_checking",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "weekly",
+        "pain": "high",
+        "switching": "hard",
+        "channel": "paid",
+        "trustKinds": [
+          "money"
+        ],
+        "competition": "strong",
+        "regulation": "heavy",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Consumers open the account.",
+        "pricePerMonth": "Free to the user; revenue is interchange.",
+        "free": "No user fee.",
+        "frequency": "Card payments are weekly.",
+        "pain": "Bank fees cost low-income users money each time and the workaround is clearly bad.",
+        "switching": "Changing bank means moving money and direct deposits.",
+        "channel": "First users reached through a national TV feature, coded as mass media.",
+        "trustKinds": "Holds the user's deposits.",
+        "competition": "Large banks and prepaid cards already do the job.",
+        "regulation": "Banking runs through a licensed partner bank.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Interchange is named as revenue but no margin is stated."
+      }
+    },
+    {
+      "caseId": "market_chef_meal_delivery_nyc",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "thin"
+      },
+      "why": {
+        "buyer": "Office workers and residents order.",
+        "pricePerMonth": "Price not stated; meals are goods.",
+        "free": "No service fee stated.",
+        "frequency": "Food delivery is weekly.",
+        "pain": "Not stated; restaurants and portals are a fine workaround.",
+        "switching": "Try an app order in minutes.",
+        "channel": "Not stated.",
+        "trustKinds": "Food delivery involves none of the listed trust kinds.",
+        "competition": "Restaurant delivery portals already serve Manhattan.",
+        "regulation": "Food preparation needs permits but no licence.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "It cooks and delivers with its own staff, so labour is a large share of each order."
+      }
+    },
+    {
+      "caseId": "lazada",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Urban shoppers buy.",
+        "pricePerMonth": "Shoppers pay only for goods and delivery.",
+        "free": "No service fee.",
+        "frequency": "Online shopping is coded monthly.",
+        "pain": "Not stated; malls are an adequate workaround.",
+        "switching": "Browse and buy with nothing to move.",
+        "channel": "Not stated.",
+        "trustKinds": "Ordinary card checkout is not money.",
+        "competition": "Alternatives are physical malls and informal forum sellers.",
+        "regulation": "No licence needed for retail.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "saas_private_cloud_appliance",
+      "inputs": {
+        "buyer": "enterprise",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "daily",
+        "pain": "medium",
+        "switching": "hard",
+        "channel": "sales",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Enterprise IT budgets pay.",
+        "pricePerMonth": "Price not stated.",
+        "free": "It is sold to enterprises.",
+        "frequency": "Infrastructure is used daily.",
+        "pain": "Not stated.",
+        "switching": "Requires installing a hardware appliance.",
+        "channel": "Sold to enterprises as an appliance, implying direct sales.",
+        "trustKinds": "No listed trust kinds.",
+        "competition": "VMware and public clouds already do the job.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "market_home_cleaning_handyman_booking_us",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [
+          "home"
+        ],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Customers book; demand side codes the marketplace.",
+        "pricePerMonth": "No fee stated; payment goes for pros' work.",
+        "free": "No fee to the product stated.",
+        "frequency": "Recurring cleaning is about weekly.",
+        "pain": "Not stated; phoning agencies is a workable workaround.",
+        "switching": "Booking online takes minutes.",
+        "channel": "Not stated.",
+        "trustKinds": "Cleaners and handymen enter the home.",
+        "competition": "Funded errand marketplaces and cleaning agencies already serve the market.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "saas_hosted_git_code_hosting",
+      "inputs": {
+        "buyer": "developer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "daily",
+        "pain": "medium",
+        "switching": "hard",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Developers and small teams pay by card.",
+        "pricePerMonth": "Paid plan price not stated.",
+        "free": "Private repos are paid.",
+        "frequency": "Developers commit code daily.",
+        "pain": "Not stated.",
+        "switching": "Users must move their repositories.",
+        "channel": "Not stated; an invite-only beta is not a stated channel.",
+        "trustKinds": "Code hosting involves none of the listed trust kinds.",
+        "competition": "SourceForge and Google Code already host code.",
+        "regulation": "No licence needed.",
+        "subsidy": "Self-funded, no below-cost plan stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "fintech_cn_p2p_lending_platform",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [
+          "money"
+        ],
+        "competition": "strong",
+        "regulation": "heavy",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Retail savers invest.",
+        "pricePerMonth": "No fee to investors stated.",
+        "free": "No user fee stated.",
+        "frequency": "Investing is monthly.",
+        "pain": "Not stated.",
+        "switching": "Not stated.",
+        "channel": "Not stated.",
+        "trustKinds": "Investors' money is lent out through the platform.",
+        "competition": "Banks and other online P2P lenders already compete.",
+        "regulation": "Lending is a licensed financial activity.",
+        "subsidy": "High returns are promised but below-cost pricing is not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "fintech_us_robo_adviser",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "hard",
+        "channel": "paid",
+        "trustKinds": [
+          "money"
+        ],
+        "competition": "strong",
+        "regulation": "heavy",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Individual savers pay.",
+        "pricePerMonth": "Asset-based fee percentage not stated.",
+        "free": "Charges a yearly asset fee.",
+        "frequency": "Investing is monthly.",
+        "pain": "Not stated.",
+        "switching": "Users must move savings into a new account.",
+        "channel": "Launch at a startup conference to reach users via tech press, coded as mass media.",
+        "trustKinds": "Holds and invests the user's money.",
+        "competition": "Discount brokers and fund companies already do the job.",
+        "regulation": "Requires SEC registration and a broker-dealer.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Fee rate not stated."
+      }
+    },
+    {
+      "caseId": "fintech_us_community_spending_tracker",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [
+          "data"
+        ],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Individual adults use it.",
+        "pricePerMonth": "Free to use.",
+        "free": "Free.",
+        "frequency": "Budgeting is monthly like bills.",
+        "pain": "Not stated.",
+        "switching": "Uploading statements takes setup but nothing must be migrated.",
+        "channel": "Not stated; the CEO's phone number is for feedback.",
+        "trustKinds": "Users upload bank statements.",
+        "competition": "Established paid desktop finance programs dominate.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "consumer_mass_market_music_streaming_uk",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "daily",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "UK adults subscribe.",
+        "pricePerMonth": "Subscription price not stated.",
+        "free": "Paid subscription only.",
+        "frequency": "Music is daily.",
+        "pain": "Music is entertainment with good free options.",
+        "switching": "Try in minutes with nothing to move.",
+        "channel": "Not stated.",
+        "trustKinds": "No listed trust kinds.",
+        "competition": "Download stores and a fast-growing streaming service exist.",
+        "regulation": "Label licences are commercial, not legal permits.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "commerce_connected_juicer_us",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 180,
+        "free": false,
+        "frequency": "daily",
+        "pain": "low",
+        "switching": "hard",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Households buy.",
+        "pricePerMonth": "About $6 per pack used daily, excluding the $699 press.",
+        "free": "Press and packs are paid.",
+        "frequency": "Regular juice drinkers juice daily.",
+        "pain": "Bottled juice and home juicers are good alternatives.",
+        "switching": "Requires buying and installing hardware.",
+        "channel": "Not stated.",
+        "trustKinds": "A countertop appliance is not home entry or health care.",
+        "competition": "Bottled juice and home juicers are widely available.",
+        "regulation": "Food products need safety compliance but no licence.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "commerce_online_pet_supplies_us",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "thin"
+      },
+      "why": {
+        "buyer": "Pet owners buy.",
+        "pricePerMonth": "Customers pay product prices only.",
+        "free": "No service fee.",
+        "frequency": "Purchases every few weeks code monthly.",
+        "pain": "Not stated; driving to a store is a workable workaround.",
+        "switching": "Order online with nothing to move.",
+        "channel": "Not stated.",
+        "trustKinds": "Ordinary checkout is not money.",
+        "competition": "National pet chains and general online retailers sell the same products.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Shipping heavy low-value items is a large share of each order."
+      }
+    },
+    {
+      "caseId": "consumer_console_live_tv_streaming",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "some",
+        "channel": "warm",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Households subscribe.",
+        "pricePerMonth": "Package prices not stated.",
+        "free": "Monthly subscription.",
+        "frequency": "Video is weekly.",
+        "pain": "Not stated.",
+        "switching": "Not stated.",
+        "channel": "Starts on the company's own game consoles, reaching its existing owners.",
+        "trustKinds": "No listed trust kinds.",
+        "competition": "Cable and satellite TV dominate.",
+        "regulation": "Channel licences are commercial, not legal.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "propertyguru",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "rarely",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Home seekers are the demand side.",
+        "pricePerMonth": "Free to browse; agents pay.",
+        "free": "No fee for home seekers.",
+        "frequency": "Property search is rare.",
+        "pain": "Not stated.",
+        "switching": "Browse in minutes.",
+        "channel": "Not stated.",
+        "trustKinds": "Listings involve none of the listed trust kinds.",
+        "competition": "Alternatives are newspaper classifieds and agent networks.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "halodoc",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "rarely",
+        "pain": "high",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [
+          "health",
+          "data"
+        ],
+        "competition": "weak",
+        "regulation": "heavy",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Smartphone users consult.",
+        "pricePerMonth": "Consultation fees go to doctors; no service fee.",
+        "free": "No service fee.",
+        "frequency": "Doctor visits are rare.",
+        "pain": "Clinic queues cost time every visit and the workaround is clearly bad.",
+        "switching": "Try in minutes.",
+        "channel": "Not stated.",
+        "trustKinds": "Health care with sensitive medical data.",
+        "competition": "Alternatives are in-person clinics.",
+        "regulation": "Medicine and pharmacy need licences.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "commerce_clothing_resale_site_lt",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "warm",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Women selling and buying clothes.",
+        "pricePerMonth": "Monetisation not stated.",
+        "free": "No fee.",
+        "frequency": "Marketplace buying or selling is monthly.",
+        "pain": "Getting rid of clothes is a nice-to-have with free options.",
+        "switching": "List an item in minutes.",
+        "channel": "Word of mouth among friends.",
+        "trustKinds": "No listed trust kinds.",
+        "competition": "Alternatives are second-hand shops and general classifieds.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "consumer_early_access_creator_video",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 3,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Fans subscribe.",
+        "pricePerMonth": "USD 3 per month.",
+        "free": "Early access is paid.",
+        "frequency": "Video is weekly.",
+        "pain": "Entertainment with a dominant free option.",
+        "switching": "Try in minutes.",
+        "channel": "Not stated.",
+        "trustKinds": "No listed trust kinds.",
+        "competition": "The dominant free video site does the same job.",
+        "regulation": "No licence needed.",
+        "subsidy": "Promising creators more revenue is not stated as below cost.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "fintech_us_free_money_aggregator",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "some",
+        "channel": "paid",
+        "trustKinds": [
+          "data"
+        ],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Individual adults use it.",
+        "pricePerMonth": "Free for users.",
+        "free": "Free.",
+        "frequency": "Budgeting is monthly.",
+        "pain": "Not stated.",
+        "switching": "Connecting accounts takes setup but nothing must be migrated.",
+        "channel": "Conference launch to reach users via tech press, coded as mass media.",
+        "trustKinds": "Holds bank login and transaction data.",
+        "competition": "Established paid desktop finance programs dominate.",
+        "regulation": "A licensed aggregator handles connections, so no licence of its own.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "grab_mytaksi",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Passengers book.",
+        "pricePerMonth": "Fare goes to the driver; no booking fee.",
+        "free": "Free to use.",
+        "frequency": "Taxis are weekly.",
+        "pain": "Not stated.",
+        "switching": "Try in minutes.",
+        "channel": "Not stated.",
+        "trustKinds": "Paying a driver is not money.",
+        "competition": "Alternatives are phone dispatch and street hailing.",
+        "regulation": "Works with licensed taxis under transport rules but needs no licence itself.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "saas_irc_business_chat",
+      "inputs": {
+        "buyer": "smb",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "daily",
+        "pain": "medium",
+        "switching": "hard",
+        "channel": "warm",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Business teams pay.",
+        "pricePerMonth": "Subscription price not stated.",
+        "free": "Monthly subscription.",
+        "frequency": "Team chat is daily.",
+        "pain": "Not stated.",
+        "switching": "Team chat is a habit tied to coworkers.",
+        "channel": "Existing users of its earlier chat product.",
+        "trustKinds": "No listed trust kinds.",
+        "competition": "Campfire and HipChat already do the job.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "fintech_us_free_stock_trading_app",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "high",
+        "switching": "some",
+        "channel": "community",
+        "trustKinds": [
+          "money",
+          "data"
+        ],
+        "competition": "strong",
+        "regulation": "heavy",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Individual young adults open accounts and trade.",
+        "pricePerMonth": "No commission per trade and no minimum, so no fee.",
+        "free": "Zero commission means the user pays no fee.",
+        "frequency": "Investing is coded monthly.",
+        "pain": "Brokers charge USD 7-10 on every trade, a bad deal for small amounts.",
+        "switching": "Opening a new brokerage account and funding it takes more than 5 minutes but no hardware or contract change from an existing habit.",
+        "channel": "Invite beta and waiting list from a student hackathon demo.",
+        "trustKinds": "Holds and moves the users money and identity data in a brokerage account.",
+        "competition": "Established online discount brokers already do the job.",
+        "regulation": "Registered broker-dealer under SEC and FINRA rules.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "consumer_swedish_audiobook_streaming",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Swedish adult listeners pay.",
+        "pricePerMonth": "Flat monthly fee but amount not stated.",
+        "free": "A subscription fee is charged.",
+        "frequency": "Listening to audiobooks is media use, coded weekly like video.",
+        "pain": "Entertainment with free library borrowing available.",
+        "switching": "Nothing to move; try in minutes.",
+        "channel": "Not stated.",
+        "trustKinds": "No money holding, home, children, health or sensitive data.",
+        "competition": "Alternatives are CDs, downloads and libraries, not a direct subscription.",
+        "regulation": "Needs publisher content licences but no operating licence.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "fintech_us_app_renters_insurance",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 5,
+        "free": false,
+        "frequency": "rarely",
+        "pain": "medium",
+        "switching": "hard",
+        "channel": "unsure",
+        "trustKinds": [
+          "money",
+          "data"
+        ],
+        "competition": "strong",
+        "regulation": "heavy",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Renters and homeowners buy their own policies.",
+        "pricePerMonth": "Renters policies start at USD 5 a month.",
+        "free": "Policyholders pay premiums.",
+        "frequency": "Insurance is coded rarely.",
+        "pain": "Insurance is a need but the workaround works; not stated as clearly bad.",
+        "switching": "Switching means signing a new insurance contract.",
+        "channel": "Not stated.",
+        "trustKinds": "Collects premiums and pays claims, using personal data.",
+        "competition": "Large incumbent insurers already sell the same policies.",
+        "regulation": "Holds an insurance licence and must be licensed state by state.",
+        "subsidy": "Prices are low but the brief does not say below cost.",
+        "unitEconomics": "No margin stated."
+      }
+    },
+    {
+      "caseId": "hodlnaut",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [
+          "money"
+        ],
+        "competition": "weak",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Individual coin holders deposit.",
+        "pricePerMonth": "No user fee documented.",
+        "free": "Earns on the lending spread, no user fee.",
+        "frequency": "Investing or earning interest is coded monthly.",
+        "pain": "Idle coins earn nothing but this is not a recurring loss.",
+        "switching": "Users must move coins onto the platform.",
+        "channel": "Not stated.",
+        "trustKinds": "Holds and lends out user deposits.",
+        "competition": "Only overseas lending platforms are named as alternatives.",
+        "regulation": "Not stated as licensed; lending deposits needs rules compliance.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Spread mentioned but no margin stated."
+      }
+    },
+    {
+      "caseId": "consumer_indoor_cycling_virtual_world",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 10,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "some",
+        "channel": "community",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Individual cyclists pay.",
+        "pricePerMonth": "USD 10 per month.",
+        "free": "Monthly fee charged.",
+        "frequency": "Indoor training sessions happen several times a week.",
+        "pain": "Makes indoor training less dull; TV and videos are free options.",
+        "switching": "Needs an existing trainer connected to the software, more than 5 minutes but no install.",
+        "channel": "Beta launched at cycling clubhouses and drew applications from riders.",
+        "trustKinds": "None of the trust kinds apply.",
+        "competition": "Alternatives are TV and training videos, not a live virtual world.",
+        "regulation": "No licence or permits needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "commerce_online_menswear_pants_us",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "rarely",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "warm",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Individual men buy.",
+        "pricePerMonth": "One-time purchase with no price stated and no recurring fee.",
+        "free": "The user pays for the product itself.",
+        "frequency": "Buying trousers happens a few times a year.",
+        "pain": "Ill-fitting pants and tailoring cost money and time but are an ordinary problem.",
+        "switching": "Ordering online needs nothing moved.",
+        "channel": "First customers came from friends, classmates and word of mouth.",
+        "trustKinds": "None of the trust kinds apply.",
+        "competition": "Alternatives are off-the-rack pants plus manual tailoring, not better-fit pants.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "consumer_mena_music_streaming",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "daily",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Individual smartphone listeners.",
+        "pricePerMonth": "Paid tier price not stated; main use is free.",
+        "free": "Free listening tier for the main user.",
+        "frequency": "Music is coded daily.",
+        "pain": "Piracy and radio are free options.",
+        "switching": "Install an app and listen in minutes.",
+        "channel": "Not stated.",
+        "trustKinds": "None of the trust kinds apply.",
+        "competition": "Global stores have thin Arabic catalogues; piracy is informal.",
+        "regulation": "Needs label licences but no operating licence.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "health_wifi_video_doorbell",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "daily",
+        "pain": "medium",
+        "switching": "hard",
+        "channel": "community",
+        "trustKinds": [
+          "home",
+          "data"
+        ],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Homeowners buy the device.",
+        "pricePerMonth": "One-time device purchase, price not stated.",
+        "free": "The homeowner pays for the device.",
+        "frequency": "Visitors ring the doorbell on most days.",
+        "pain": "Missing visitors is a recurring nuisance but not a clear money or safety loss each time.",
+        "switching": "Requires installing hardware in place of the existing doorbell.",
+        "channel": "Pre-orders came through crowdfunding backers.",
+        "trustKinds": "Watches the home entrance and handles video of it.",
+        "competition": "Professionally installed security systems and cameras already do the job.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "sale_stock_sorabel",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "rarely",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Individual women buy clothing.",
+        "pricePerMonth": "Customers pay for clothing only, no service fee.",
+        "free": "No fee beyond goods.",
+        "frequency": "Clothing purchases are coded rarely, a few times a year.",
+        "pain": "Price and access matter but the workaround of markets works.",
+        "switching": "Shop online with nothing to move.",
+        "channel": "Not stated.",
+        "trustKinds": "None of the trust kinds apply.",
+        "competition": "Alternatives are local markets and social media resellers.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "health_epaper_smartwatch",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "daily",
+        "pain": "low",
+        "switching": "some",
+        "channel": "community",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Individual phone owners buy.",
+        "pricePerMonth": "One-time USD 115 pre-order with no recurring fee.",
+        "free": "The buyer pays for the watch.",
+        "frequency": "Notifications arrive daily.",
+        "pain": "Convenience over checking the phone, a nice-to-have.",
+        "switching": "Must buy and pair a device, more than 5 minutes but no install.",
+        "channel": "Crowdfunding backers are the first users.",
+        "trustKinds": "None of the trust kinds apply.",
+        "competition": "Few phone-connected watches exist and they are niche.",
+        "regulation": "No licence needed.",
+        "subsidy": "Pre-order discount is not stated as below cost.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "commerce_android_microconsole_us",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "some",
+        "channel": "community",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Players buy the console, the demand side.",
+        "pricePerMonth": "One-time USD 99 hardware purchase, no recurring fee.",
+        "free": "The buyer pays for the console.",
+        "frequency": "Gaming coded weekly for casual players.",
+        "pain": "Entertainment with phone games and consoles available.",
+        "switching": "Plugging a console into a TV takes setup but no install or data move.",
+        "channel": "First units go to crowdfunding backers.",
+        "trustKinds": "None of the trust kinds apply.",
+        "competition": "Established home consoles and mobile games already do the job.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "redmart",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Households order groceries.",
+        "pricePerMonth": "Basket prices are goods and delivery fees unknown.",
+        "free": "No service fee stated.",
+        "frequency": "Groceries are coded weekly.",
+        "pain": "Supermarket trips cost time but have a working alternative.",
+        "switching": "Ordering online needs nothing moved.",
+        "channel": "Not stated.",
+        "trustKinds": "Delivery to the door does not enter the home.",
+        "competition": "Existing supermarkets already offer ordering and delivery.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Delivery cost and fee not stated."
+      }
+    },
+    {
+      "caseId": "market_laundry_pickup_app_us",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "City professionals pay.",
+        "pricePerMonth": "Per-item prices are not stated.",
+        "free": "Customer pays per item.",
+        "frequency": "Laundry is a weekly chore.",
+        "pain": "Saves time but local cleaners work.",
+        "switching": "Request a pickup in an app with nothing to move.",
+        "channel": "Not stated.",
+        "trustKinds": "Couriers collect at the door without entering the home.",
+        "competition": "Other startups and local cleaners are local or manual alternatives.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "No margin or fee level stated."
+      }
+    },
+    {
+      "caseId": "commerce_razor_subscription_us",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "community",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Individual men subscribe.",
+        "pricePerMonth": "Monthly membership amount not stated.",
+        "free": "A recurring fee is charged.",
+        "frequency": "A refill arrives and is used monthly.",
+        "pain": "Branded cartridges are costly but available.",
+        "switching": "Sign up with nothing to move.",
+        "channel": "Plans a self-produced online launch video to spread among viewers.",
+        "trustKinds": "None of the trust kinds apply.",
+        "competition": "Two large companies dominate cartridge sales.",
+        "regulation": "No licence needed.",
+        "subsidy": "Prices are below big brands but not stated as below cost.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "rakuten_belanja_online",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Coded by the demand side, consumer shoppers.",
+        "pricePerMonth": "Free registration, buyers pay only for goods.",
+        "free": "No consumer fee.",
+        "frequency": "Marketplace buying is coded monthly.",
+        "pain": "Physical stores and forums work as alternatives.",
+        "switching": "Register free with nothing to move.",
+        "channel": "Not stated.",
+        "trustKinds": "None of the trust kinds apply.",
+        "competition": "Alternatives are forums, classifieds and local C2C marketplaces.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "commerce_online_shoe_store_de",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "rarely",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "paid",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "thin"
+      },
+      "why": {
+        "buyer": "Individual shoppers buy shoes.",
+        "pricePerMonth": "Revenue is retail margin; no fee to the customer.",
+        "free": "Delivery and returns are free and no fee is charged.",
+        "frequency": "Shoes bought several times a year, coded rarely.",
+        "pain": "High-street shops and catalogues work.",
+        "switching": "Order online with nothing to move.",
+        "channel": "Plans heavy TV and online advertising.",
+        "trustKinds": "None of the trust kinds apply.",
+        "competition": "Large established mail-order catalogue retailers already sell shoes remotely.",
+        "regulation": "No licence needed.",
+        "subsidy": "Free delivery is the offer but the brief does not say pricing below cost.",
+        "unitEconomics": "Free returns add large logistics cost per order with no fee to cover it."
+      }
+    },
+    {
+      "caseId": "saas_acid_keyvalue_database",
+      "inputs": {
+        "buyer": "developer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "daily",
+        "pain": "medium",
+        "switching": "hard",
+        "channel": "community",
+        "trustKinds": [
+          "data"
+        ],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Developers choose the database.",
+        "pricePerMonth": "Commercial licence price not stated.",
+        "free": "Production deployments at scale pay.",
+        "frequency": "Developers work with their database daily.",
+        "pain": "Workarounds exist but lack transactions.",
+        "switching": "Adopting a database means moving data.",
+        "channel": "Alpha and public beta programmes with developers.",
+        "trustKinds": "Stores the customers data.",
+        "competition": "Cassandra, MongoDB, Riak and relational databases already compete.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "stashaway",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [
+          "money",
+          "data"
+        ],
+        "competition": "weak",
+        "regulation": "heavy",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Retail savers invest.",
+        "pricePerMonth": "Percentage fee schedule not confirmed.",
+        "free": "A management fee on assets is charged.",
+        "frequency": "Investing is coded monthly.",
+        "pain": "Low deposit returns are a cost but not acute.",
+        "switching": "Must open an account and move savings.",
+        "channel": "Not stated.",
+        "trustKinds": "Manages and holds the users money.",
+        "competition": "Alternatives are bank unit trusts and self-directed brokerage.",
+        "regulation": "MAS-licensed investment manager.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "No margin stated."
+      }
+    },
+    {
+      "caseId": "consumer_canada_telco_svod",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 8.14,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "warm",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Households subscribe.",
+        "pricePerMonth": "CAD 8.99 at about 0.905 USD per CAD in 2014.",
+        "free": "A monthly fee is charged.",
+        "frequency": "Video is coded weekly.",
+        "pain": "Entertainment with a global service available.",
+        "switching": "Sign up as an existing customer with nothing to move.",
+        "channel": "Sold only to existing customers of the two owners.",
+        "trustKinds": "None of the trust kinds apply.",
+        "competition": "A large global streaming service already serves Canada.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "fintech_ny_health_coop_insurer",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "rarely",
+        "pain": "medium",
+        "switching": "hard",
+        "channel": "unsure",
+        "trustKinds": [
+          "health",
+          "money",
+          "data"
+        ],
+        "competition": "strong",
+        "regulation": "heavy",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Mostly individuals buying their own plans.",
+        "pricePerMonth": "Premium amount not stated.",
+        "free": "Members pay premiums.",
+        "frequency": "Insurance is coded rarely.",
+        "pain": "Insurance is needed but the workaround works.",
+        "switching": "Switching means signing a new insurance contract.",
+        "channel": "Not stated; selling on the exchange is not described as how users are reached.",
+        "trustKinds": "Health care coverage with premiums and personal health data.",
+        "competition": "Large established insurers compete in the same counties.",
+        "regulation": "Health insurer licensing applies.",
+        "subsidy": "Low rates not stated as below cost.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "fintech_br_app_credit_card",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "weekly",
+        "pain": "high",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [
+          "money"
+        ],
+        "competition": "strong",
+        "regulation": "heavy",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Brazilian adults apply for and use the card.",
+        "pricePerMonth": "No annual fee is charged.",
+        "free": "The main user pays no fee to the product.",
+        "frequency": "Card payments are a weekly task.",
+        "pain": "High bank fees and branch visits cost users money and time each time and the workaround is clearly bad.",
+        "switching": "Applying for a new card takes more than 5 minutes but needs no data move, hardware or contract-bound habit.",
+        "channel": "Not stated.",
+        "trustKinds": "A credit card holds and moves the user's money.",
+        "competition": "A few large dominant banks already issue credit cards in Brazil.",
+        "regulation": "Card issuing falls under central bank authorisation rules for payment institutions.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Interchange and interest are named as revenue but no margin is stated."
+      }
+    },
+    {
+      "caseId": "consumer_uk_magazine_subscription_app",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 16.45,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "UK adults pay the subscription.",
+        "pricePerMonth": "GBP 9.99 per month at about 1.647 USD per GBP (2014 average).",
+        "free": "Users pay a monthly fee.",
+        "frequency": "Reading magazines is coded like video, weekly.",
+        "pain": "Magazines are entertainment with cheap alternatives.",
+        "switching": "Installing the app and reading takes minutes with nothing to move.",
+        "channel": "Not stated.",
+        "trustKinds": "No money, home, children, health or sensitive data is involved.",
+        "competition": "Alternatives are print copies and per-title subscriptions; no dominant same-job product is named.",
+        "regulation": "No licence or permits are needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Publishers are paid from a pool by reading, but no margin is stated."
+      }
+    },
+    {
+      "caseId": "health_learning_thermostat",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "daily",
+        "pain": "medium",
+        "switching": "hard",
+        "channel": "unsure",
+        "trustKinds": [
+          "home"
+        ],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Homeowners buy the device.",
+        "pricePerMonth": "One-time hardware purchase with no price stated.",
+        "free": "The homeowner pays for the hardware.",
+        "frequency": "The thermostat runs heating and cooling every day.",
+        "pain": "Wasted energy costs money, but the existing thermostat works and there is no safety cost.",
+        "switching": "It replaces the wall thermostat, so hardware must be installed.",
+        "channel": "Not stated.",
+        "trustKinds": "The device is installed in and controls the home.",
+        "competition": "Established thermostat makers already sell programmable models through stores and installers.",
+        "regulation": "No licence or permits are needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "health_autonomous_camera_drone",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Enthusiasts buy the device.",
+        "pricePerMonth": "One-time purchase with no price stated.",
+        "free": "The user pays for the device.",
+        "frequency": "Outdoor and action-sports sessions are coded weekly.",
+        "pain": "Filming oneself is a nice-to-have with action cameras and friends as workarounds.",
+        "switching": "Buying and learning a device takes more than 5 minutes but nothing is installed.",
+        "channel": "Not stated; pre-orders are a sales format, not a stated channel.",
+        "trustKinds": "No money, home, children, health or sensitive data is involved.",
+        "competition": "Manually piloted consumer camera drones and action cameras already do the filming job.",
+        "regulation": "Recreational drone flying rules apply but no licence is needed.",
+        "subsidy": "Discounted pre-orders are mentioned, but the plan is not said to depend on below-cost pricing.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "market_home_services_matching_india",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [
+          "home"
+        ],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Coded by the demand side: urban households.",
+        "pricePerMonth": "No customer fee is stated; service prices go to providers.",
+        "free": "Customers pay no stated fee to the product.",
+        "frequency": "Mixed household services such as cleaning, repairs and tutoring are coded monthly.",
+        "pain": "Calling many listings wastes time but the workaround works.",
+        "switching": "Answering a few questions takes minutes with nothing to move.",
+        "channel": "Not stated.",
+        "trustKinds": "Cleaning, beauty and repair providers enter the home.",
+        "competition": "A large phone and web local-search directory and funded startups already compete.",
+        "regulation": "No licence or permits are needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "shopee",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Coded by the demand side: mobile shoppers.",
+        "pricePerMonth": "Free to download; launch fees are unknown, so coded 0.",
+        "free": "Shoppers pay no stated fee to the product.",
+        "frequency": "Marketplace buying is monthly.",
+        "pain": "Not stated.",
+        "switching": "Downloading an app and browsing takes minutes.",
+        "channel": "Not stated.",
+        "trustKinds": "An ordinary checkout is not money.",
+        "competition": "Classifieds, social groups and other marketplaces exist, but none is named as dominant.",
+        "regulation": "No licence or permits are needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "fintech_us_european_neobank_entry",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "hard",
+        "channel": "unsure",
+        "trustKinds": [
+          "money"
+        ],
+        "competition": "strong",
+        "regulation": "heavy",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "US adults open the account.",
+        "pricePerMonth": "No monthly fee.",
+        "free": "The user pays no fee.",
+        "frequency": "Payments are weekly.",
+        "pain": "Not stated.",
+        "switching": "Moving a checking account means moving deposits and payment links.",
+        "channel": "Not stated; a waiting list is not a stated channel.",
+        "trustKinds": "A checking account holds the user's money.",
+        "competition": "Several established US app-only accounts and large banks already compete.",
+        "regulation": "Banking needs a licence, here through an FDIC-insured partner bank.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "consumer_ebook_unlimited_subscription",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 9.95,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Readers pay the subscription.",
+        "pricePerMonth": "USD 9.95 per month.",
+        "free": "Users pay a monthly fee.",
+        "frequency": "Reading books is coded weekly.",
+        "pain": "E-book stores and libraries are good alternatives.",
+        "switching": "Installing the app and reading takes minutes.",
+        "channel": "Not stated; invitation access is not a stated channel.",
+        "trustKinds": "No money, home, children, health or sensitive data is involved.",
+        "competition": "Large online stores already sell e-books.",
+        "regulation": "No licence or permits are needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "fintech_us_tech_health_insurer",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "rarely",
+        "pain": "medium",
+        "switching": "hard",
+        "channel": "unsure",
+        "trustKinds": [
+          "health"
+        ],
+        "competition": "strong",
+        "regulation": "heavy",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Individuals buy their own plans.",
+        "pricePerMonth": "Monthly premiums are charged but the amount is not stated.",
+        "free": "Members pay premiums.",
+        "frequency": "Insurance is coded rarely.",
+        "pain": "Not stated.",
+        "switching": "Buying insurance means signing a contract.",
+        "channel": "Not stated; the state exchange is not one of the channel values.",
+        "trustKinds": "The offer is health insurance with doctor consultations.",
+        "competition": "Large incumbent insurers and co-ops compete on the exchange.",
+        "regulation": "Must be licensed and capitalised as a health insurer.",
+        "subsidy": "Federal subsidies go to buyers; no below-cost pricing by the product is stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "hooq_ph",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 4.37,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Globe subscribers pay for the service.",
+        "pricePerMonth": "PHP 199 per month = USD 4.37 at the 2015 average rate.",
+        "free": "Users pay a monthly fee.",
+        "frequency": "Video is weekly.",
+        "pain": "Entertainment with broadcast TV and online video as alternatives.",
+        "switching": "Signing up and streaming takes minutes with nothing to move.",
+        "channel": "Not stated; targeting Globe subscribers does not say how they are reached.",
+        "trustKinds": "No money, home, children, health or sensitive data is involved.",
+        "competition": "Broadcast TV, rentals and online video exist, but no dominant same-job product is named.",
+        "regulation": "No licence or permits are needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "consumer_austria_gps_fitness_apps",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Recreational runners and cyclists use the apps.",
+        "pricePerMonth": "No fee is stated, so coded 0.",
+        "free": "No fee is stated.",
+        "frequency": "Workouts are coded weekly.",
+        "pain": "Tracking runs is a nice-to-have with watches and logs as alternatives.",
+        "switching": "Installing an app takes minutes with nothing to move.",
+        "channel": "Not stated; app stores are distribution, not a reach channel.",
+        "trustKinds": "No money, home, children, health care or sensitive data is involved.",
+        "competition": "GPS sports watches and paper logs exist, but no well-funded app doing the same job is named.",
+        "regulation": "No licence or permits are needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "honestbee",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "thin"
+      },
+      "why": {
+        "buyer": "Households order the groceries.",
+        "pricePerMonth": "Basket prices are goods; launch fees are unknown, so coded 0.",
+        "free": "No fee to the product is stated.",
+        "frequency": "Groceries are weekly.",
+        "pain": "Not stated.",
+        "switching": "Placing an order takes minutes with nothing to move.",
+        "channel": "Not stated.",
+        "trustKinds": "Doorstep delivery and ordinary checkout are not a trust kind.",
+        "competition": "Supermarket delivery exists, but no dominant same-job product is named.",
+        "regulation": "No licence or permits are needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Shopping and delivery labour is a large share of each order and no fee is shown to cover it."
+      }
+    },
+    {
+      "caseId": "health_athlete_recovery_strap",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "daily",
+        "pain": "medium",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [
+          "data"
+        ],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Athletes buy and wear the strap.",
+        "pricePerMonth": "No price is stated for the device.",
+        "free": "The user buys a device.",
+        "frequency": "The strap records and scores recovery every day.",
+        "pain": "Overtraining costs performance, but chest straps and coach judgment work.",
+        "switching": "Wearing a new device and app takes more than 5 minutes but nothing is installed.",
+        "channel": "Not stated; elite athletes are a target, not a stated channel.",
+        "trustKinds": "Continuous heart-rate and sleep records are sensitive personal data.",
+        "competition": "Mass-market fitness bands and chest-strap monitors already do similar jobs.",
+        "regulation": "No licence or permits are needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "consumer_meditation_sleep_app_us",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "daily",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Stressed adults use the app.",
+        "pricePerMonth": "No fee is stated, so coded 0.",
+        "free": "No fee is stated.",
+        "frequency": "Meditation is a daily practice.",
+        "pain": "Relaxation has good free options online.",
+        "switching": "Opening the site or app takes minutes with nothing to move.",
+        "channel": "Not stated; web and app stores are distribution.",
+        "trustKinds": "No money, home, children, health care or sensitive data is involved.",
+        "competition": "Classes, CDs, books and free audio exist, but no dominant app is named.",
+        "regulation": "No licence or permits are needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "market_valet_parking_app_sf",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 65,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "high",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "thin"
+      },
+      "why": {
+        "buyer": "Drivers pay per use.",
+        "pricePerMonth": "USD 15 per use at a weekly frequency is about USD 65 per month.",
+        "free": "Drivers pay per use.",
+        "frequency": "Parking downtown is coded weekly like commuting trips.",
+        "pain": "Searching for parking costs time, money and tickets each time.",
+        "switching": "Installing the app and booking takes minutes with nothing to move.",
+        "channel": "Not stated.",
+        "trustKinds": "Handing over a car is not one of the trust kinds.",
+        "competition": "Garages and street parking are local manual alternatives.",
+        "regulation": "Valet parking and garage use need local permits and rules compliance.",
+        "subsidy": "The price is at or below garage rates, but the plan is not stated to depend on below-cost pricing.",
+        "unitEconomics": "A valet's labour plus the garage fee is a large share of a USD 15 order."
+      }
+    },
+    {
+      "caseId": "saas_outlook_meeting_scheduler",
+      "inputs": {
+        "buyer": "smb",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Professionals and assistants choose the tool.",
+        "pricePerMonth": "Free with no paid tier yet.",
+        "free": "Users pay no fee.",
+        "frequency": "Scheduling meetings is weekly for the target users.",
+        "pain": "Back-and-forth emails waste time, but the workaround works.",
+        "switching": "Connecting a calendar takes minutes and invitees install nothing.",
+        "channel": "Not stated; invitee pages and the plug-in are product features, not a stated channel.",
+        "trustKinds": "Calendar availability is not sensitive personal data.",
+        "competition": "Another meeting scheduler and polling sites exist, but none is named as well-funded or dominant.",
+        "regulation": "No licence or permits are needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "razer_pay",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [
+          "money"
+        ],
+        "competition": "weak",
+        "regulation": "heavy",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Young consumers use the wallet.",
+        "pricePerMonth": "No consumer subscription; fees unknown, so coded 0.",
+        "free": "Consumers pay no stated fee.",
+        "frequency": "Payments are weekly.",
+        "pain": "Not stated.",
+        "switching": "Installing a wallet takes minutes with nothing to move.",
+        "channel": "Not stated.",
+        "trustKinds": "The wallet stores and moves the user's money.",
+        "competition": "Other mobile wallets exist, but none is named as dominant.",
+        "regulation": "A stored-value wallet needs an e-money licence.",
+        "subsidy": "The sign-up credit is mentioned, but the plan is not said to depend on it.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "consumer_cloud_antenna_tv_streaming",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "daily",
+        "pain": "medium",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "NYC residents pay the subscription.",
+        "pricePerMonth": "Monthly subscription with no price stated.",
+        "free": "Users pay a monthly fee.",
+        "frequency": "Watching TV is coded daily.",
+        "pain": "Cable costs money but works; no clearly bad workaround is stated.",
+        "switching": "Cutting cable changes a household habit but moves no data or hardware.",
+        "channel": "Not stated.",
+        "trustKinds": "No money, home, children, health or sensitive data is involved.",
+        "competition": "Cable and satellite providers already do the job.",
+        "regulation": "It relies on broadcast law compliance through individual antennas but needs no licence.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "consumer_photo_backup_organizer",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 4.99,
+        "free": false,
+        "frequency": "daily",
+        "pain": "medium",
+        "switching": "hard",
+        "channel": "unsure",
+        "trustKinds": [
+          "data"
+        ],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Photo owners pay for storage.",
+        "pricePerMonth": "Unlimited storage is USD 4.99 per month.",
+        "free": "Full use needs the paid tier.",
+        "frequency": "Taking and viewing photos is daily.",
+        "pain": "Scattered photos risk loss, but manual backups work.",
+        "switching": "Users must upload their whole photo library.",
+        "channel": "Not stated.",
+        "trustKinds": "Personal photo libraries are sensitive personal data.",
+        "competition": "Large tech companies already offer photo backup.",
+        "regulation": "No licence or permits are needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Hosting is paid per use, but no margin is stated."
+      }
+    },
+    {
+      "caseId": "market_local_services_bidding_us",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [
+          "home"
+        ],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Coded by the demand side: consumers needing a local professional.",
+        "pricePerMonth": "No customer fee is stated.",
+        "free": "Customers pay no stated fee.",
+        "frequency": "Mixed local services such as cleaning and handyman jobs are coded monthly.",
+        "pain": "Phoning providers one by one wastes time, but the workaround works.",
+        "switching": "Posting a request takes minutes with nothing to move.",
+        "channel": "Not stated.",
+        "trustKinds": "Cleaners and handymen enter the home.",
+        "competition": "Classifieds and a just-launched startup exist, but none is named as well-funded or dominant.",
+        "regulation": "No licence or permits are needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "consumer_comedy_streaming_service",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 3.99,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "US comedy fans pay for it.",
+        "pricePerMonth": "USD 3.99 per month.",
+        "free": "Paid subscription.",
+        "frequency": "Video is coded weekly.",
+        "pain": "Comedy entertainment with free clips and general services available.",
+        "switching": "Streaming app is quick to try with nothing to move.",
+        "channel": "Not stated; an open beta is not a channel.",
+        "trustKinds": "No money, home, children, health or sensitive data in the core offer.",
+        "competition": "Large general streaming services carry comedy.",
+        "regulation": "No licence or permits needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "carousell",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Marketplace coded by demand side: consumer buyers.",
+        "pricePerMonth": "Free, no fee.",
+        "free": "No fee to users.",
+        "frequency": "Marketplace buying or selling is monthly.",
+        "pain": "Not stated; default medium.",
+        "switching": "Free app, list or browse in minutes.",
+        "channel": "Not stated.",
+        "trustKinds": "Ordinary second-hand trading, no trust kinds.",
+        "competition": "Classified websites, forums and flea markets exist but no dominant product is named.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "viu_my",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 2.42,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Viewers in Malaysia pay.",
+        "pricePerMonth": "Premium tier MYR 10 = USD 2.42 per month.",
+        "free": "Premium tier is paid; free tier not modelled.",
+        "frequency": "Video is coded weekly.",
+        "pain": "Entertainment with free alternatives such as broadcast TV.",
+        "switching": "Streaming app is quick to try.",
+        "channel": "Not stated.",
+        "trustKinds": "No trust kinds in the core offer.",
+        "competition": "Broadcast TV and other streaming services already do the job.",
+        "regulation": "No licence stated.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "commerce_gamer_voice_chat_us",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "daily",
+        "pain": "medium",
+        "switching": "hard",
+        "channel": "community",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Individual PC gamers decide.",
+        "pricePerMonth": "Free, no paid tier.",
+        "free": "No fee at launch.",
+        "frequency": "Messaging is coded daily.",
+        "pain": "Workarounds are clunky or need rented servers, but not clearly costly each time; medium.",
+        "switching": "Habit tied to other people: the whole friend group must move.",
+        "channel": "Plans to reach users through gaming communities on forums.",
+        "trustKinds": "No trust kinds.",
+        "competition": "Existing tools are clunky or self-hosted.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "kaodim",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "rarely",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [
+          "home"
+        ],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Households request services (demand side).",
+        "pricePerMonth": "All services free at launch.",
+        "free": "No fee to users.",
+        "frequency": "Home services and moving are occasional; rarely.",
+        "pain": "Not stated; default medium.",
+        "switching": "Submit a request in minutes, nothing to move.",
+        "channel": "Not stated.",
+        "trustKinds": "Service providers enter the home.",
+        "competition": "Alternatives are referrals, flyers and directories, which are manual.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Monetisation undecided."
+      }
+    },
+    {
+      "caseId": "market_restaurant_delivery_us",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Residents and students order and pay.",
+        "pricePerMonth": "Fee not stated, coded 0.",
+        "free": "The brief implies the service charges but does not say how, so not free.",
+        "frequency": "Food delivery is weekly.",
+        "pain": "Not stated; picking up in person is a moderate workaround.",
+        "switching": "Order from a website in minutes.",
+        "channel": "Not stated; a simple website is not a channel.",
+        "trustKinds": "Paying for food and drivers is not money trust; no home entry.",
+        "competition": "Existing sites mostly list restaurants that deliver themselves.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Fee not stated, so cannot judge thin; unknown."
+      }
+    },
+    {
+      "caseId": "market_chef_meal_delivery_sf",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Busy professionals buy meals.",
+        "pricePerMonth": "Price not stated, coded 0.",
+        "free": "Customers pay for the meals the company sells.",
+        "frequency": "Food delivery is weekly.",
+        "pain": "Not stated; default medium.",
+        "switching": "Order in an app quickly.",
+        "channel": "Not stated.",
+        "trustKinds": "No trust kinds.",
+        "competition": "Restaurants and takeaway exist but no dominant product named.",
+        "regulation": "Own kitchen needs food-safety permits.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Price not stated."
+      }
+    },
+    {
+      "caseId": "saas_cloud_telephony_api",
+      "inputs": {
+        "buyer": "developer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "high",
+        "switching": "some",
+        "channel": "community",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Developers and their companies pay.",
+        "pricePerMonth": "Per-minute price amount not stated, coded 0.",
+        "free": "Pay-as-you-go usage fees.",
+        "frequency": "Production apps make calls regularly; weekly.",
+        "pain": "Workaround needs carrier contracts and hardware, clearly costly.",
+        "switching": "Requires code integration but no contract or data move.",
+        "channel": "Developer evangelism and hackathons.",
+        "trustKinds": "No trust kinds.",
+        "competition": "Carriers and on-premise vendors do it in a manual, hardware-heavy way.",
+        "regulation": "Telecom rules compliance without a licence stated.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Fee stated but no margin."
+      }
+    },
+    {
+      "caseId": "touch_n_go_ewallet",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "some",
+        "channel": "warm",
+        "trustKinds": [
+          "money"
+        ],
+        "competition": "strong",
+        "regulation": "heavy",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Smartphone users adopt it.",
+        "pricePerMonth": "No recurring fee.",
+        "free": "Users pay no service fee.",
+        "frequency": "Payments are weekly.",
+        "pain": "Not stated; default medium.",
+        "switching": "Must load money and change payment habits; some.",
+        "channel": "Built by the transit card operator for its existing cardholders.",
+        "trustKinds": "Holds and moves users money.",
+        "competition": "Cash, cards and online banking are dominant.",
+        "regulation": "Stored-value e-money needs a licence.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "fintech_us_all_in_one_card",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 8.33,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "hard",
+        "channel": "unsure",
+        "trustKinds": [
+          "data"
+        ],
+        "competition": "weak",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Consumers buy the card.",
+        "pricePerMonth": "One-time USD 100 spread over 12 months = 8.33.",
+        "free": "Paid hardware.",
+        "frequency": "Card payments are weekly.",
+        "pain": "Carrying several cards is a nice-to-have problem.",
+        "switching": "Requires buying and setting up hardware.",
+        "channel": "Not stated; a self-run pre-order page is not a channel.",
+        "trustKinds": "Stores card numbers, sensitive data; it does not hold or move money.",
+        "competition": "Early phone wallets exist but need special terminals.",
+        "regulation": "Must comply with card network rules, no licence.",
+        "subsidy": "Pre-order discount is temporary, not a below-cost plan.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "saas_dragdrop_website_builder",
+      "inputs": {
+        "buyer": "smb",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Small businesses and individuals decide.",
+        "pricePerMonth": "Free.",
+        "free": "Free with hosting included.",
+        "frequency": "Editing a website is occasional; monthly.",
+        "pain": "Not stated; default medium.",
+        "switching": "Browser-based, nothing to install.",
+        "channel": "Not stated.",
+        "trustKinds": "No trust kinds.",
+        "competition": "A free page creator from a large search company does the same job.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "line_man",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "warm",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Bangkok residents order.",
+        "pricePerMonth": "Per-order delivery charge amount not stated, coded 0.",
+        "free": "Users pay per-order delivery charges.",
+        "frequency": "Food delivery is weekly.",
+        "pain": "Not stated; default medium.",
+        "switching": "Companion app, quick to try.",
+        "channel": "Reaches existing users of the companys messaging app.",
+        "trustKinds": "Paying for food and messengers is not money trust.",
+        "competition": "Existing delivery apps have limited restaurant lists.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Delivery charge amount not stated."
+      }
+    },
+    {
+      "caseId": "market_neighbor_errands_us",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [
+          "home"
+        ],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "People posting errands (demand side).",
+        "pricePerMonth": "No fee stated.",
+        "free": "No fee to the product stated; pay goes to workers.",
+        "frequency": "Errands are occasional; monthly.",
+        "pain": "Not stated; default medium.",
+        "switching": "Post an errand in minutes.",
+        "channel": "Not stated.",
+        "trustKinds": "Workers do tasks such as furniture assembly in the home.",
+        "competition": "Classified ads carry informal gig listings.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "consumer_cloud_gaming_service_2010",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 14.95,
+        "free": false,
+        "frequency": "weekly",
+        "pain": "low",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "PC and Mac users pay.",
+        "pricePerMonth": "USD 14.95 per month.",
+        "free": "Monthly fee plus games.",
+        "frequency": "Gaming as entertainment; weekly.",
+        "pain": "Entertainment; buying games and hardware is a working alternative.",
+        "switching": "Must buy games again on the service; some.",
+        "channel": "Not stated.",
+        "trustKinds": "No trust kinds.",
+        "competition": "Consoles, discs and downloads dominate.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "saas_social_network_storefronts",
+      "inputs": {
+        "buyer": "smb",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Small retailers and sellers.",
+        "pricePerMonth": "Free at launch.",
+        "free": "Free for retailers.",
+        "frequency": "Selling is coded monthly.",
+        "pain": "Not stated; default medium.",
+        "switching": "Must set up products and store; some.",
+        "channel": "Not stated.",
+        "trustKinds": "Payments run through an outside payment company; ordinary checkout.",
+        "competition": "Only large retailers can afford custom storefronts.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "commerce_d2c_eyeglasses_us",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "rarely",
+        "pain": "high",
+        "switching": "some",
+        "channel": "unsure",
+        "trustKinds": [
+          "health"
+        ],
+        "competition": "strong",
+        "regulation": "some",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Adults buying glasses.",
+        "pricePerMonth": "Price amount not stated, coded 0.",
+        "free": "One-time purchases.",
+        "frequency": "Glasses replaced every year or two.",
+        "pain": "Optical shops charge several hundred dollars each time.",
+        "switching": "Must supply a prescription and buy online; some.",
+        "channel": "Fashion press and charity publicity are not a listed channel; unsure.",
+        "trustKinds": "Prescription eyewear is health care.",
+        "competition": "A few large companies control optical retail.",
+        "regulation": "Prescription eyewear rules, no licence stated.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Lower costs claimed but no margin stated."
+      }
+    },
+    {
+      "caseId": "jd_id",
+      "inputs": {
+        "buyer": "consumer",
+        "pricePerMonth": 0,
+        "free": true,
+        "frequency": "monthly",
+        "pain": "medium",
+        "switching": "easy",
+        "channel": "unsure",
+        "trustKinds": [],
+        "competition": "weak",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Urban shoppers buy.",
+        "pricePerMonth": "No service fee.",
+        "free": "Shoppers pay for goods only.",
+        "frequency": "Online shopping for gadgets; monthly.",
+        "pain": "Not stated; default medium.",
+        "switching": "Browse and buy in minutes.",
+        "channel": "Not stated.",
+        "trustKinds": "Ordinary checkout, no trust kinds.",
+        "competition": "Malls and local marketplaces exist but no dominant one named.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    },
+    {
+      "caseId": "saas_team_chat_searchable",
+      "inputs": {
+        "buyer": "smb",
+        "pricePerMonth": 0,
+        "free": false,
+        "frequency": "daily",
+        "pain": "medium",
+        "switching": "hard",
+        "channel": "warm",
+        "trustKinds": [],
+        "competition": "strong",
+        "regulation": "none",
+        "subsidy": false,
+        "unitEconomics": "unknown"
+      },
+      "why": {
+        "buyer": "Companies pay for their teams; size not stated, coded smb.",
+        "pricePerMonth": "Per-user price not stated, coded 0.",
+        "free": "Freemium with paid plans.",
+        "frequency": "Messaging is daily.",
+        "pain": "Not stated; default medium.",
+        "switching": "Habit tied to colleagues and history to move.",
+        "channel": "Closed preview with friendly companies.",
+        "trustKinds": "No trust kinds.",
+        "competition": "HipChat, Campfire and Yammer already do it.",
+        "regulation": "No licence needed.",
+        "subsidy": "Not stated.",
+        "unitEconomics": "Not stated."
+      }
+    }
+  ]
+}
